@@ -530,7 +530,8 @@
       "business": "구 II-VI. InP 레이저·EML·VCSEL + 트랜시버 완제품 + 산업용 레이저·소재",
       "business_grade": "②(사업보고서 미대조 · 2026-09-13)",
       "pages": [
-        "ai-infra/optical_valuechain_9.html"
+        "ai-infra/optical_valuechain_9.html",
+        "ai-infra/ai_company_coherent.html"
       ],
       "facts": [
         "gpm",
@@ -551,6 +552,7 @@
         "ai-infra/optical_valuechain_9.html#T4"
       ],
       "tracked_price": true,
+      "position": "보유 165주 · 평단 227.96(수수료 제외 · 2026-11-10 체결 · 11-13 결제)",
       "watch": [
         {
           "date": "2026-11-05",
@@ -12679,15 +12681,16 @@
       "layer": "AI·클라우드 인프라",
       "business": "검색·클라우드·AI 인프라(데이터센터)",
       "business_grade": "②(후보 · 2026-09-29)",
-      "status": "후보",
       "pages": [
-        "national-strategy/ns_bigtech_capex_roi.html"
+        "national-strategy/ns_bigtech_capex_roi.html",
+        "national-strategy/ns_company_alphabet.html"
       ],
       "theses": [
         "national-strategy/ns_bigtech_capex_roi.html#T1",
         "national-strategy/ns_bigtech_capex_roi.html#T5"
       ],
-      "tracked_price": false,
+      "tracked_price": true,
+      "position": "보유 127주 · 평단 290.2784251968504(수수료 제외 · 체결 36,865.36/127 · 2026-11-10 체결 · 11-13 결제)",
       "watch": [
         {
           "date": "2026-11-17",
@@ -13342,7 +13345,8 @@
       "business_grade": "②(후보 · 로이터/FT 2026-10-06 · 10-K 사업개요 미대조)",
       "status": "판단 있음",
       "pages": [
-        "space/space_update_2026.html"
+        "space/space_update_2026.html",
+        "space/space_company_spacex.html"
       ],
       "theses": [
         "space/space_update_2026.html#T1",
@@ -13353,8 +13357,8 @@
         "u-20261007-x-spacex-40b",
         "u-20261007-x-spcx-ms"
       ],
-      "tracked_price": false,
-      "note": "정본: space/space_update_2026.html(T1·T3). 나스닥 SPCX 상장 2026-06-11(공모가 135달러, 424B4 0001628280-26-042639). 12/8 180일 해제 최대 7.976억 주(조기해제 조건 미충족 확인 11/23).",
+      "tracked_price": true,
+      "note": "정본: space/space_update_2026.html(T1·T3). 회사 카드 space/space_company_spacex.html(2026-11-29, Kenneth 승인). 나스닥 SPCX 상장 2026-06-11(공모가 135달러, 424B4 0001628280-26-042639). 12/8 180일 해제 최대 7.976억 주(조기해제 조건 미충족 확인 11/23). 미보유.",
       "watch": [
         {
           "date": "2026-11-14",
