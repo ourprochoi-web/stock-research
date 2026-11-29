@@ -162,3 +162,4 @@
 | companies | [dell-quarterly](companies/dell-quarterly.md) | 델 분기 실적 이력(FY27 3Q AI 수주 602억·백로그 1,323억$) |
 | policy | [ustr-301-tariffs-2026](policy/ustr-301-tariffs-2026.md) | USTR 301조 16개 경제권 신규 관세 보도 이력(11/24~) |
 | ai-capex | [orbital-data-centers](ai-capex/orbital-data-centers.md) | 우주(궤도) 데이터센터 허가·계획 이력(스페이스X FCC 100만 기 승인 11/25·블루오리진 신청) |
+| macro | [us-bank-failures](macro/us-bank-failures.md) | 미국 은행 파산·자본 사건 이력(유나이티드 피델리티 11/27 · 씨티 RWA 오류) |
