@@ -313,16 +313,6 @@
    "aliases": [],
    "auto_candidate": true
   },
-  "BYD": {
-   "code": "BYD",
-   "market": "HK",
-   "entity": "BYD",
-   "falsifier": "name_index에 기존 키 없음. 키는 BYD(1211.HK). 한국 중형 이하 완성차 카드는 만들지 않음. 비중·집행 아님.",
-   "facts": 0,
-   "theses": {},
-   "aliases": [],
-   "auto_candidate": true
-  },
   "SMIC(중신궈지)": {
    "code": "0981.HK",
    "market": "HK/CN",
@@ -4505,7 +4495,7 @@
   "파인엠텍": {
    "code": "441270",
    "market": "KR",
-   "entity": "441270",
+   "entity": null,
    "falsifier": null,
    "facts": 0,
    "theses": {},

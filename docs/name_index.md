@@ -1,6 +1,6 @@
 # 이름 색인 — 종목·키워드 → 테제 · 엔티티 · facts (훅 생성 · 2026-11-28)
 
-추적 633개 · 테제가 걸린 이름 285 · 엔티티 있음 481 · facts 있음 87.
+추적 632개 · 테제가 걸린 이름 285 · 엔티티 있음 479 · facts 있음 87.
 라우팅할 때 이름으로 여기를 먼저 본다(§R2 ①). 테제 0인 이름에 정보가 오면 ⓒ 신규 — 배치처가 없다는 뜻이므로 판단을 세울지 버릴지 그 자리에서 정한다.
 
 | 시장 | 이름 | 코드 | 엔티티(반증) | 테제 | facts |
@@ -30,7 +30,6 @@
 | EU/DE 비상장 | Helsing | HELSING | ✓ 정본 테제 페이지 없음. 키는 HELSING. 상장 티커는 이 아카이브에서 확인하지 못함. 헨졸트 카드는 만 | — | — |
 | EU/US | Nscale | NSCALE | ✓  | ai_power_infra_investment_map#T3 · ai_sw_company_anthropic#T4 · hbm_pkg_theme_memory_cycle#T2 · ns_bigtech_capex_roi#T2,T4 · ai_sw_company_microsoft#T3 | — |
 | FX | 달러/원 환율 | USDKRW | ✓  | — | — |
-| HK | BYD | BYD | ✓ name_index에 기존 키 없음. 키는 BYD(1211.HK). 한국 중형 이하 완성차 카드는 만들지 않 | — | — |
 | HK/CN | SMIC(중신궈지) | 0981.HK | ✓  | — | — |
 | HK/CN | 화홍반도체 | 1347.HK | ✓  | — | — |
 | JP | DEMPA(덴파) | 6779.T | ✓  | — | — |
@@ -282,7 +281,7 @@
 | KR | 파두 | 440110 | ✓  | — | — |
 | KR | 파마리서치 | 214450 | ✓ T1: 화장품 성장률이 의료기기 수준(10%대)으로 내려온다 (스윙 팩터가 아니었다) · T2: 3Q26에  | k_beauty_company_pharmaresearch#T1,T2,T3,T4 · k_beauty_company_apr#T1 · k_beauty_sector#T1,T4 | — |
 | KR | 파이오링크 | 170790 | — | — | — |
-| KR | 파인엠텍 | 441270 | ✓  | — | — |
+| KR | 파인엠텍 | 441270 | — | — | — |
 | KR | 파크시스템스 | 140860 | — | kr_semi_equip_cross_valuation#T3,T4,T7 | — |
 | KR | 페스카로 | 0015S0 | ✓ 스탠스 없음. 적용 차종 수는 회사 발언. 장부 행 없음. | — | — |
 | KR | 펩트론 | 087010 | — | vcp_breakout_backtest#T4 | — |
