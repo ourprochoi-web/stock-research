@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28",
+ "generated": "2026-11-30",
  "names": {
   "Optus": {
    "code": "OPTUS",
@@ -6761,12 +6761,17 @@
    "code": "CRWV.O",
    "market": "US",
    "entity": "CRWV",
-   "falsifier": "정본 테제 페이지 없음. name_index 코드는 CRWV.O, 카드 키는 CRWV. 선행 +25%·$40M/MW·비GPU ARR은 r-20260926-25. 비중·집행 아님.",
+   "falsifier": "정본 테제 페이지 없음. name_index 코드는 CRWV.O, 카드 키는 CRWV. 선행 +25%·$40M/MW·비GPU ARR은 r-20260926-25. 비중·집행 아님. 2026-11-30 현물 컴퓨트 관측 연결: ai-infra/ai_infra_theme_spot_compute.html. 기존 테제 status는 안 바꿈.",
    "facts": 0,
    "theses": {
     "national-strategy/ns_bigtech_capex_roi.html": [
      "T2",
      "T4"
+    ],
+    "ai-infra/ai_infra_theme_spot_compute.html": [
+     "T1",
+     "T2",
+     "T3"
     ],
     "ai-infra/ai_korea_g3_sovereign_ai.html": [
      "T1"
@@ -7434,10 +7439,15 @@
    "code": "IREN",
    "market": "US",
    "entity": "IREN",
-   "falsifier": "정본 페이지 없음. NVDA·MSFT 워치는 안 늘림. 비중·집행 아님.",
+   "falsifier": "정본 페이지 없음. NVDA·MSFT 워치는 안 늘림. 비중·집행 아님. 2026-11-30 현물 컴퓨트 관측 연결: ai-infra/ai_infra_theme_spot_compute.html. 기존 테제 status는 안 바꿈.",
    "facts": 0,
    "theses": {
     "ai-infra/ai_dc_miner_conversion.html": [
+     "T1",
+     "T2",
+     "T3"
+    ],
+    "ai-infra/ai_infra_theme_spot_compute.html": [
      "T1",
      "T2",
      "T3"
@@ -8128,12 +8138,17 @@
    "code": "NBIS.O",
    "market": "US",
    "entity": "NBIS",
-   "falsifier": "정본 테제 페이지 없음. name_index 코드는 NBIS.O, 카드 키는 NBIS. architecture_war T1 언급은 있으나 이번 인수와 비접촉이라 page# 로 라우팅하지 않음. 비중·집행 아님.",
+   "falsifier": "정본 테제 페이지 없음. name_index 코드는 NBIS.O, 카드 키는 NBIS. architecture_war T1 언급은 있으나 이번 인수와 비접촉이라 page# 로 라우팅하지 않음. 비중·집행 아님. 2026-11-30 현물 컴퓨트 관측 연결: ai-infra/ai_infra_theme_spot_compute.html. 기존 테제 status는 안 바꿈.",
    "facts": 0,
    "theses": {
     "ai-infra/ai_dc_miner_conversion.html": [
      "T3",
      "T4"
+    ],
+    "ai-infra/ai_infra_theme_spot_compute.html": [
+     "T1",
+     "T2",
+     "T3"
     ],
     "ai-infra/ai_chip_architecture_war.html": [
      "T1"
@@ -8715,6 +8730,22 @@
    "falsifier": "—",
    "facts": 0,
    "theses": {},
+   "aliases": [],
+   "auto_candidate": true
+  },
+  "Sharon AI": {
+   "code": "SHAZ",
+   "market": "US",
+   "entity": "SHAZ",
+   "falsifier": "정본 회사 페이지 없음. 현물 컴퓨트 관측 테마에 연결. 서한의 10~50배·49억$ 바닥은 ③이라 사업 설명에 넣지 않음. 비중·집행 아님.",
+   "facts": 0,
+   "theses": {
+    "ai-infra/ai_infra_theme_spot_compute.html": [
+     "T1",
+     "T2",
+     "T3"
+    ]
+   },
    "aliases": [],
    "auto_candidate": true
   },
