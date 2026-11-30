@@ -328,3 +328,10 @@
 - [Gas Turbine Market $22.6B](https://www.gminsights.com/industry-analysis/gas-turbine-market)
 - [Doosan Enerbility US expansion](https://gasturbineworld.com/doosan-enerbility-expands-into-the-us-market/)
 - [두산에너빌리티 수주 상향](https://www.hankyung.com/article/2026042433306)
+
+## 2026-11-29 덧붙임 (Lead · 판단은 brain/routing)
+| 항목 | 내용 | 등급·출처 |
+|---|---|---|
+| 미 육군 부지 | 11월 초 포트 브래그·포트 러커·블루그래스 보급창 등 군 부지 DC·발전시설 제안 모집(장기 임대) — 발전+DC 통합 우선, 발전 단독 허용, DC 단독 제외. 3월 하이퍼스케일 DC 2개사 조건부 계약 | ② 채널 (r-20261129-11) |
+
+읽기(구조만): 부지 제공자가 전력 동반을 입찰 조건으로 건 사례 — BTM 수요 논리(us_bloom_intel_deep T4)와 같은 방향. 연료전지·가스터빈·SMR 중 무엇이 낙찰될지는 미정.
