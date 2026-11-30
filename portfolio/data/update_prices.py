@@ -350,6 +350,7 @@ WATCH_US = {
     "Eaton": "ETN",
     "Ciena": "CIEN.K",
     "Lumentum": "LITE.O",
+    # 2026-11-29 회사 카드 ai-infra/ai_company_coherent.html — 키는 원래 있었다.
     "Coherent": "COHR.K",
     "Palo Alto Networks": "PANW.O",
     "Arista Networks": "ANET.K",
@@ -372,6 +373,7 @@ WATCH_US = {
     "Nebius": "NBIS.O",
     # SpaceX — 우주 편에 현재 판단(T1~T5)이 있는데 추적이 없었다.
     # T1이 "우주주가 아니라 AI 인프라주"로 재분류했으므로 AI 우산 안이다.
+    # 2026-11-29 회사 카드 space/space_company_spacex.html — 키는 원래 있었다.
     "SpaceX": "SPCX.O",
     # ── 2026-08-19 추가. 🔴 룩스루 전수 대조에서 28개 중 12개(43%)가 추적 밖임이 드러났다.
     # §I는 2026-08-12에 "보유 자산 구성 추적률 83% → 100%"로 기록했는데 틀렸다 —
@@ -419,6 +421,7 @@ WATCH_US = {
     "Absci": "ABSI.O",
     "Kintor Pharmaceutical": "9939.HK",
     "Cerebras": "CBRS.O",
+    # 2026-11-29 회사 카드 national-strategy/ns_company_alphabet.html — 키는 원래 있었다.
     "Alphabet": "GOOGL.O",
     "Meta Platforms": "META.O",
     "Amazon": "AMZN.O",
