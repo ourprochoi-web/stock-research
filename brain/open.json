@@ -469,6 +469,13 @@
       "since": "2026-11-27",
       "page": "robot/robot_kr_16_valuation.html",
       "needs": "Kenneth 주간 감사에서 정정·철회·유지 확정. 요청 시 render_cards.py로 카드 재렌더."
+    },
+    {
+      "id": "theme-robot-hand-precision-20261201",
+      "since": "2026-12-01",
+      "what": "판단 0편 — 휴머노이드 정밀 조작 손(로봇 핸드)·정밀가공 부품 층 테제 없음. IBK ③ 삼성 로봇 핸드 폴더블 힌지 적용·2027 CES 전언, 메리츠 ③ KH바텍 TP 19,000원(r-20261201-13). 로봇 공급망 페이지 배치 여부 사람 결정.",
+      "needs": "로봇 핸드 부품 층 테제(robot_theme_supply_chain 추가) 여부 · KH바텍 후보 카드는 Kenneth 허락 대상",
+      "rid": "r-20261201-13"
     }
   ],
   "parked": [
