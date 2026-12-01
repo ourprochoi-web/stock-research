@@ -164,3 +164,6 @@
 | policy | [ustr-301-tariffs-2026](policy/ustr-301-tariffs-2026.md) | USTR 301조 16개 경제권 신규 관세 보도 이력(11/24~) |
 | ai-capex | [orbital-data-centers](ai-capex/orbital-data-centers.md) | 우주(궤도) 데이터센터 허가·계획 이력(스페이스X FCC 100만 기 승인 11/25·블루오리진 신청) |
 | macro | [us-bank-failures](macro/us-bank-failures.md) | 미국 은행 파산·자본 사건 이력(유나이티드 피델리티 11/27 · 씨티 RWA 오류) |
+| companies | [samsung-taylor-fab](companies/samsung-taylor-fab.md) | 삼성 테일러 1·2공장 일정(2공장 2030 양산·2022 서류 2034)·美 35% 세액공제 착공 시한·S.5809 |
+| power | [gas-turbine-orders](power/gas-turbine-orders.md) | 대형 가스터빈 수주·공급 이력(두산 380MW 미 DC 수출 2025-10 2기·2026 12기) |
+| cybersecurity | [post-quantum-crypto](cybersecurity/post-quantum-crypto.md) | 양자내성 암호 표준(ML-KEM·ML-DSA)과 AI 암호 연구 이력(앤트로픽 격자 논문 4편 12/1·오픈AI 연구 중단 전언) |

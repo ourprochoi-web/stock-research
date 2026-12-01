@@ -636,3 +636,12 @@ HD현대 증설:           ── 2026 ──── 2027.04 준공 (CAPA +50%, �
 - [뉴욕 모라토리엄 법안 통과](https://www.nysenate.gov/newsroom/press-releases/2026/kristen-gonzalez/ny-state-senator-kristen-gonzalez-passes-data-center)
 - [Data Center Watch: $64B 프로젝트 차단](https://www.datacenterwatch.org/report)
 - [McKinsey: AI 워크로드 미래](https://www.mckinsey.com/featured-insights/week-in-charts/the-future-of-ai-workloads)
+
+## 2026-12-01 덧붙임 (Lead · 판단은 brain/routing)
+| 항목 | 내용 | 등급·출처 |
+|---|---|---|
+| 스페이스X–블룸 | 스페이스X TCEQ 허가 신청서(11/13 제출): 스타베이스 「Starmind」 슈퍼컴퓨트 시설 전력으로 블룸 에너지 서버 약 4.3GW(325kW 모듈·연 8,760시간)·부지 444에이커. 블룸버그: 240억$ 시설. 공급계약·금액·일정 없음 | ① 신청서 원문 (r-20261201-04) |
+| 셀사이드 | 메리츠: 확정 시 2026 가이던스 중간값 45억$의 약 2.8배 · 캐파 2026 2GW→2027 5GW→2028 8GW · 「사회적 수용성」이 DC 병목, 연료전지가 교집합 | ③ (r-20261201-04) |
+| 가격 | BE 11/30 정규장 +18%·시간외 추가 상승 | ② |
+
+읽기(구조만): 4.3GW는 블룸 2026말 캐파(2GW)의 두 배 — 계약이 되면 캐파·국내 공급망(서진·코세스·비나텍·LS일렉) 증설 발주가 다음 확인점이고, 단일 고객 집중(us_bloom T2)도 다시 커진다.
