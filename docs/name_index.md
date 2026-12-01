@@ -1,6 +1,6 @@
-# 이름 색인 — 종목·키워드 → 테제 · 엔티티 · facts (훅 생성 · 2026-11-28)
+# 이름 색인 — 종목·키워드 → 테제 · 엔티티 · facts (훅 생성 · 2026-12-01)
 
-추적 632개 · 테제가 걸린 이름 285 · 엔티티 있음 479 · facts 있음 87.
+추적 633개 · 테제가 걸린 이름 286 · 엔티티 있음 480 · facts 있음 87.
 라우팅할 때 이름으로 여기를 먼저 본다(§R2 ①). 테제 0인 이름에 정보가 오면 ⓒ 신규 — 배치처가 없다는 뜻이므로 판단을 세울지 버릴지 그 자리에서 정한다.
 
 | 시장 | 이름 | 코드 | 엔티티(반증) | 테제 | facts |
@@ -209,7 +209,7 @@
 | KR | 알파칩스 | 117670 | ✓ 본업 적자 확대, 포스텍 지분이 작아 실적 기여가 미미한 것으로 확인, CPO 2027 양산 연기면 중립→부 | optical_valuechain_9#T2 | — |
 | KR | 에스비비테크 | 389500 | — | vcp_breakout_backtest#T4 | — |
 | KR | 에스티아이 | 039440 | — | kr_semi_fab_timeline#T1 | — |
-| KR | 에스피지 | 058610 | — | robot_kr_16_valuation#T1,T2 | — |
+| KR | 에스피지 | 058610 | — | robot_kr_16_valuation#T1,T2 · robot_theme_supply_chain#T2 | — |
 | KR | 에이스테크 | 088800 | ✓  | kr_cooling_optical_layer#T1 | 5 |
 | KR | 에이피알 | 278470 | ✓ entities에 카드 없던 name_index 종목. 게스트 수치 미검증 — 테제 로그는 관측만. | k_beauty_company_apr#T1,T2,T3,T4 · k_beauty_company_largecap_odm#T4 · k_beauty_company_pharmaresearch#T3 · k_beauty_company_silicon2#T4 · k_beauty_sector#T2,T5 · kr_4sector_cross_valuation#T3 | — |
 | KR | 엑스게이트 | 356680 | — | — | — |
@@ -370,13 +370,13 @@
 | US | ACM Research | ACMR | ✓  | — | — |
 | US | AEP | AEP.O | — | ai_power_infra_investment_map#T1 · us_bloom_intel_deep#T4,T5 · us_power_regulated_vs_merchant#T5,T6 · kr_drawdown_2026#T8 · energy_company_doosan_enerbility#T2 | — |
 | US | AMD | AMD.O | ✓  | ai_chip_architecture_war#T1 · ai_chip_company_marvell#T2,T5 · ai_chip_company_nvidia#T1 · ai_power_infra_investment_map#T1 · ai_sw_company_anthropic#T4 · hbm_pkg_company_samsung#T1,T5,T9 · hbm_pkg_company_sk_hynix#T7 · hbm_pkg_theme_memory_cycle#T2,T5 · hbm_pkg_theme_substrate#T1,T5 · ns_bigtech_capex_roi#T1,T2,T4 · ns_semiconductor_war#T1 · 13f_2026q2#T4,T6 | — |
-| US | ASML | ASML.O | ✓ 4Q26 매출 €14.2B 미달 또는 약한 2027 가이드, 구형 DUV 대중 판매 금지(중국 약 20% 소 | ns_semiconductor_war#T4,T5 · ns_china_ai_ecosystem#T4 · hbm_pkg_theme_memory_cycle#T2 · us_7axis_cross_valuation#T5 | 4 |
+| US | ASML | ASML.O | ✓ 4Q26 매출 €14.2B 미달 또는 약한 2027 가이드, 구형 DUV 대중 판매 금지(중국 약 20% 소 | ns_semiconductor_war#T4,T5 · ns_china_ai_ecosystem#T4 · hbm_pkg_theme_memory_cycle#T2 · hbm_pkg_company_sk_hynix#T1 · us_7axis_cross_valuation#T5 | 4 |
 | US | AST SpaceMobile | ASTS | ✓  | — | — |
 | US | AT&T | T | ✓  | us_vertiv_corning_deep#T6 · space_update_2026#T3 | — |
 | US | Absci | ABSI.O | — | — | — |
 | US | Airbnb | ABNB.O | ✓  | — | — |
 | US | Alibaba | BABA | ✓ 2026-09-20 유니버스 편입 — 시세만 추적, 판단 0편(§B4). 아카이브에 중국 스택은 ai_val | ns_china_ai_ecosystem#T1 | — |
-| US | Alphabet | GOOGL.O | ✓  | ns_bigtech_capex_roi#T1,T2,T4,T5 · ai_value_chain_guide_v2#T1 · us_power_regulated_vs_merchant#T5 · ai_sw_company_anthropic#T4 · ai_sw_overview#T2,T4 · hbm_pkg_theme_memory_cycle#T2 · us_7axis_cross_valuation#T2 · 13f_2026q2#T4 · space_update_2026#T1 · ai_sw_company_microsoft#T1 | — |
+| US | Alphabet | GOOGL.O | ✓  | ns_bigtech_capex_roi#T1,T2,T4,T5 · ai_value_chain_guide_v2#T1 · us_power_regulated_vs_merchant#T5 · ai_sw_company_anthropic#T4 · ai_sw_overview#T2,T4 · hbm_pkg_company_samsung#T9 · hbm_pkg_theme_memory_cycle#T2 · us_7axis_cross_valuation#T2 · 13f_2026q2#T4 · space_update_2026#T1 · ai_sw_company_microsoft#T1 | — |
 | US | Amazon | AMZN.O | ✓ T1 AWS 성장률 30% 미만·수주잔고 감소, T2 분기 FCF 플러스 전환·순차입 정지, T3 아마존 I | ai_sw_company_amazon#T1,T2,T3,T4 · ns_bigtech_capex_roi#T1,T2,T4,T5 · ai_power_company_nuclear_smr#T3 · ai_power_infra_investment_map#T1,T3 · ai_value_chain_guide_v2#T1,T2,T4 · us_bloom_intel_deep#T4 · us_power_regulated_vs_merchant#T5 · us_vertiv_corning_deep#T6 · ai_sw_company_anthropic#T4 · hbm_pkg_theme_memory_cycle#T2,T7 · k_beauty_company_apr#T3 · k_beauty_company_pharmaresearch#T1 · space_update_2026#T1 · energy_company_doosan_enerbility#T2 | — |
 | US | Amkor Technology | AMKR | ✓  | — | — |
 | US | Amphenol | APH | ✓  | us_ai_adjacent_cross_valuation#T11,T4 · us_ai_adjacent_sectors#T2,T7 · us_epc_datacenter_build#T1 | 9 |
@@ -398,7 +398,7 @@
 | US | Booking Holdings | BKNG.O | ✓  | — | — |
 | US | Boost Run | BRUN | ✓ 정본 페이지 없음. GB300·누적 $26억은 8-K에 없고 X 중계라 워치 본문에 넣지 않음. | — | — |
 | US | Bristol Myers Squibb | BMY | ✓ 순수 AI바이오가 아님. 약 테제 위 감시. ai-bio/ai_bio_company_global.html#a | — | — |
-| US | Broadcom | AVGO.O | ✓  | ai_chip_company_broadcom#T1,T2,T3,T4,T5 · ai_chip_architecture_war#T1 · ai_chip_company_nvidia#T1,T3 · ai_dc_miner_conversion#T5 · ai_value_chain_guide_v2#T1 · optical_valuechain_9#T1,T5 · us_ai_adjacent_sectors#T1 · us_epc_datacenter_build#T1 · ai_sw_company_anthropic#T4 · us_defense_primes#T1 · hbm_pkg_company_samsung#T5 · hbm_pkg_theme_memory_cycle#T2 · hbm_pkg_theme_substrate#T1 · ns_bigtech_capex_roi#T2,T4,T5 · ns_semiconductor_war#T4 · 13f_2026q2#T2,T4 · optical_light_source_cw#T1 | 2 |
+| US | Broadcom | AVGO.O | ✓  | ai_chip_company_broadcom#T1,T2,T3,T4,T5 · ai_chip_architecture_war#T1 · ai_chip_company_nvidia#T1,T3 · ai_dc_miner_conversion#T5 · ai_value_chain_guide_v2#T1 · optical_valuechain_9#T1,T5 · us_ai_adjacent_sectors#T1 · us_epc_datacenter_build#T1 · ai_sw_company_anthropic#T4 · us_defense_primes#T1 · hbm_pkg_company_samsung#T5 · hbm_pkg_company_sk_hynix#T1 · hbm_pkg_theme_memory_cycle#T2 · hbm_pkg_theme_substrate#T1 · ns_bigtech_capex_roi#T2,T4,T5 · ns_semiconductor_war#T4 · 13f_2026q2#T2,T4 · optical_light_source_cw#T1 | 2 |
 | US | CMB.TECH | CMBT.K | — | — | 4 |
 | US | CVS Health | CVS | ✓ — | — | — |
 | US | Cameco | CCJ | ✓ — | — | — |
@@ -420,7 +420,7 @@
 | US | ConocoPhillips | COP | ✓  | us_energy_hegemony_17#T1,T2 | 9 |
 | US | Constellation Energy | CEG.O | ✓ 정본 테제 페이지 없음. name_index 코드는 CEG.O, 카드 키는 CEG. 비중·집행 아님. | us_7axis_cross_valuation#T2 | — |
 | US | Core Scientific | CORZ | ✓  | — | — |
-| US | CoreWeave | CRWV.O | ✓ 정본 테제 페이지 없음. name_index 코드는 CRWV.O, 카드 키는 CRWV. 선행 +25%·$40 | ns_bigtech_capex_roi#T2,T4 · ai_korea_g3_sovereign_ai#T1 · ai_value_chain_guide_v2#T4 · us_7axis_cross_valuation#T2 | — |
+| US | CoreWeave | CRWV.O | ✓ 정본 테제 페이지 없음. name_index 코드는 CRWV.O, 카드 키는 CRWV. 선행 +25%·$40 | ns_bigtech_capex_roi#T2,T4 · ai_infra_theme_spot_compute#T1,T2,T3 · ai_korea_g3_sovereign_ai#T1 · ai_value_chain_guide_v2#T4 · us_7axis_cross_valuation#T2 | — |
 | US | Corning | GLW | ✓  | us_ai_adjacent_cross_valuation#T11,T5 · us_ai_adjacent_sectors#T2 · us_vertiv_corning_deep#T1,T2,T3,T4,T5,T6,T7 · kr_drawdown_2026#T6,T7 | — |
 | US | Costco Wholesale | COST | ✓ — | — | — |
 | US | Credo Technology | CRDO.O | ✓  | optical_interconnect_layer#T2,T5 · optical_valuechain_9#T5 | 17 |
@@ -466,7 +466,7 @@
 | US | Hims & Hers | HIMS | ✓  | — | — |
 | US | Humana | HUM | ✓  | — | — |
 | US | Hut 8 | HUT.O | — | ai_dc_miner_conversion#T1,T2,T3,T4,T5 | — |
-| US | IREN | IREN | ✓ 정본 페이지 없음. NVDA·MSFT 워치는 안 늘림. 비중·집행 아님. | ai_dc_miner_conversion#T1,T2,T3 · ai_power_infra_investment_map#T1,T3 · ai_value_chain_guide_v2#T2 · ns_bigtech_capex_roi#T2,T4 · 13f_2026q2#T4 · ai_sw_company_microsoft#T3 | — |
+| US | IREN | IREN | ✓ 정본 페이지 없음. NVDA·MSFT 워치는 안 늘림. 비중·집행 아님. 2026-11-30 현물 컴퓨트 관 | ai_dc_miner_conversion#T1,T2,T3 · ai_infra_theme_spot_compute#T1,T2,T3 · ai_power_infra_investment_map#T1,T3 · ai_value_chain_guide_v2#T2 · ns_bigtech_capex_roi#T2,T4 · 13f_2026q2#T4 · ai_sw_company_microsoft#T3 | — |
 | US | Intel | INTC.O | ✓ 정본 카드가 없어 US 메가로 후보만. 테라팹 서사 전체는 넣지 않음. 블룸 편 테제는 비접촉. 비중·집행  | ai_chip_architecture_war#T1 · ai_chip_company_nvidia#T1,T3 · ai_power_company_semi_ess_dc#T1 · us_bloom_intel_deep#T1,T2,T3,T4,T5 · us_power_regulated_vs_merchant#T1 · us_vertiv_corning_deep#T7 · ai_sw_company_anthropic#T1 · hbm_pkg_company_samsung#T5 · hbm_pkg_company_sk_hynix#T1,T2 · hbm_pkg_theme_memory_cycle#T2,T5,T7 · hbm_pkg_theme_substrate#T1,T4,T5 · kr_semi_equip_cross_valuation#T7 · kr_semi_fab_timeline#T4 · ns_bigtech_capex_roi#T1 · ns_semiconductor_war#T1,T2,T3,T4,T5 · 13f_2026q2#T1,T4,T5,T6 · space_update_2026#T1 | 4 |
 | US | Intl Seaways | INSW.K | — | — | 4 |
 | US | IonQ | IONQ | ✓ 정본 테제 페이지 없음. 양자 테제 신설 안 함. 비중·집행 아님. | — | — |
@@ -491,9 +491,9 @@
 | US | Moderna | MRNA.O | ✓  | us_7axis_cross_valuation#T1 | — |
 | US | Modine Manufacturing(모딘) | MOD | ✓  | — | — |
 | US | NRG Energy | NRG | ✓ 2026-09-20 판단 신설 → 같은 날 페이지 분리(us_merchant_power_vst_nrg). 「 | us_merchant_power_vst_nrg#T1 · us_7axis_cross_valuation#T3 | 14 |
-| US | NVIDIA | NVDA.O | ✓  | ai_chip_company_nvidia#T1,T2,T3,T4,T5 · ai_chip_architecture_war#T1,T4 · ai_chip_company_broadcom#T2,T3 · ai_chip_company_marvell#T2 · ai_korea_g3_sovereign_ai#T1,T2 · ai_power_company_semi_ess_dc#T1 · ai_power_company_transformer_grid#T1 · ai_power_infra_investment_map#T6 · ai_value_chain_guide_v2#T1,T3 · kr_cooling_optical_layer#T5 · optical_valuechain_9#T2,T5 · us_ai_adjacent_sectors#T1 · us_bloom_intel_deep#T4 · us_epc_datacenter_build#T1 · us_vertiv_corning_deep#T6 · ai_sw_company_anthropic#T4,T5 · ai_sw_company_msft_pltr#T4 · us_defense_primes#T1 · hbm_pkg_company_hanmi_semi#T3 · hbm_pkg_company_samsung#T1,T5,T9 · hbm_pkg_company_sk_hynix#T4,T7 · hbm_pkg_overview#T2,T3 · hbm_pkg_theme_memory_cycle#T1,T2,T4,T6,T7 · hbm_pkg_theme_substrate#T1,T4,T5 · q2_2026_earnings_overview#T5 · ns_bigtech_capex_roi#T1,T2,T4 · ns_china_ai_ecosystem#T1,T5 · ns_korea_impact_strategy#T3 · ns_semiconductor_war#T1,T2,T4,T5 · node_screener_hbm_scoreboard#T4,T5 · 13f_2026q2#T4 · consumer_company_hyundai#T3 | — |
+| US | NVIDIA | NVDA.O | ✓  | ai_chip_company_nvidia#T1,T2,T3,T4,T5 · ai_chip_architecture_war#T1,T4 · ai_chip_company_broadcom#T2,T3 · ai_chip_company_marvell#T2 · ai_korea_g3_sovereign_ai#T1,T2 · ai_power_company_semi_ess_dc#T1 · ai_power_company_transformer_grid#T1 · ai_power_infra_investment_map#T6 · ai_value_chain_guide_v2#T1,T3 · kr_cooling_optical_layer#T5 · optical_valuechain_9#T2,T5 · us_ai_adjacent_sectors#T1 · us_bloom_intel_deep#T4 · us_epc_datacenter_build#T1 · us_vertiv_corning_deep#T6 · ai_sw_company_anthropic#T4,T5 · ai_sw_company_msft_pltr#T4 · us_defense_primes#T1 · hbm_pkg_company_hanmi_semi#T3 · hbm_pkg_company_samsung#T1,T5,T9 · hbm_pkg_company_sk_hynix#T1,T4,T7 · hbm_pkg_overview#T2,T3 · hbm_pkg_theme_memory_cycle#T1,T2,T4,T6,T7 · hbm_pkg_theme_substrate#T1,T4,T5 · q2_2026_earnings_overview#T5 · ns_bigtech_capex_roi#T1,T2,T4 · ns_china_ai_ecosystem#T1,T5 · ns_korea_impact_strategy#T3 · ns_semiconductor_war#T1,T2,T4,T5 · node_screener_hbm_scoreboard#T4,T5 · 13f_2026q2#T4 · consumer_company_hyundai#T3 | — |
 | US | Natera | NTRA.O | ✓ 2026-09-20 판단 신설 — 13F 상위 보유인데 12사 지도에 없던 자리. 「현금흐름 플러스」와 「G | ai_bio_investment_map#T5 · optical_valuechain_9#T1 · 13f_2026q2#T5 | 12 |
-| US | Nebius | NBIS.O | ✓ 정본 테제 페이지 없음. name_index 코드는 NBIS.O, 카드 키는 NBIS. architectur | ai_dc_miner_conversion#T3,T4 · ai_chip_architecture_war#T1 | — |
+| US | Nebius | NBIS.O | ✓ 정본 테제 페이지 없음. name_index 코드는 NBIS.O, 카드 키는 NBIS. architectur | ai_dc_miner_conversion#T3,T4 · ai_infra_theme_spot_compute#T1,T2,T3 · ai_chip_architecture_war#T1 | — |
 | US | Nextracker | NXT.O | — | us_7axis_cross_valuation#T2 | — |
 | US | NiSource | NI | — | us_power_regulated_vs_merchant#T5,T6,T7 · kr_drawdown_2026#T8 · us_7axis_cross_valuation#T2 | — |
 | US | Nordic American | NAT | — | — | 4 |
@@ -529,10 +529,11 @@
 | US | SentinelOne | S | ✓  | cyber_ai_security#T2,T3 | 9 |
 | US | ServiceNow | NOW | ✓  | ai_sw_investment_map#T5 · ai_sw_overview#T1 | — |
 | US | SharkNinja | SN | ✓ — | — | — |
+| US | Sharon AI | SHAZ | ✓ 정본 회사 페이지 없음. 현물 컴퓨트 관측 테마에 연결. 서한의 10~50배·49억$ 바닥은 ③이라 사업 설 | ai_infra_theme_spot_compute#T1,T2,T3 | — |
 | US | Shoals | SHLS.O | — | us_7axis_cross_valuation#T2 | — |
 | US | Situational Awareness (Leopold Aschenbrenner) | SITUATIONAL | ✓  | — | — |
 | US | Snowflake | SNOW.K | — | ai_sw_company_crwd_ddog_snow#T1,T2,T3,T4,T5 · us_7axis_cross_valuation#T5 | — |
-| US | SpaceX | SPCX.O | ✓ 정본: space/space_update_2026.html(T1·T3). 나스닥 SPCX 상장 2026-06 | space_update_2026#T1,T2,T3,T4,T5 · us_vertiv_corning_deep#T6 · ai_sw_company_anthropic#T4,T5 · ai_sw_company_crwd_ddog_snow#T5 · ai_sw_company_msft_pltr#T3 · hbm_pkg_theme_memory_cycle#T2 · q2_2026_earnings_overview#T2,T4 · ns_bigtech_capex_roi#T1,T2,T4 · 13f_2026q2#T1,T6 · robot_theme_supply_chain#T4 · space_case_contract_structure#T1,T2,T4,T5 | — |
+| US | SpaceX | SPCX.O | ✓ 정본: space/space_update_2026.html(T1·T3). 회사 카드 space/space_c | space_update_2026#T1,T2,T3,T4,T5 · us_vertiv_corning_deep#T6 · ai_sw_company_anthropic#T4,T5 · ai_sw_company_crwd_ddog_snow#T5 · ai_sw_company_msft_pltr#T3 · hbm_pkg_theme_memory_cycle#T2 · q2_2026_earnings_overview#T2,T4 · ns_bigtech_capex_roi#T1,T2,T4 · 13f_2026q2#T1,T6 · robot_theme_supply_chain#T4 · space_case_contract_structure#T1,T2,T4,T5 | — |
 | US | Starbucks | SBUX | ✓  | — | — |
 | US | Super Micro Computer | SMCI | ✓  | — | — |
 | US | T-Mobile | TMUS | ✓  | — | — |
@@ -636,4 +637,4 @@
 | 테마/방송명(코드 검증 없음) | 자산손실·투자심리 교육(테마) | WEALTH_RISK_EDUCATION | ✓  | — | — |
 | 테마/방송명(코드 검증 없음) | 중국 외환관리·위안화 국제화(테마) | CHINA_FX_RMB | ✓  | — | — |
 | 테마/방송명(코드 검증 없음) | 헝다 | EVERGRANDE | ✓  | — | — |
-| 테마/방송명(코드 검증 없음) | 화웨이 | HUAWEI | ✓  | ai_chip_architecture_war#T6 · ai_chip_company_nvidia#T4 · ns_china_ai_ecosystem#T1 · ns_cn_ai_supply_chain#T4 · ns_global_strategy_overview#T4,T5 · ns_semiconductor_war#T2,T5 | — |
+| 테마/방송명(코드 검증 없음) | 화웨이 | HUAWEI | ✓  | ai_chip_architecture_war#T6 · ai_chip_company_nvidia#T4 · hbm_pkg_theme_memory_cycle#T2 · ns_china_ai_ecosystem#T1 · ns_cn_ai_supply_chain#T4 · ns_global_strategy_overview#T4,T5 · ns_semiconductor_war#T2,T5 | — |

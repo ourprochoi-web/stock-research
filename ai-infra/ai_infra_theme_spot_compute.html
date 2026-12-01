@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="index, follow">
+<meta name="description" content="현물 컴퓨트 관측 카드 — H100 단가와 kWh, GPU 담보 금리, 자체칩 때 임대 수요. 서한과 13F는 배경.">
+<meta name="keywords" content="현물 컴퓨트,NBIS,SHAZ,CRWV,IREN,GPU 임대">
+<meta property="og:title" content="현물 컴퓨트 — 단가·담보·자체칩을 장기 수주와 따로 본다 (관측 카드)">
+<meta property="og:description" content="현물 컴퓨트 관측 카드 — H100 단가와 kWh, GPU 담보 금리, 자체칩 때 임대 수요. 서한과 13F는 배경.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ourprochoi-web.github.io/stock-research/ai-infra/ai_infra_theme_spot_compute.html">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="ourprochoi Research Archive">
+<link rel="canonical" href="https://ourprochoi-web.github.io/stock-research/ai-infra/ai_infra_theme_spot_compute.html">
+<title>현물 컴퓨트 — 단가·담보·자체칩을 장기 수주와 따로 본다 (관측 카드)</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+:root{
+  --ink:#19212b; --ink-2:#566270; --ink-3:#909aa6; --sub:#566270; --faint:#909aa6;
+  --bg:#f3f1ec; --card:#ffffff; --line:#e2ddd3; --accent:#e8890c; --bull:#1d7a59;
+  --mono:ui-monospace,SFMono-Regular,Menlo,monospace;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Pretendard',-apple-system,sans-serif;background:var(--bg);color:var(--ink);font-size:16.5px;line-height:1.78}
+.wrap{max-width:790px;margin:0 auto;padding:0 20px 80px}
+.hero-shell{background:#121820;color:#eef2f6}
+.hero{max-width:790px;margin:0 auto;padding:72px 20px 32px}
+.hero .eyebrow{font-size:12px;letter-spacing:.18em;color:var(--accent);font-weight:800}
+.hero h1{font-size:clamp(28px,6vw,44px);font-weight:900;letter-spacing:-.03em;line-height:1.2;margin:12px 0}
+.hero p.lede{color:#9aa8b8;font-size:16px}
+nav{position:sticky;top:0;background:rgba(243,241,236,.94);border-bottom:1px solid var(--line);z-index:20;padding:10px 16px;display:flex;gap:8px;overflow-x:auto}
+nav a{flex:none;font-size:12.5px;font-weight:700;color:var(--sub);text-decoration:none;padding:6px 12px;border:1px solid var(--line);border-radius:999px;background:#fff}
+.zone-head{margin:36px 0 8px}
+.zone-head .z-num{font-size:12px;font-weight:800;letter-spacing:.16em;color:var(--accent)}
+.zone-head h2{font-size:26px;font-weight:900;letter-spacing:-.02em}
+.zone-head p{color:var(--sub)}
+.floor{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--accent);border-radius:16px;padding:22px 20px;margin:16px 0}
+.floor p.body{margin:8px 0 12px}
+table{width:100%;border-collapse:collapse;font-size:13px;background:#fff;border:1px solid var(--line)}
+th{background:#1c2430;color:#fff;text-align:left;padding:8px;font-size:11.5px}
+td{padding:8px;border-bottom:1px solid var(--line);vertical-align:top}
+footer{color:var(--faint);font-size:12px;margin-top:28px}
+a{color:#37588a}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "현물 컴퓨트 — 단가·담보·자체칩을 장기 수주와 따로 본다 (관측 카드)",
+  "description": "현물 컴퓨트 관측 카드 — H100 단가와 kWh, GPU 담보 금리, 자체칩 때 임대 수요. 서한과 13F는 배경.",
+  "datePublished": "2026-11-30",
+  "dateModified": "2026-11-30",
+  "author": {"@type": "Person", "name": "ourprochoi"},
+  "publisher": {"@type": "Organization", "name": "ourprochoi Research Archive"},
+  "mainEntityOfPage": {"@type": "WebPage", "@id": "https://ourprochoi-web.github.io/stock-research/ai-infra/ai_infra_theme_spot_compute.html"}
+}
+</script>
+</head>
+<body>
+<a href="../" style="position:fixed;top:16px;left:16px;z-index:30;padding:8px 14px;background:#fff;border:1px solid var(--line);border-radius:999px;text-decoration:none;color:var(--ink);font-size:13px;font-weight:700">Home</a>
+<div class="hero-shell"><div class="hero">
+  <div class="eyebrow">AI INFRA · SPOT COMPUTE · 2026.11</div>
+  <h1>현물 컴퓨트 — 장기 수주와 다른 질문이다</h1>
+  <p class="lede">네비우스·샤론AI를 대표로 보고, 코어위브·아이렌은 이미 있는 카드에 잇는다. 세 테제는 모두 관측이다. 서한과 9/30 13F는 배경이다.</p>
+</div></div>
+<nav>
+  <a href="#now">현재 판단</a>
+  <a href="#z1">T1 단가</a>
+  <a href="#z2">T2 담보</a>
+  <a href="#z3">T3 자체칩</a>
+  <a href="#z4">배경</a>
+</nav>
+<div class="wrap">
+<!-- brain:card:start -->
+<section id="now" class="blk"><div class="wrap">
+<div data-brain-card="ai-infra/ai_infra_theme_spot_compute.html" style="padding:18px 20px;border-left:4px solid var(--accent);background:rgba(249,115,22,.06);line-height:1.75">
+<div style="font-weight:900;font-size:1.15em;color:var(--accent);margin-bottom:6px">▎현재 판단 · 2026.11.30 <span style="font-size:.7em;font-weight:600;color:var(--ink-3)">— 브레인 카드 · <code>brain/theses.json</code>에서 생성 2026-11-30 · 테제 3 (관측 3)</span></div>
+<b style="font-size:1.05em">한 문장 — 현물 GPU 임대는 장기 수주와 다른 질문이다. 단가·kWh·담보 금리·자체칩 대체만 관측하고, 서한과 9/30 13F는 배경으로 둔다.</b>
+<table style="width:100%;border-collapse:collapse;font-size:.95rem;margin-top:12px"><tr style="border-top:1px solid var(--line)"><td style="padding:10px 8px 10px 0;vertical-align:top;white-space:nowrap"><b>T1</b><br><span style="font-family:var(--mono);font-size:.68rem;color:#60a5fa">관측</span></td><td style="padding:10px 0;vertical-align:top"><b>H100 현물 임대 단가와 kWh 재가격은 한 시계열이 아니다. 현금회수 병목과 공급 과잉을 같은 숫자로 읽지 않는다.</b><br><span style="color:var(--ink-2)">근거 — ① 네비우스 10/1 가격표 H100 3.85→4.50$/h(c-20260918-05, 보도 경유). ② 델 CEO 전언 1.96→3.10$/h(r-20261116-24). ③ 서한은 과거 1~2$/h·지금 5~10$/h·kWh 1.66 대 26을 말한다. 분모를 합치지 않는다. (2026-11-30)</span><br><span style="color:var(--ink-2)">반증 — 같은 GPU의 현물 체결가($/h)와 전력 단가($/kWh)가 같은 출처에서 함께 내려 두 분기 유지되면, 현금회수 병목이 아니라 공급 과잉 전환으로 읽는다.</span><br><span style="font-family:var(--mono);font-size:.68rem;color:var(--ink-3)">근거 log 1건 · 최근 2026-11-30 ⓒ 신규(Kenneth 승인). status 관측. H100 $/h와 kWh를 한 시계열로 두지 않는다. ③ 서한의 1.66 대 26은 채택하지 않음.</span><br><span style="color:var(--ink-2)">판정 — 2027-06-30. H100 현물 $/h와 $/kWh를 같은 주·같은 출처로 다시 적는다. 한쪽만 있으면 판정하지 않는다. · 마지막 검증 2026-11-30</span></td></tr><tr style="border-top:1px solid var(--line)"><td style="padding:10px 8px 10px 0;vertical-align:top;white-space:nowrap"><b>T2</b><br><span style="font-family:var(--mono);font-size:.68rem;color:#60a5fa">관측</span></td><td style="padding:10px 0;vertical-align:top"><b>GPU 담보대출 금리와 무담보 채권 금리는 다른 층이다. 코어위브 7~7.5% 보도를 무담보 약 18%와 한 금리로 쓰지 않는다.</b><br><span style="color:var(--ink-2)">근거 — ② r-20261127-05: 메타·GPU 담보 45억$ 대출 준비, 담보 7~7.5% 대 무담보 약 18%·CDS 1,600bp. 실행 공시 아님. ① SHAZ 11/16 GPU 담보 3.56억$ 약정. 쿠폰은 그 보도자료에 없다. (2026-11-30)</span><br><span style="color:var(--ink-2)">반증 — 담보대출 실행 공시의 금리가 무담보 만기수익률과 200bp 안으로 좁혀지거나, 담보 창이 닫혀 신규 조달이 무담보로만 되면 이 층 구분을 고친다.</span><br><span style="font-family:var(--mono);font-size:.68rem;color:var(--ink-3)">근거 log 1건 · 최근 2026-11-30 ⓒ 신규(Kenneth 승인). status 관측. 담보 7~7.5% 보도와 무담보 약 18%를 다른 층으로 둔다. 실행 공시 전.</span><br><span style="color:var(--ink-2)">판정 — 코어위브 담보대출 실행 공시(금리·금액·담보). 2027-03-31까지 없으면 보도로 남기고 판정하지 않는다. · 마지막 검증 2026-11-30</span></td></tr><tr style="border-top:1px solid var(--line)"><td style="padding:10px 8px 10px 0;vertical-align:top;white-space:nowrap"><b>T3</b><br><span style="font-family:var(--mono);font-size:.68rem;color:#60a5fa">관측</span></td><td style="padding:10px 0;vertical-align:top"><b>하이퍼스케일러 자체 용량·자체칩이 늘 때 현물 임대가 남는가가 반증이다. 장기 약정과 현물 체결을 같은 수요로 세지 않는다.</b><br><span style="color:var(--ink-2)">근거 — ③ 서한은 현물이 불황·금지 때 먼저 잘린다고 적는다(펀드 위험, 사실 아님). ② MS 외부 약정 재검토·아이렌 납품 지연은 장기 계약 축이라 그 페이지 status는 안 바꾼다. (2026-11-30)</span><br><span style="color:var(--ink-2)">반증 — 자체칩 가동 공시 이후 두 분기 연속 현물 GPU 체결가가 내리고, 네오클라우드 현물 비중 공시가 줄면 임대 수요 지속은 깨진다.</span><br><span style="font-family:var(--mono);font-size:.68rem;color:var(--ink-3)">근거 log 1건 · 최근 2026-11-30 ⓒ 신규(Kenneth 승인). status 관측. 반증은 자체칩 가동 뒤 현물 체결이 두 분기 내리는 것. 장기 약정 페이지 status는 그대로다.</span><br><span style="color:var(--ink-2)">판정 — 2027-06-30. 자체칩 가동 공시와 현물 임대 단가를 같이 본다. 공시만 있고 단가가 없으면 미판정. · 마지막 검증 2026-11-30</span></td></tr></table>
+<div id="falsify" style="margin-top:14px;padding-top:10px;border-top:1px solid var(--line)"><b style="color:#60a5fa">▎다음 검증 — 날짜가 아니라 이벤트</b><br>· 2027-06-30 — T1 H100 현물 $/h와 $/kWh를 같은 주·같은 출처로 다시 적는다. 한쪽만 있으면 판정하지 않는다.<br>· 코어위브 담보대출 실행 공시 또는 2027-03-31 — T2. 없으면 보도로 남긴다.<br>· 2027-06-30 — T3 자체칩 가동 공시와 현물 체결가. 공시만 있으면 미판정.</div>
+<div style="margin-top:10px;color:var(--ink-2)"><b>포지션</b> — 관측 테마. 비중·집행 아님. 빅테크 캐펙스·메모리·앤트로픽·채굴전환 테제 status는 이 페이지에서 안 바꾼다.</div>
+<div style="margin-top:8px;font-size:.78rem;color:var(--ink-3)">이 카드는 손으로 고치지 않는다 — 정본은 <code>brain/theses.json</code>이고, 경위는 <code>brain/routing.jsonl</code>과 아래 타임라인에 있다. 값의 분자·분모·기준일은 <code>brain/facts.json</code>.</div>
+</div>
+</div></section>
+<!-- brain:card:end -->
+<section id="z1">
+<div class="zone-head"><div class="z-num">SECTION 01</div><h2>T1 현물 단가와 kWh</h2>
+<p>시간당 임대료와 전력 단위 매출은 분모가 다르다. 단기 현금회수와 공급 과잉 전환은 같은 주의 두 숫자가 같이 움직여야 갈린다.</p></div>
+<div class="floor"><p class="body">①은 보도 경유의 네비우스 10/1 리스트(H100 3.85→4.50달러/시간, c-20260918-05)다. ②는 델 CEO 전언(1.96→3.10달러/시간, r-20261116-24)이다. ③ 서한이 말하는 5~10달러/시간과 kWh 1.66 대 26은 펀드 주장이다. 세 숫자를 한 시계열로 잇지 않는다.</p></div>
+</section>
+<section id="z2">
+<div class="zone-head"><div class="z-num">SECTION 02</div><h2>T2 담보대출과 무담보 채권</h2>
+<p>같은 회사의 GPU 담보 금리와 무담보 만기수익률은 다른 층이다.</p></div>
+<div class="floor"><p class="body">② r-20261127-05는 코어위브가 메타 계약·GPU 담보로 45억 달러 대출을 준비한다는 보도다. 담보 7~7.5%, 무담보 채권 약 18%, CDS 1,600bp. 실행 공시가 아니다. ① 샤론AI 11/16 보도자료의 GPU 담보 약정은 3억 5,600만 달러이고 쿠폰은 그 글에 없다. 서한의 49억 달러 바닥은 ③이라 이 금리 칸에 넣지 않는다.</p></div>
+</section>
+<section id="z3">
+<div class="zone-head"><div class="z-num">SECTION 03</div><h2>T3 자체 용량·자체칩</h2>
+<p>하이퍼스케일러가 용량과 칩을 안으로 가져갈 때 현물 임대가 남는지가 반증이다. 장기 약정 잔고는 이 카드의 수요 분모가 아니다.</p></div>
+<div class="floor"><p class="body">③ 서한은 현물이 불황이나 금지 때 먼저 잘린다고 적는다. 그 문장은 위험 진술이다. 마이크로소프트 외부 약정 재검토와 아이렌 납품 지연은 장기 계약 쪽 기록이라, 그 페이지의 테제 status는 여기서 바꾸지 않는다. 판정은 2027-06-30에 자체칩 가동 공시와 현물 체결가를 같이 볼 때다.</p></div>
+</section>
+<section id="z4">
+<div class="zone-head"><div class="z-num">SECTION 04</div><h2>배경 — 서한과 13F</h2>
+<p>Situational Awareness LP Letter 5(2026-11-24)는 ③ 펀드 서한이다. 13F는 9/30 보고분(제출 11/16)이다. 둘 다 이 카드의 확정 근거가 아니다.</p></div>
+<div class="floor">
+<p class="body">13F 정보표(①, accession 0000935836-26-000610)에서 읽은 것: 샤론AI 보통주 8,070,950주(value 440,673,870달러), 아이렌 보통주 527,864주(21,579,080달러), 네비우스 콜 6건(기초주식 합 1,410,000주, value 합 332,590,800달러). 콜 숫자는 기초자산이지 프리미엄이 아니다. 코어위브 행은 없다. 메모리 ETF·샌디스크 콜은 이 테마로 가져오지 않는다. 9/30 이후 보유는 이 표에 없다.</p>
+<p class="body">서한(③)이 말하는 서명 용량 1.0~1.2배, kWh 1.66 대 26, 샤론 바닥 약 49억 달러와 상단 50% 공유, 10~50배는 펀드 주장이다. PDF는 배포 금지 문구가 있어 저장하지 않았다. 시계열은 <a href="../wiki/ai-finance/spot-compute.md">wiki/ai-finance/spot-compute.md</a>.</p>
+<p class="body"><b>연결</b> — 코어위브·네비우스·아이렌 카드는 새로 만들지 않았다. 빅테크 캐펙스·메모리·앤트로픽·채굴 전환 페이지의 테제 status는 이 커밋에서 그대로다.</p>
+</div>
+</section>
+<div class="wrap" style="margin-top:22px;padding:14px 16px;border:1px solid rgba(128,128,128,.3);border-radius:6px"><b>업데이트 타임라인</b><br>
+▸ 2026.11.30: <b>페이지 신설 — Kenneth 승인 현물 컴퓨트 별도 관찰 테마 · T1~T3 status 관측 · r-20261130-01</b><br>
+</div>
+<footer>
+  <p>ourprochoi Research Archive · 관측 카드 · 2026-11-30</p>
+  <p style="margin-top:6px">판단 카드는 brain/theses.json에서 렌더한다. 손으로 고치지 않는다.</p>
+</footer>
+</div>
+</body>
+</html>

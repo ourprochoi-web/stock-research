@@ -10566,11 +10566,15 @@
       "business_grade": "③(후보 · 2026-10-01 JPM)",
       "status": "후보",
       "pages": [
-        "national-strategy/ns_bigtech_capex_roi.html"
+        "national-strategy/ns_bigtech_capex_roi.html",
+        "ai-infra/ai_infra_theme_spot_compute.html"
       ],
       "theses": [
         "national-strategy/ns_bigtech_capex_roi.html#T2",
-        "national-strategy/ns_bigtech_capex_roi.html#T4"
+        "national-strategy/ns_bigtech_capex_roi.html#T4",
+        "ai-infra/ai_infra_theme_spot_compute.html#T1",
+        "ai-infra/ai_infra_theme_spot_compute.html#T2",
+        "ai-infra/ai_infra_theme_spot_compute.html#T3"
       ],
       "intake": [
         "u-20261001-tg-25593",
@@ -10579,7 +10583,7 @@
         "c-20261009-183610-65807"
       ],
       "tracked_price": false,
-      "note": "정본 테제 페이지 없음. name_index 코드는 CRWV.O, 카드 키는 CRWV. 선행 +25%·$40M/MW·비GPU ARR은 r-20260926-25. 비중·집행 아님.",
+      "note": "정본 테제 페이지 없음. name_index 코드는 CRWV.O, 카드 키는 CRWV. 선행 +25%·$40M/MW·비GPU ARR은 r-20260926-25. 비중·집행 아님. 2026-11-30 현물 컴퓨트 관측 연결: ai-infra/ai_infra_theme_spot_compute.html. 기존 테제 status는 안 바꿈.",
       "watch": [
         {
           "date": "2026-11-11",
@@ -10908,18 +10912,22 @@
       "business_grade": "②(회사 뉴스룸 · 2026-10-01)",
       "status": "후보",
       "pages": [
-        "ai-infra/ai_dc_miner_conversion.html"
+        "ai-infra/ai_dc_miner_conversion.html",
+        "ai-infra/ai_infra_theme_spot_compute.html"
       ],
       "theses": [
         "ai-infra/ai_dc_miner_conversion.html#T3",
-        "ai-infra/ai_dc_miner_conversion.html#T4"
+        "ai-infra/ai_dc_miner_conversion.html#T4",
+        "ai-infra/ai_infra_theme_spot_compute.html#T1",
+        "ai-infra/ai_infra_theme_spot_compute.html#T2",
+        "ai-infra/ai_infra_theme_spot_compute.html#T3"
       ],
       "intake": [
         "u-20261001-tg203707-01",
         "u-20261001-tg203707-02"
       ],
       "tracked_price": false,
-      "note": "정본 테제 페이지 없음. name_index 코드는 NBIS.O, 카드 키는 NBIS. architecture_war T1 언급은 있으나 이번 인수와 비접촉이라 page# 로 라우팅하지 않음. 비중·집행 아님.",
+      "note": "정본 테제 페이지 없음. name_index 코드는 NBIS.O, 카드 키는 NBIS. architecture_war T1 언급은 있으나 이번 인수와 비접촉이라 page# 로 라우팅하지 않음. 비중·집행 아님. 2026-11-30 현물 컴퓨트 관측 연결: ai-infra/ai_infra_theme_spot_compute.html. 기존 테제 status는 안 바꿈.",
       "watch": [
         {
           "date": "2026-11-07",
@@ -14684,15 +14692,19 @@
       "business_grade": "③(후보 · 2026-10-09 중계 · 10-K 미대조)",
       "status": "후보",
       "pages": [
-        "ai-infra/ai_dc_miner_conversion.html"
+        "ai-infra/ai_dc_miner_conversion.html",
+        "ai-infra/ai_infra_theme_spot_compute.html"
       ],
       "theses": [
         "ai-infra/ai_dc_miner_conversion.html#T1",
         "ai-infra/ai_dc_miner_conversion.html#T2",
-        "ai-infra/ai_dc_miner_conversion.html#T3"
+        "ai-infra/ai_dc_miner_conversion.html#T3",
+        "ai-infra/ai_infra_theme_spot_compute.html#T1",
+        "ai-infra/ai_infra_theme_spot_compute.html#T2",
+        "ai-infra/ai_infra_theme_spot_compute.html#T3"
       ],
       "tracked_price": false,
-      "note": "정본 페이지 없음. NVDA·MSFT 워치는 안 늘림. 비중·집행 아님.",
+      "note": "정본 페이지 없음. NVDA·MSFT 워치는 안 늘림. 비중·집행 아님. 2026-11-30 현물 컴퓨트 관측 연결: ai-infra/ai_infra_theme_spot_compute.html. 기존 테제 status는 안 바꿈.",
       "watch": [
         {
           "date": "2026-11-06",
@@ -25272,6 +25284,38 @@
           "rid": "r-20261126-25",
           "one": "FY26 순매출 477억$(+4%)·순이익 48.6억$, FY27 순이익 가이던스 45~52.5억$(관세 약 3억$ 포함), UAW 계약 만료 리스크. 본장 +4%.",
           "source": "t.me/insidertracking/70227"
+        }
+      ],
+      "folded": []
+    },
+    "SHAZ": {
+      "name": "Sharon AI",
+      "ticker": "SHAZ",
+      "market": "US",
+      "layer": "네오클라우드 · 현물 GPU 재판매",
+      "business": "호주 네오클라우드. GPU를 파트너 데이터센터에 두고 임대한다. 나스닥 SHAZ. 11/16 보도자료는 단기 현물 재판매와 장기 take-or-pay를 같이 적는다.",
+      "business_grade": "②(11/16 실적 보도자료 · 10-K 미대조 · 2026-11-30)",
+      "status": "후보",
+      "pages": [
+        "ai-infra/ai_infra_theme_spot_compute.html"
+      ],
+      "theses": [
+        "ai-infra/ai_infra_theme_spot_compute.html#T1",
+        "ai-infra/ai_infra_theme_spot_compute.html#T2",
+        "ai-infra/ai_infra_theme_spot_compute.html#T3"
+      ],
+      "intake": [
+        "u-20261130-spot-compute"
+      ],
+      "tracked_price": false,
+      "note": "정본 회사 페이지 없음. 현물 컴퓨트 관측 테마에 연결. 서한의 10~50배·49억$ 바닥은 ③이라 사업 설명에 넣지 않음. 비중·집행 아님.",
+      "watch": [
+        {
+          "date": "2026-11-30",
+          "grade": "①",
+          "rid": "r-20261130-01",
+          "one": "① 11/16 보도자료: 3Q 매출 990만$·순손실 4,380만$·현금 13억$(9/30). TCV 약 96억$는 AICP 바닥가 포함. GPU 담보 3.56억$, 쿠폰 없음.",
+          "source": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226052382/ex99-1.htm"
         }
       ],
       "folded": []

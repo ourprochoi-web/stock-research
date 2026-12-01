@@ -14,6 +14,7 @@
 | companies | [dnd-pharmatech-nly01](companies/dnd-pharmatech-nly01.md) | 디앤디파마텍 NLY01 신경교종 전임상(UCSF 프리프린트)·적응증 확장 |
 | memory | [hbm-structure](memory/hbm-structure.md) | HBM 수요 산식·패키징 · 루빈 HBM4 19.2TB/s 사양(10/26) |
 | ai-finance | [dc-financing-credit](ai-finance/dc-financing-credit.md) | CDS·채권·차입 지표 · 메타 350억$ 주식 조달(10/26) |
+| ai-finance | [spot-compute](ai-finance/spot-compute.md) | 현물 GPU 임대 단가·kWh·담보 조달 이력. 서한 5는 ③, 9/30 13F는 보고 보유 |
 | ai-finance | [nvidia-compute-financing](ai-finance/nvidia-compute-financing.md) | 엔비디아 금융 플랫폼 5,000억+·잔존가치 지원·오픈AI 보증 · 11/15 WSJ 지원 축소·UBS 500억$+ · WSJ 5,000억$ 집행 0·브로드컴 보증 75~85%(11/19) |
 | optics | [optics-interconnect-basics](optics/optics-interconnect-basics.md) | 800G/1.6T·CPO |
 | power | [transformer-grid](power/transformer-grid.md) | 변압기·송전 · ISO-NE 대형부하 FERC안·BAAJA·SKT–효성 MOU(11/16) · BAAJA 수정안 69대27·FERC 5권역 제출·효성 난퉁 250대(11/19) |
