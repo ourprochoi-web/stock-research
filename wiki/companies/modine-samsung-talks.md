@@ -1,4 +1,5 @@
 # 모딘(MOD) — 삼성전자 인수 협상 보도
+related: entity:MOD · entity:005930
 
 배경 축적용. 한 줄 = `날짜 · 출처 · 등급 · 내용`. 판단은 brain/routing.
 
