@@ -37,3 +37,8 @@ related: AI capex 테제 · entity:NVDA
 | 2026-11-17 | 에포크AI · 블룸버그 인텔리전스(문화일보) (routing r-20261117-33) | B | 구글 TPU | 브로드컴 3Q TPU 생산 약 80만 개(QoQ +65%) · 구글 TPU 관련 매출 올해 약 120억$→2028 1,350억$+ 전망(BI) |
 | 2026-11-18 | 골드만 2027 미국 주식 전망(채널 t.me/insidertracking/69594) (routing r-20261118-21) | B | 하이퍼스케일러 capex 2026 8,870억$(+105%)·2027 1조4,020억$(+58%)·2028 1조5,430억$(+10%). |
 | 2026-11-18 | BofA 11월 FMS(한화 임혜윤 t.me/YeouidoStory2/119942·채널 69595) (routing r-20261118-21) | C | 설문: 기술주 비중확대 순 12%(10월 37%, 2006년 이후 최대 감소), AI 과잉투자 순 38% 사상 최고, 52%가 6개월 내 하이퍼스케일러 capex 축소 발표 예상. |
+| 2026-09 | Bain & Company, Technology Report 2026 (2026.9) · intake/files/broker/2026-12-03/bain_tech_report_2026_요약.md | B | 하이퍼스케일러 5사(오라클 포함) 2026 capex | 최대 7,800억$ |
+| 2026-09 | Bain & Company, Technology Report 2026 (2026.9) · intake/files/broker/2026-12-03/bain_tech_report_2026_요약.md | B | 2031 AI 인프라 연간 투자(추정) | 1.5조$(추정). capex/매출 25%이면 필요 매출 6조$(추정) vs 가시권 1.2~1.8조$(추정) |
+| 2026-09 | Bain & Company, Technology Report 2026 (2026.9) · intake/files/broker/2026-12-03/bain_tech_report_2026_요약.md p.16~22 | B | 1GW 도달·2030 IT 용량(추정) | 1GW 도달 1~3.6년. 2030 +150GW IT 용량(80→230GW 기본 시나리오, 연평균 ~30GW)(추정) |
+
+CONFLICT: Bain 2026.9(③, B) 2030 +150GW는 IT 용량(2025 약 80GW→2030 기본 약 230GW, 연평균 ~30GW); SemiAnalysis 2026-10-19(B, 중국 제외) 2026 25GW / 2027 +50GW — IT 용량 대 총 설비 MW 정의 차이(~1.42배). 화해 없음.
