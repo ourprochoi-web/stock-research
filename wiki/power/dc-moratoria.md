@@ -32,3 +32,6 @@ related: ai-infra/ai_power_infra_investment_map.html#T3 · AI capex 테제
 | 2026-11-10 | 모건스탠리 채널 전언 t.me/YeouidoStory2/119568 (routing r-20261110-73) | C | 약 5GW가 2028→2029 이연, 미국 2028년 DC 증설 24.9→19.9GW. 연방 전면 중단 가능성은 낮게 봄 |
 | 2026-11-18 | 배런스(채널 t.me/insidertracking/69683) · 로이터(t.me/BrainlessCollector/3879) · 채널 t.me/jshparkfund/1701·1702 (routing r-20261119-23·35) | B | 텍사스 TCEQ 신규 DC 대기허가 심사 재개(11/16) — 8월부터 중단. 스페이스X 750MW 가스터빈 35기 허가 포함. 세제 인센티브는 사라진 상태, 새 주정부 출범 몇 주 전(배런스). |
 | 2026-11-11 | 채널 t.me/jshparkfund/1708 (routing r-20261119-35) | B | 오리건 우마틸라 시·카운티, 주정부 신규·증설 DC 환경허가 중단 해제 청원 법원 제출. |
+| 2026-09 | Bain & Company, Technology Report 2026 (2026.9) · intake/files/broker/2026-12-03/bain_tech_report_2026_요약.md p.16~22 (원출처 미표기) | C | 미국·유럽 | 2026 1Q 지역 반대 최소 75건·1,300억$ 차단·지연(2025 연간 1,560억$). 뉴욕이 7월 최대 규모 데이터센터 건설을 미국 최초로 중단했다는 서술, 14개 주 유사 법안. 아일랜드·네덜란드·덴마크는 신규 계통 연결 제한. |
+
+CONFLICT: Bain 2026.9(원출처 미표기, C) 2026 1Q 최소 75건·1,300억$ 차단·지연(2025 연간 1,560억$); 기존 집계 $64B·86건(ai-infra 전력 지도 T3 falsifier·event, 테제 문장) — 모집단 상이. 기존 수치 미수정.
