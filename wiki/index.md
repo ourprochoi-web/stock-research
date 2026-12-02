@@ -116,6 +116,7 @@
 | companies | [lg-chem-lges-stake](companies/lg-chem-lges-stake.md) | LG화학의 LG엔솔 지분 처분(PRS 2년·약 2.5조) |
 | optics | [optical-deals-ma](optics/optical-deals-ma.md) | 광통신 M&A·딜 이력(마벨–루멘텀 협상 10/28) |
 | policy | [us-section-232-actions](policy/us-section-232-actions.md) | 미 Section 232 로보틱스·산업기계 포고문(180일 협상)·태양광 최저수입가격 |
+| policy | [us-permitting-reform](policy/us-permitting-reform.md) | 미 연방 에너지·기반시설 인허가 개혁법(BAAJA) 의회 통과·조항 이력 |
 | policy | [us-ai-datacenter-tax-bills](policy/us-ai-datacenter-tax-bills.md) | 미 AI·DC 세제 법안(S.5054 보너스 감가상각 제외·S.5518 초과이익세) |
 | policy | [korea-mandatory-tender-offer](policy/korea-mandatory-tender-offer.md) | 의무공개매수제 50%+1주 vs 100%·안분 논쟁(대통령 X 10/28) |
 | ai-models | [ai-training-data-market](ai-models/ai-training-data-market.md) | AI 학습 데이터 벤더·스피릿 데이터 경매(구글 1,000만$) |

@@ -9,3 +9,4 @@ related: entity:NSCALE · entity:MSFT · entity:ANTHROPIC · ai-sw/ai_sw_company
 | 2026-11-14 | S-1/A(SEC EDGAR, 2026-11-12) intake/files/web/2026-11-14/nscale_s1a.md (routing r-20261114-01) | A | 정정본 기준 active 64억$·active+contracted 1,058억$ TCV(2025-12-31: 5억$·380억$). 가중평균 선수금 TCV의 약 20~21%, 가중평균 계약기간 약 5.7년. GPU active 약 5만·active+contracted 약 46.1만, DC active 7곳·contracted 10곳 |
 | 2026-11-14 | 같은 S-1/A | A | 마이크로소프트 SOW 최대 약 438억$(2033-12까지, 연장 옵션 제외). 32.2억$ SOW 1건 종료 — 영국 로턴 사이트 전력 공급자가 접속일·전력 배정을 철회(다른 SOW 영향 없음) |
 | 2026-11-14 | 같은 S-1/A | A | 앤트로픽 계약 최대 약 446억$(2026-08-25, Vera Rubin NVL72). 이행 자금 조달 약정 미확보. Building 2 권리 9/29 행사·60일 협상 |
+| 2026-12-02 | 채널 요약 t.me/Samsung_Global_AI_SW/5191 (routing r-20261202-12) | B | 텐센트·바이트댄스 등 중국 기업과 약 30억$ 미공개 컴퓨팅 임대 계약 보도 — 텐센트 인도네시아 DC GB300 6,000개(2027 초, 24MW의 절반), 바이트댄스 아이슬란드(16MW)·오슬로, 최소 30MW. 11/19 수출통제로 라이선스 필요·90일 유예. S-1에 중국 고객 3곳 미명시. 350억$ IPO 추진. |

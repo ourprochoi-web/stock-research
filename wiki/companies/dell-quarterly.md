@@ -10,3 +10,4 @@ related: entity:DELL · national-strategy/ns_bigtech_capex_roi.html#T1 · hbm-pa
 | 2026-11-24 | CNBC(LSEG 컨센) (routing r-20261125-04) | B | 컨센: 3Q 매출 493.2억·EPS 6.59 / 4Q 매출 536.1억·EPS 7.50. ISG 컨센 352.7억. |
 | 2026-11-24 | Motley Fool 콜 녹취 (routing r-20261125-04) | B | 콜: AI 주문마다 자금·최종고객·수출통제·부지·전력 접근 실사(PO 시점·생산 전 두 번), 지난 4분기 1,800억$ 전환, 파이프라인은 백로그의 수 배. |
 | 2026-11-25 | 채널 t.me/insidertracking/70224 (routing r-20261126-13) | B | 자사주 매입 승인 250억$ 추가, 잔여 승인 한도 약 310억$. |
+| 2026-12-01 | X @psinvestor x.com/psinvestor/status/2127862802899677226 (u-20261202-x03, routing r-20261202-03) | C | (주장) COO 클라크 UBS: 최근 4개 분기 AI 주문 1,800억$, 5분기 파이프라인 확대. 3,000$ 미만 서버(대수 20%·매출 2%)가 사라짐. |
