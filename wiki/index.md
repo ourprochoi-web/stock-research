@@ -41,6 +41,7 @@
 | policy | [korea-crypto-tax](policy/korea-crypto-tax.md) | 가상자산 과세 2020 도입·3회 연기·250만 공제 22%·2027 시행·2029 연기안 |
 | policy | [korea-crypto-transfer-reporting](policy/korea-crypto-transfer-reporting.md) | 외국환거래법 개정 12/3 시행·가상자산 국경 간 이전 한은 보고·스테이블코인 「지급수단」 개정 추진(편람 초안 완화 재논의) |
 | policy | [kosdaq-penny-stock-delisting](policy/kosdaq-penny-stock-delisting.md) | 코스닥 동전주 상폐 5곳 정리매매 보류·가처분 이력 |
+| policy | [korea-kosdaq-segments](policy/korea-kosdaq-segments.md) | 코스닥 승강제 셀렉트·스탠더드·관리군, 정원 없는 절대평가 보도(한경 10/22) |
 | space | [space-startup-funding](space/space-startup-funding.md) | 분기별 우주 스타트업 투자(세라핌)·주요 라운드 |
 | space | [starlink-mobile-spectrum-sites](space/starlink-mobile-spectrum-sites.md) | 스타링크 모바일 주파수(에코스타·그레인·트라이스타)·지상 사이트 협상 이력 |
 | macro | [china-activity-data](macro/china-activity-data.md) | 중국 분기 GDP·월간 활동지표·위안 고시 이력 |
@@ -50,6 +51,7 @@
 | industry | [newspaper-digital-transition](industry/newspaper-digital-transition.md) | 신문 디지털 전환·NYT 모델·김동환 신문사 시도 |
 | industry | [microneedle-glp1-patch](industry/microneedle-glp1-patch.md) | 마이크로니들 패치형 GLP-1 개발 동향(대웅·라파스·릴리 특허) |
 | industry | [korea-outbound-travel-2026](industry/korea-outbound-travel-2026.md) | 한국인 해외여행: 동남아 −·일본 중국 +, 모두투어·하나투어 3Q, 유류할증료 27단계, 중국 무비자 2026-12-31 |
+| industry | [k-beauty-europe-distribution](industry/k-beauty-europe-distribution.md) | 식약처 1~9월 화장품 수출 111억$(+31.1%)·영국 부츠·유럽 유통(방송 C) |
 | energy | [diesel-market](energy/diesel-market.md) | 경유 수급·중국 수출 쿼터·러시아 딜·EIA 가동률 |
 | macro | [france-fiscal-bonds](macro/france-fiscal-bonds.md) | 프랑스 OAT·분트 스프레드·등급 일정 |
 | macro | [policy-rate-outlook](macro/policy-rate-outlook.md) | 연준·한은 정책금리·원/달러 연말 전망 이력 |

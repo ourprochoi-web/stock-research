@@ -14,12 +14,18 @@ on:
       - "intake/*.jsonl"
       - "AGENTS.md"
       - ".githooks/check_*.py"
+      - "wiki/**"
+      - "scripts/check_wiki.py"
+      - ".github/workflows/brain-check.yml"
   pull_request:
     paths:
       - "brain/**"
       - "intake/*.jsonl"
       - "AGENTS.md"
       - ".githooks/check_*.py"
+      - "wiki/**"
+      - "scripts/check_wiki.py"
+      - ".github/workflows/brain-check.yml"
   workflow_dispatch:
 
 permissions:
@@ -41,3 +47,6 @@ jobs:
       - name: facts ↔ 페이지 (경고)
         if: always()
         run: PYTHONIOENCODING=utf-8 python3 .githooks/check_facts.py | tee -a "$GITHUB_STEP_SUMMARY" || true
+      - name: wiki 비정본 린트 (경고)
+        if: always()
+        run: PYTHONIOENCODING=utf-8 python3 scripts/check_wiki.py | tee -a "$GITHUB_STEP_SUMMARY" || true

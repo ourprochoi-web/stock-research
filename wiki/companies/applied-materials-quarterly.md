@@ -1,4 +1,5 @@
 # 어플라이드 머티리얼즈 분기 실적
+related: entity:AMAT
 
 배경 축적용. 한 줄 = `날짜 · 출처 · 등급 · 내용`. 판단은 brain/routing.
 

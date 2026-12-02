@@ -6,8 +6,25 @@
 ## 규칙
 - 한 주제 = 한 페이지, 한국어, kebab-case 파일명 (`wiki/<영역>/<주제>.md`).
 - 모든 사실 줄: `날짜 · 출처(경로/URL) · 등급` — 등급: **A** 공시·1차자료 / **B** 증권사·언론 / **C** 출연자·게시자 주장(미검증) / **ASR** 자동자막 기반.
-- **append-only, 날짜순.** 고치지 않고 정정 줄을 아래에 덧붙인다.
+- **append-only, 날짜순.** 고치지 않고 정정 줄을 아래에 덧붙인다. 사실 줄은 지우지 않는다.
 - 상단 `related:` 에 관련 brain thesis/entity 키(예: `entity:LGES`, `memory_cycle#T1`).
+- **대형 페이지(8KB 초과).** 상단 `## 현재 그림`을 유지한다. 30줄 이내 — 최신 수치·날짜·출처·충돌·대체를 요약한다. 본문은 기존 날짜순 append-only 를 유지하고, 사실 줄은 삭제·변조하지 않는다.
+- **같은 지표의 상충 수치**는 한 줄로 병기한다. `CONFLICT: <출처A, 날짜> …; <출처B, 날짜> …`. 공시(① · 등급 A)와 리포트·발언(②③ · 등급 B·C)을 구분한다. 페이지에 없는 화해나 추측은 넣지 않는다.
+- **신규 페이지**부터 최소 frontmatter 를 둔다. `name`(본문 첫 `# 제목`과 같게) · `description` · `aliases` · `related`. 기존 페이지는 일괄로 옮기지 않는다. `aliases` 는 대소문자를 무시하고 중복하지 않는다.
+- `scripts/check_wiki.py` 는 위 항목을 경고만 한다. 기본 exit 0. `--strict` 일 때만 비정상 종료한다.
+
+신규 페이지 frontmatter 예:
+
+```yaml
+---
+name: 페이지 제목
+description: 한 줄 요지
+aliases: []
+related:
+  - entity:KEY
+  - path/page.html#T1
+---
+```
 
 ## 패킷 → 위키 덧붙이기 절차
 1. 패킷(유튜브 daily · 텔레그램 `pull_*_new.md` · X `packets/*-lead.txt`)을 읽는다.
