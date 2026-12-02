@@ -1,0 +1,17 @@
+아마존, 프런티어 오픈 웨이트 모델 Ergo 공개  : 기업용 AI 에이전트 및 소프트웨어 개발에 특화된 추론 모델 Ergo 공개. MoE 아키텍처 기반으로 전체 파라미터 1.1조 개, 활성 파라미터 550억 개, 컨텍스트 윈도우 100만 토큰, 최대 출력 12.8만 토큰 지원  : 7개 코딩 벤치마크 모두에서 미국 오픈 웨이트 모델 중 1위, 글로벌 오픈 웨이트 모델 중 1~2위 기록. DeepSWE(74.2%)와 AutomationBench-AA(70.0%)에서는…아마존 Ergo, 미국 오픈 웨이트 모델 중 최고 성능 달성
+
+: AAII 기준 38점 기록. 미국 오픈 웨이트 모델 중 Inkling 2 Small(31점), Muse Spark Open(25점)을 앞서며 독점 모델인 GPT-6.1 Terra(medium)와 동일한 점수 달성
+
+: MoE 아키텍처 기반 전체 1.1조 개, 활성 550억 개 파라미터. 100만 토큰 컨텍스트 윈도우 및 텍스트 입출력 지원
+
+: 코딩 벤치마크 Terminal-Bench 4.1에서 49%, FrontierCode 2.0.1에서 29% 기록. Inkling 2 Small(각각 14%, 25%) 대비 우위
+
+: 전문 업무 평가 AA-Briefcase에서 Elo 1,633점 기록. AutomationBench에서는 부분 점수 기준 69%, 완전 통과 기준 40% 달성
+
+: Intelligence Index 평가 기준 출력 토큰 사용량 13.9만 개로 Inkling 2 Small(15만 개) 대비 적지만, 동일한 성능의 GPT-6.1 Terra(1.1만 개) 대비 약 12.6배
+
+: 평가 작업당 비용은 1.64달러로 Inkling 2 Small(1.18달러) 대비 높지만 성능도 우위. API 가격은 100만 토큰당 입력 1달러, 출력 3달러
+
+: Amazon Bedrock 및 Hugging Face를 통해 제공. 계열사 합산 12개월 매출 2,000만 달러 초과 MaaS 사업자는 별도 라이선스 계약 필요
+
+https://x.com/artificialanlys/status/2127880592868229498

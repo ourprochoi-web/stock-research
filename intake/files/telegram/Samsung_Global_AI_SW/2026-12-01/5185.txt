@@ -1,0 +1,17 @@
+스페이스X, Cursor를 Grok Build로 리브랜딩 및 AI 코딩 제품 통합
+
+: 지난 8월 Cursor 인수를 완료한 스페이스X는 양사의 제품 및 ML 조직 통합에 이어 AI 코딩 제품을 Grok Build 브랜드로 일원화
+
+: 기존 Cursor는 Grok Build 데스크톱 앱으로 전환되며, IDE 및 서드파티 모델 지원 등 핵심 사용 경험은 유지
+
+: Grok 브랜드 산하 제품군을 Grok(범용 AI 어시스턴트), Grok Build(AI 코딩), Grok Bot(범용 지식 노동 AI 팀원), Grok API(음성 및 이미지 등), Grok Origin(에이전트 중심 코드 저장소) 등 5개로 재편
+
+: Grok Build의 핵심 인터페이스인 Agents Window를 전면 재설계. VS Code 내부 구조에 대한 의존성을 제거하고 수백 개의 에이전트를 병렬 관리할 수 있도록 구축. 메모리 사용량 감소 및 응답성 3배 개선
+
+: 주요 신규 기능으로 팀 단위 멀티 에이전트 협업(Projects), 애플리케이션 호스팅 및 배포(Apps), 자체 에이전트 구축(Agents SDK), 로컬 및 클라우드 컴퓨터 사용(Computer Use) 등 추가
+
+: 터미널 제품인 Grok Build TUI에도 Cursor의 에이전트 하네스를 적용. 앤트로픽, 구글 및 오픈 모델 지원과 수백 개 에이전트 병렬 실행, 동적 메모리, 에이전트 간 메시징, 모바일 원격 제어 기능 제공
+
+: Claude Code의 기존 설정을 가져오거나 Claude Code 및 Codex의 작업 세션을 그대로 이어갈 수 있는 기능도 지원. 경쟁 AI 코딩 제품 사용자 유입을 위한 전환 장벽 완화 전략
+
+https://grok.com/news/cursor-is-now-grok-build
