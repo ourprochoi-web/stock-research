@@ -11,3 +11,6 @@ related: national-strategy/ns_bigtech_capex_roi.html#T2 · #T4 · entity:GOOGL �
 | 2026-11-01 | 마이크로소프트 IR FY27 1Q 보도자료 intake/files/web/2026-11-01/msft_fy27q1_press_release.md (routing r-20261101-03) | A | MSFT | 상업 RPO | 6,770억$(+73%) · 영업CF 580억$ − PP&E 393.67억$ = FCF 약 186억$ |
 | 2026-12-01 | press.aboutamazon.com 제안·가격결정 보도자료 · intake/files/web/2026-12-02/amzn_cb.md (routing r-20261202-08) | A | 아마존 | 전환사채 | 130억$(+옵션 20억$) 0.75% 2030-01-15 만기, 전환가 약 341.23$(12/1 종가 262.48$ 대비 +30%), 캡드콜 약 13.85억$, 결제 12/4 |
 | 2026-12-02 | 순살 12/2 intake/files/soonsal/2026/1202.html (c-20261202-01) | B | 아마존 | 회사채·크레딧 배경 | 올해 회사채 970억$·7월 250억$ 회사채는 금리 가산. 장기부채 1,810억$(작년 말의 2.6배). 미 AA 평균 가산금리가 A보다 높아지기 직전(역전 시 사상 처음) |
+| 2026-12-03 | 채널 t.me/insidertracking/70836 (c-20261203-t15, routing r-20261203-10) | B | 아마존 | 임차 DC 제3자 금융 | 블랙스톤 디지털 인프라 트러스트, 아마존 임차 DC 지배지분 인수 지원 약 7.2억$ CMBS 추진 |
+| 2026-12-03 | 순살 12/3 intake/files/soonsal/2026/1203.html (c-20261203-01) (The Information 인용, routing r-20261203-14) | B | 오픈AI | 현금 소진 | 2026 약 450억$(연초 계획 대비 약 +80%), 2027 400억$ 추가 예정 |
+| 2026-12-03 | 채널 t.me/Samsung_Global_AI_SW (c-20261203-t26) | B | 코어위브 | 메타 계약 담보 대출 | 43억$ 대출에 80억$+ 투자 수요, 조달 일정 앞당김 |

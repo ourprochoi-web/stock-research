@@ -170,3 +170,5 @@
 | companies | [samsung-taylor-fab](companies/samsung-taylor-fab.md) | 삼성 테일러 1·2공장 일정(2공장 2030 양산·2022 서류 2034)·美 35% 세액공제 착공 시한·S.5809 |
 | power | [gas-turbine-orders](power/gas-turbine-orders.md) | 대형 가스터빈 수주·공급 이력(두산 380MW 미 DC 수출 2025-10 2기·2026 12기) |
 | cybersecurity | [post-quantum-crypto](cybersecurity/post-quantum-crypto.md) | 양자내성 암호 표준(ML-KEM·ML-DSA)과 AI 암호 연구 이력(앤트로픽 격자 논문 4편 12/1·오픈AI 연구 중단 전언) |
+| industry | [china-ai-chip-substitution](industry/china-ai-chip-substitution.md) | 중국 빅테크 엔비디아 예산 국산 전환(텐센트 최대 50%)·RTX Pro 5500 중국 주문·SMIC 제약 |
+| ai-capex | [hyperscaler-custom-silicon](ai-capex/hyperscaler-custom-silicon.md) | 하이퍼스케일러 자체칩·TPU 외부 유통(Trainium3SR SRAM 결합·Trainium4·크럭스 375MW) |
