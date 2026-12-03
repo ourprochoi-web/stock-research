@@ -40,5 +40,7 @@ related: AI capex 테제 · entity:NVDA
 | 2026-09 | Bain & Company, Technology Report 2026 (2026.9) · intake/files/broker/2026-12-03/bain_tech_report_2026_요약.md | B | 하이퍼스케일러 5사(오라클 포함) 2026 capex | 최대 7,800억$ |
 | 2026-09 | Bain & Company, Technology Report 2026 (2026.9) · intake/files/broker/2026-12-03/bain_tech_report_2026_요약.md | B | 2031 AI 인프라 연간 투자(추정) | 1.5조$(추정). capex/매출 25%이면 필요 매출 6조$(추정) vs 가시권 1.2~1.8조$(추정) |
 | 2026-09 | Bain & Company, Technology Report 2026 (2026.9) · intake/files/broker/2026-12-03/bain_tech_report_2026_요약.md p.16~22 | B | 1GW 도달·2030 IT 용량(추정) | 1GW 도달 1~3.6년. 2030 +150GW IT 용량(80→230GW 기본 시나리오, 연평균 ~30GW)(추정) |
+| 2026-12-03 | 채널 t.me/insidertracking (c-20261203-t16, routing r-20261203-06) | B | 미국 DC 건설 지출(10월, 연율) | 1,052억$ 사상 최고(원자료 인구조사국 건설지출 추정, 미대조) |
+| 2026-12-03 | 채널 t.me/Samsung_Global_AI_SW (c-20261203-t26, routing r-20261203-12) | B | 구글 조지아 컬럼비아 카운티 DC 캠퍼스 | 170억$ 계획 발표 |
 
 CONFLICT: Bain 2026.9(③, B) 2030 +150GW는 IT 용량(2025 약 80GW→2030 기본 약 230GW, 연평균 ~30GW); SemiAnalysis 2026-10-19(B, 중국 제외) 2026 25GW / 2027 +50GW — IT 용량 대 총 설비 MW 정의 차이(~1.42배). 화해 없음.
