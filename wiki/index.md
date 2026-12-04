@@ -170,3 +170,4 @@
 | companies | [samsung-taylor-fab](companies/samsung-taylor-fab.md) | 삼성 테일러 1·2공장 일정(2공장 2030 양산·2022 서류 2034)·美 35% 세액공제 착공 시한·S.5809 |
 | power | [gas-turbine-orders](power/gas-turbine-orders.md) | 대형 가스터빈 수주·공급 이력(두산 380MW 미 DC 수출 2025-10 2기·2026 12기) |
 | cybersecurity | [post-quantum-crypto](cybersecurity/post-quantum-crypto.md) | 양자내성 암호 표준(ML-KEM·ML-DSA)과 AI 암호 연구 이력(앤트로픽 격자 논문 4편 12/1·오픈AI 연구 중단 전언) |
+| policy | [us-senate-banking-nvidia-hearing-2026-12](policy/us-senate-banking-nvidia-hearing-2026-12.md) | 젠슨 황 상원 은행위 청문회(12/3 ET) — 밀수 시인·no-sell 테터 결정 진술·해거티 지배구조 「F」·러트닉 12/17 소환권·후속 일정(10-Q·정보위·NDAA 3법 상충) |
