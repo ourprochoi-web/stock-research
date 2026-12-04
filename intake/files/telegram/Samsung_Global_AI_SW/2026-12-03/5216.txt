@@ -1,0 +1,33 @@
+AWS, 오픈AI 및 앤트로픽과 엔터프라이즈 AI 파트너십 확대
+
+■ 공통: 온프레미스 AI 모델 제공
+
+: AWS AI Factories를 통해 고객 자체 데이터센터에서 오픈AI 및 앤트로픽의 프런티어 AI 모델을 제공
+
+: 고객은 데이터센터 공간과 전력을 제공하고, AWS는 Trainium 및 엔비디아 GPU 기반 전용 AI 인프라 구축과 운영을 담당
+
+: 기존 Amazon Bedrock API를 활용하며, 추론은 고객의 보안 경계 내부에서 수행. AWS Nitro v7을 통해 AWS 및 모델 제공업체의 고객 데이터 접근을 차단하고, 고객 데이터를 모델 학습에도 활용하지 않음
+
+■ 오픈AI: 사이버 보안 및 FDE 협력
+
+: Amazon Bedrock 내 GPT-6 Cyber 접근 확대 및 GPT-6.2 Cyber 출시 예정. 적격 필수 서비스 산업 고객당 5만 달러, 총 2,500만 달러 규모의 AWS 크레딧 제공
+
+: AWS Continuum과 오픈AI Daybreak를 통합해 코드 취약점 탐지 및 수정 지원
+
+: 양사 엔지니어가 고객 환경에 공동 투입되는 FDE(Forward Deployed Engineering) 서비스 출시. 클라우드 사업자와 AI 연구소 간 최초의 공동 FDE 서비스
+
+: 지난 6월 Bedrock 내 오픈AI 모델 제공 개시 이후 6개월 만에 전체 모델 제공업체 중 가장 빠른 성장세 기록. 주요 고객은 AlphaSense, Amgen, Autodesk, Box, JPMorgan Chase 등
+
+■ 앤트로픽: 온프레미스 및 관리형 에이전트 확대
+
+: 온프레미스 환경에서 Claude Opus, Sonnet, Haiku, Fable 모델 제공. Claude Code, Cowork, 채팅 서비스도 자체 데이터센터 내 추론을 활용하도록 설정 가능
+
+: 튀르키예 은행 Akbank, 브라질 리걸테크 Forlex, 에너지 기업 Petrobras 등이 온프레미스 도입 검토
+
+: Claude Managed Agents for Amazon Bedrock 프리뷰 출시. 앤트로픽의 에이전트 실행 프레임워크를 AWS가 직접 운영하는 완전관리형 서비스
+
+: 에이전트 데이터는 AWS 환경 내에 유지되며 앤트로픽과 공유하지 않음. 고객은 AWS IAM을 통해 에이전트별 접근 권한 통제 가능
+
+→ 프런티어 AI 모델의 온프레미스 제공을 통해 데이터 주권 및 보안 규제가 엄격한 산업으로 AI 활용 범위를 확대하는 동시에, 사이버 보안과 에이전트 구축 등 엔터프라이즈 AI 서비스 협력 강화
+
+https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises
