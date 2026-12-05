@@ -120,3 +120,5 @@ CONFLICT: <wsnext.com·gmt8press, 2026-10-16~17, 등급 B> SpaceX 5Y CDS 약 195
 | 2026-11-27 | 채널 정리 (routing r-20261127-06) | B | 소프트뱅크 5년 CDS | 534.6bp(4년 최고). 오픈AI 지분 담보 100억$ 차입 보도. |
 | 2026-11-25 | 로이터 via investing.com 「AI credit default swap spreads widen」 · stockanalysis.com · SquawkNews · intake/files/web/2026-11-29/ai_cds.md (routing r-20261129-04·05) | B | 5년 CDS 기록 | 오라클 356bp(+17bp, 1년 전 80bp 미만) · 코어위브 13.14%(S&P GMI 5년 부도확률 68%) · 알파벳·스페이스X 기록(수준 미공개) · 소프트뱅크 501bp(Markit, 2022-10 이후 최대). 오라클 11/25 장중 −6.3%(StreetInsider). |
 | 2026-11-28 | 밀퍼크 t.me/milperc (c-20261129-t24, routing r-20261129-04) | C | (주장) AI 부채 vs 은행 파산 | 마이클 버리가 AI 부채와 2007년의 유사성 분석 공유. 은행 파산과 AI 신용의 공통 원인은 조달 금리 상승이라는 주장. |
+| 2026-12-04 | FT 인용 t.me/insidertracking/70949 (c-20261205-t05, routing r-20261205-06) | B | 테라울프 HY | 앤트로픽 임대 켄터키 DC 캠퍼스 건설용 약 50억$ 하이일드 채권 발행 추진(금리 미공개) |
+| 2026-12-04 | 인텔 CFO 발언 t.me/insidertracking/70949 (routing r-20261205-05) | B | 인텔 유동성 | 약 700억$ — 파운드리 고객 일부가 선급금·지분 투자 제안, 추가 조달 불필요 |
