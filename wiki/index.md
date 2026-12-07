@@ -170,6 +170,8 @@
 | companies | [samsung-taylor-fab](companies/samsung-taylor-fab.md) | 삼성 테일러 1·2공장 일정(2공장 2030 양산·2022 서류 2034)·美 35% 세액공제 착공 시한·S.5809 |
 | power | [gas-turbine-orders](power/gas-turbine-orders.md) | 대형 가스터빈 수주·공급 이력(두산 380MW 미 DC 수출 2025-10 2기·2026 12기) |
 | cybersecurity | [post-quantum-crypto](cybersecurity/post-quantum-crypto.md) | 양자내성 암호 표준(ML-KEM·ML-DSA)과 AI 암호 연구 이력(앤트로픽 격자 논문 4편 12/1·오픈AI 연구 중단 전언) |
+| industry | [china-ai-chip-substitution](industry/china-ai-chip-substitution.md) | 중국 빅테크 엔비디아 예산 국산 전환(텐센트 최대 50%)·RTX Pro 5500 중국 주문·SMIC 제약 |
+| ai-capex | [hyperscaler-custom-silicon](ai-capex/hyperscaler-custom-silicon.md) | 하이퍼스케일러 자체칩·TPU 외부 유통(Trainium3SR SRAM 결합·Trainium4·크럭스 375MW) |
 | policy | [us-senate-banking-nvidia-hearing-2026-12](policy/us-senate-banking-nvidia-hearing-2026-12.md) | 젠슨 황 상원 은행위 청문회(12/3 ET) — 밀수 시인·no-sell 테터 결정 진술·해거티 지배구조 「F」·러트닉 12/17 소환권·후속 일정(10-Q·정보위·NDAA 3법 상충) |
 | ai-finance | [gpt-equity-history-db](ai-finance/gpt-equity-history-db.md) | 도이치뱅크 「From Railways to AI」(2026-11-30) — GPT 19개 프런티어 주식 이력·IT 중앙값 경로·경고 신호 5개(AI 3개 충족)·shakeout 8건 |
 | industry | [lng-carrier-newbuild-price](industry/lng-carrier-newbuild-price.md) | 한국 174K LNG선 척당 선가 시계열(11/6 2.47억$ 저점 → 12/2 2.49억$)·미국 LNG FID·대중 제재 2027-01-10 |

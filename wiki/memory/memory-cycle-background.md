@@ -98,3 +98,5 @@ CONFLICT: <마이크론 CEO TomorrowX, 2026-11-18, 등급 B> 2027 물량 약 75%
 | 2026-12-02 | X @psinvestor x.com/psinvestor/status/2127825061457666135 (u-20261202-x01, routing r-20261202-03) | C | (주장) 마이크론 CEO 메로트라 UBS 발언 인용: 「the floor has margins that are greater than the past peak margins」(계약 가격 하한의 마진이 과거 피크 마진보다 크다). |
 | 2026-12-01 | UBS 컨퍼런스 마이크론 발언 전재 t.me/insidertracking/71027·71058 (c-20261206-t12·t42, routing r-20261206-03) | B | 메로트라 CEO: 스마트폰용 낸드 생산에서 사실상 철수, 수익성 높은 데이터센터 SSD 중심으로 캐파 전환. 스마트폰용 D램 공급은 지속. |
 | 2026-11-30~12-04(주간) | 나스닥100 주간 t.me/insidertracking/71031 (c-20261206-t16) | B | 마이크론 +12.39%·샌디스크 +20.03%. 12/4 정규장 MU 727.08$(−4.47%)·SMH 440.79$(−6.05%)(네이버 일봉 A, intake/files/web/2026-12-06/optics_1204.md). |
+| 2026-12-03 | TrendForce DRAM spot(2026-12-03 18:10 GMT+8, Lead curl 확인) · intake/files/web/2026-12-03/dram_spot.md (routing r-20261203-27) | A | DDR5 16Gb 4800/5600 현물 평균 58.30$(−1.19%, 고 71.00/저 42.00) · DDR5 eTT 30.85$(−0.16%) · DDR4 16Gb 73.875$(−1.34%) · DDR4 8Gb 41.196$(−0.90%). 49주 4일 평균 59.18$(48주 60.73$ 대비 −2.55%). |
+| 2026-12-03 | 채널 t.me/insidertracking (c-20261203-t84) | C | (주장) 테슬라가 메모리 대역폭 문제로 AI4.5 칩 개발을 중단했다는 보도. |
