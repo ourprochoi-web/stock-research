@@ -182,3 +182,4 @@
 | ai-finance | [gpt-equity-history-db](ai-finance/gpt-equity-history-db.md) | 도이치뱅크 「From Railways to AI」(2026-11-30) — GPT 19개 프런티어 주식 이력·IT 중앙값 경로·경고 신호 5개(AI 3개 충족)·shakeout 8건 |
 | industry | [lng-carrier-newbuild-price](industry/lng-carrier-newbuild-price.md) | 한국 174K LNG선 척당 선가 시계열(11/6 2.47억$ 저점 → 12/2 2.49억$)·미국 LNG FID·대중 제재 2027-01-10 |
 | industry | [glp1-demand-side-effects](industry/glp1-demand-side-effects.md) | GLP-1 수요 측 파급 — 「스시자로」 국경 간 구매(11/12 반입 허용 → 대마도 차단)·식품 소비 구성 변화 |
+| battery | [china-battery-tax-policy](battery/china-battery-tax-policy.md) | 중국 리튬이온 수출 환급 13→9→6→0%(2027-01)·소비세 2→4%(2027-09)·60일 현금지급 규범(CATL 영업현금흐름) |
