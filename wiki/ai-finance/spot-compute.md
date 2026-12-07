@@ -15,3 +15,5 @@ related: entity:NBIS · entity:SHAZ · entity:CRWV · entity:IREN · ai-infra/ai
 | 2026-12-01 | X @NURadu_ (The Information 인용) x.com/NURadu_/status/2127460830170227174 (u-20261201-x03) | C | (주장) 다년 임대료 | 신규 미 수출통제 후 다년 GPU 임대료 최대 −40% · 서버 판매자 할인·납기 단축 · 중국 고객 예약 네오클라우드 용량 취소. 원 기사 미대조 |
 | 2026-12-01 | X @psinvestor x.com/psinvestor/status/2127831314762228086 (u-20261202-x02, routing r-20261202-03) | C | (주장) 재계약 단가 | 코어위브 CFO UBS: 첫 계약이 끝난 Hopper·Ampere 재계약 가격 +30~50% |
 | 2026-12-01 | X @psinvestor x.com/psinvestor/status/2127792337145454844 (u-20261202-x05) | C | (주장) 네비우스 2027 조달 | 약 1GW 증설 300~350억$ · 고객 선결제 170~200억$ · 메타·MS 계약 담보 100억$+ · 회수기간 1년 7개월(2Q 1년 10개월) |
+| 2026-12-03 | 블룸버그 인용 채널 t.me/Samsung_Global_AI_SW (c-20261203-t95, routing r-20261203-33) | B | TPU 임대(메타–크럭스 AI) | 약 375MW(크럭스 2027 공급 목표 500MW의 75%), 수백억$·5년 임대 논의 · 구글 클라우드와 별도 수백억$ 용량 계약 막바지 — 둘 다 미서명 |
+| 2026-12-02 | 순살 12/3 intake/files/soonsal/2026/1203.html (c-20261203-01) (Bitcoin Magazine 인용, routing r-20261203-23) | B | Hut 8 AI DC 임대 | 비공개 AI 모델 개발사와 18년·72억$ (MW 미공개) |
