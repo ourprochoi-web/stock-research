@@ -173,6 +173,9 @@
 | industry | [china-ai-chip-substitution](industry/china-ai-chip-substitution.md) | 중국 빅테크 엔비디아 예산 국산 전환(텐센트 최대 50%)·RTX Pro 5500 중국 주문·SMIC 제약 |
 | ai-capex | [hyperscaler-custom-silicon](ai-capex/hyperscaler-custom-silicon.md) | 하이퍼스케일러 자체칩·TPU 외부 유통(Trainium3SR SRAM 결합·Trainium4·크럭스 375MW) |
 | policy | [us-senate-banking-nvidia-hearing-2026-12](policy/us-senate-banking-nvidia-hearing-2026-12.md) | 젠슨 황 상원 은행위 청문회(12/3 ET) — 밀수 시인·no-sell 테터 결정 진술·해거티 지배구조 「F」·러트닉 12/17 소환권·후속 일정(10-Q·정보위·NDAA 3법 상충) |
+| power | [china-electricity-buildout](power/china-electricity-buildout.md) | 중국 석탄발전 1,243GW·화석 비중 중 60% vs 미 56~57%·전기국가 1부(12/5 신규) |
+| macro | [korea-housing-pf](macro/korea-housing-pf.md) | 서울 아파트 주간(송파 −0.57%·노원 +0.21%)·전세 95주·시행사 자기자본 3%·선분양 1969(12/5 신규) |
+| macro | [us-employment-monthly](macro/us-employment-monthly.md) | 미 비농업·실업률·시급 월별(FRED) · 11월 −6천·4.0%·+0.21%(12/5 신규) |
 | ai-finance | [openai-revenue-finances](ai-finance/openai-revenue-finances.md) | 오픈AI 연환산 매출·광고 ARR·현금·컴퓨트 약정·라운드 밸류 이력 (12/4) |
 | ai-models | [china-frontier-models](ai-models/china-frontier-models.md) | 중국 AI 모델(미니맥스·딥시크 등) 사양·가속기·가격 이력 (12/4) |
 | space | [spacex-tesla-merger](space/spacex-tesla-merger.md) | 스페이스X·테슬라 합병 협상 보도·주총 발언·밸류 추정 이력 (12/4) |

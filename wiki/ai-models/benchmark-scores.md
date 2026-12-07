@@ -19,3 +19,6 @@ related: ai-sw/ai_sw_overview.html#T1 · entity:ANTHROPIC · entity:OPENAI · en
 | 2026-12-02 | 채널 요약 t.me/Samsung_Global_AI_SW/5193·5194 (routing r-20261202-08) | B | 아마존 Ergo(오픈 웨이트, MoE 1.1조/활성 550억) | AAII / Terminal-Bench 4.1 / FrontierCode 2.0.1 / AutomationBench | 38 / 49% / 29% / 부분 69%·완전 40% | 미 오픈 웨이트 1위(Inkling 2 Small 31), GPT-6.1 Terra(medium)와 동점. 가격 입력 1$·출력 3$/100만 토큰 |
 | 2026-12-02 | 오픈라우터 인용 t.me/Samsung_Global_AI_SW/5192 (routing r-20261202-10) | B | Gemini 4 Neon | 토큰 중 코딩·SW 비중 | 77% | 3.8 Flash 20%·Argon 28%·Carbon 65%, GPT-6.2 Sol 71%·Astra 65% |
 | 2026-12-03 | 채널 요약 (c-20261203-t89, routing r-20261203-34) | B | Claude Fable 5.2 / GPT-6.2 Astra / Gemini 4 Neon | Artificial Analysis Progress Index | 368 / 365 / 361 | 구글 최고 점수 주당 상승 2/19~9/2 0.8점 → 9/29 이후 4.5점(5.6배) |
+| 2026-12-04 | 채널 t.me/Samsung_Global_AI_SW/5229 (routing r-20261205-10) | B | Z.ai GLM-5.4(7,500억, 루프 트랜스포머) | AAII | 42 | GLM-5.3 32 · Qwen4 Max 43 · Step 5 40 · 태스크당 5.08$ |
+| 2026-12-04 | 채널 t.me/Samsung_Global_AI_SW/5230 (routing r-20261205-10) | B | 미니맥스 M4(2.74조/활성 660억, 100만 토큰) | AAII | 47 | M3 19 · Kimi K3.1 Pro 와 중국 공동 1위 · 화웨이 Ascend 950DT·T-Head M890 활용 |
+| 2026-12-04 | 피차이 X 인용 t.me/Samsung_Global_AI_SW/5228 (routing r-20261205-07) | B | Gemini 4 Neon | API 누적 토큰 | 100조(2주) | 기존 최단 대비 50% 빠름 · Ultra 유료 구독 2배+ · Antigravity DAU +60% · 퍼플렉시티 2주 1.11조 |
