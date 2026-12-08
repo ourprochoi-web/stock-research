@@ -1,6 +1,6 @@
-# 이름 색인 — 종목·키워드 → 테제 · 엔티티 · facts (훅 생성 · 2026-12-01)
+# 이름 색인 — 종목·키워드 → 테제 · 엔티티 · facts (훅 생성 · 2026-12-08)
 
-추적 633개 · 테제가 걸린 이름 286 · 엔티티 있음 480 · facts 있음 87.
+추적 633개 · 테제가 걸린 이름 289 · 엔티티 있음 480 · facts 있음 87.
 라우팅할 때 이름으로 여기를 먼저 본다(§R2 ①). 테제 0인 이름에 정보가 오면 ⓒ 신규 — 배치처가 없다는 뜻이므로 판단을 세울지 버릴지 그 자리에서 정한다.
 
 | 시장 | 이름 | 코드 | 엔티티(반증) | 테제 | facts |
@@ -40,7 +40,7 @@
 | JP | THK | 6481.T | ✓ 반도체 설비 수요 둔화로 증익 설명이 깨지거나, 금액 없는 휴머노이드 언급만 쌓이는 것 | — | — |
 | JP | 나브테스코 | 6268.T | ✓ 산업용 로봇 사이클 둔화로 CS 수주가 전년비 감소 | robot_theme_supply_chain#T2 | — |
 | JP | 다이니폰인쇄 | 7912.T | ✓  | — | — |
-| JP | 롬 | 6963.T | ✓  | hbm_pkg_theme_memory_cycle#T2 | — |
+| JP | 롬 | 6963.T | ✓  | hbm_pkg_theme_memory_cycle#T2 · cyber_ai_security#T1 | — |
 | JP | 무라타(Murata) | 6981.T | ✓  | — | — |
 | JP | 무사시정밀 | 7220.T | ✓  | — | — |
 | JP | 미쓰비시전기 | 6503.T | ✓  | — | — |
@@ -79,7 +79,7 @@
 | KR | JYP엔터테인먼트 | 035900 | ✓  | — | — |
 | KR | KB금융 | 105560 | — | — | — |
 | KR | KG모빌리티 | 003620 | ✓  | — | — |
-| KR | KODEX AI전력핵심설비 | 487240 | — | — | — |
+| KR | KODEX AI전력핵심설비 | 487240 | — | kr_power_cross_valuation#T3 | — |
 | KR | KT | 030200 | ✓ 추가 해킹·과징금, 정부 요금 인하 압박, AIDC 투자 확대로 배당 축소면 해당 카드 중립→부정 재검토 | ai_korea_g3_sovereign_ai#T4 · ai_power_company_semi_ess_dc#T1 · ai_power_company_transformer_grid#T3 · ai_power_infra_investment_map#T2,T3 · kr_construction_datacenter#T2 · cyber_ai_security#T1,T3 | — |
 | KR | KT&G | 033780 | ✓  | — | — |
 | KR | KX하이텍 | 052900 | — | — | — |
@@ -94,7 +94,7 @@
 | KR | LS머트리얼즈 | 417200 | ✓ 서버랙 CBU 단일판매가 나오면 중립을 재검토. BBU·LIC·전원IC 대체, 일본 업체 물량, 증자, Ky | ai_power_infra_investment_map#T6 | — |
 | KR | LS에코에너지 | 229640 | ✓ 정본 페이지 없음. 희토류·방산 공급망 후보. 승격은 공급계약·인증 공시 후. | — | — |
 | KR | NAVER | 035420 | ✓ 대출 조건에 네이버 보증·재무 약정이 붙거나, 본업 영업이익 역성장, AI 인프라 고객 미확보 상태로 가동  | ai_korea_g3_sovereign_ai#T1,T2,T3 | — |
-| KR | NHN | 181710 | ✓  | — | — |
+| KR | NHN | 181710 | ✓  | cyber_ai_security#T1 | — |
 | KR | OCI홀딩스 | 010060 | ✓ KRX 010060. 이번 세션 opendart 미조회. | — | — |
 | KR | POSCO홀딩스 | 005490 | ✓ 정본 철강 페이지 없음. 키는 005490. 포스코인터내셔널(047050)·포스코퓨처엠(003670)과 합치 | — | — |
 | KR | RFHIC | 218410 | — | — | — |
@@ -111,7 +111,7 @@
 | KR | SK실트론 | SKSILTRON | ✓  | kr_cooling_optical_layer#T5 | — |
 | KR | SK이노베이션 | 096770 | ✓  | oil_hedge_vehicles#T4 | — |
 | KR | SK텔레콤 | 017670 | ✓ 추가 해킹·과징금, 정부 요금 인하 압박, AIDC 투자 확대로 배당 축소면 해당 카드 중립→부정 재검토 | ai_korea_g3_sovereign_ai#T4 | — |
-| KR | SK하이닉스 | 000660 | ✓ T1: 주주환원 프로그램이 발표됐는데도 디레이팅이 계속됨 (병목이 자본배분이 아니었다는 뜻). 환율 축의 반 | hbm_pkg_company_sk_hynix#T1,T2,T3,T4,T5,T6,T7 · ai_power_infra_investment_map#T5 · optical_valuechain_9#T5 · k_defense_cross_valuation#T8 · hbm_pkg_company_hanmi_semi#T1,T4 · hbm_pkg_company_samsung#T2,T4,T7,T9 · hbm_pkg_investment_map#T3,T4,T5 · hbm_pkg_overview#T1,T2 · hbm_pkg_theme_memory_cycle#T1,T2,T4,T5,T6,T7 · kr_semi_equip_6#T5 · kr_semi_equip_cross_valuation#T6,T7 · kr_semi_equip_vm_psk#T1,T2,T3,T4,T5 · kr_semi_fab_timeline#T2,T4 · q2_2026_earnings_overview#T1 · ns_china_ai_ecosystem#T2,T4,T5 · ns_korea_impact_strategy#T3 · ns_semiconductor_war#T3,T4,T5 · node_screener_hbm_scoreboard#T1,T4,T5,T6 · oil_hedge_vehicles#T1,T3 | 2 |
+| KR | SK하이닉스 | 000660 | ✓ T1: 주주환원 프로그램이 발표됐는데도 디레이팅이 계속됨 (병목이 자본배분이 아니었다는 뜻). 환율 축의 반 | hbm_pkg_company_sk_hynix#T1,T2,T3,T4,T5,T6,T7 · ai_power_infra_investment_map#T5 · optical_valuechain_9#T5 · k_defense_cross_valuation#T8 · hbm_pkg_company_hanmi_semi#T1,T4 · hbm_pkg_company_samsung#T2,T4,T7,T9 · hbm_pkg_investment_map#T3,T4,T5 · hbm_pkg_overview#T1,T2 · hbm_pkg_theme_memory_cycle#T1,T2,T4,T5,T6,T7 · kr_semi_equip_6#T5 · kr_semi_equip_cross_valuation#T6,T7 · kr_semi_equip_vm_psk#T1,T2,T3,T4,T5 · kr_semi_fab_timeline#T2,T4 · q2_2026_earnings_overview#T1 · ns_china_ai_ecosystem#T2,T4,T5 · ns_korea_impact_strategy#T3 · ns_semiconductor_war#T3,T4,T5 · node_screener_hbm_scoreboard#T1,T4,T5,T6 · oil_hedge_vehicles#T1,T3 · ai_sw_company_amazon#T4 | 2 |
 | KR | SOL AI반도체TOP2+ | 0167A0 | — | — | — |
 | KR | STX엔진 | 077970 | ✓ 2026-11-08 회사 관측 페이지. 11/7 메모에 분기 숫자 없음. watch의 한화엔진 문장을 실적으 | company_stx_engine_077970#T1 · company_hanwha_engine_082740#T1 | — |
 | KR | TIME 글로벌AI | 456600 | — | — | — |
@@ -174,16 +174,16 @@
 | KR | 삼성바이오로직스 | 207940 | ✓ T1: 세 엔진이 실제로 비슷한 확률로 실현됨 (등급 분리가 불필요했음) · T2: EBITDA 마진 개선  | glp1_company_samsung_biologics#T1,T2,T3,T4 · kr_bio_china_competition#T4 | — |
 | KR | 삼성생명 | 032830 | ✓  | hbm_pkg_company_samsung#T4 | — |
 | KR | 삼성전기 | 009150 | ✓  | hbm_pkg_company_samsung#T1,T2,T3,T4,T5,T6,T7,T8,T9 · kr_cooling_optical_layer#T5 · hbm_pkg_company_hanmi_semi#T1 · hbm_pkg_investment_map#T1,T4 · hbm_pkg_overview#T2 · hbm_pkg_theme_substrate#T1,T2,T4,T5 · ns_semiconductor_war#T4 · node_screener_hbm_scoreboard#T3 | — |
-| KR | 삼성전자 | 005930 | ✓ T1: 3Q'26 HBM 매출이 QoQ 3배에 미달하거나, 하반기에도 HBM M/S가 전체 DRAM M/S를 | hbm_pkg_company_samsung#T1,T2,T3,T4,T5,T6,T7,T8,T9 · ai_value_chain_guide_v2#T5 · kr_construction_datacenter#T4 · ai_sw_company_anthropic#T1,T4,T5 · hbm_pkg_investment_map#T2,T5 · hbm_pkg_overview#T1 · hbm_pkg_theme_memory_cycle#T1,T2,T7 · kr_semi_equip_6#T5 · kr_semi_materials_gas#T1 · kr_drawdown_2026#T4 · q2_2026_earnings_overview#T1 · ns_semiconductor_war#T3 · node_screener_hbm_scoreboard#T1 · robot_theme_supply_chain#T2 | 14 |
+| KR | 삼성전자 | 005930 | ✓ T1: 3Q'26 HBM 매출이 QoQ 3배에 미달하거나, 하반기에도 HBM M/S가 전체 DRAM M/S를 | hbm_pkg_company_samsung#T1,T2,T3,T4,T5,T6,T7,T8,T9 · ai_value_chain_guide_v2#T5 · kr_construction_datacenter#T4 · ai_sw_company_anthropic#T1,T4,T5 · hbm_pkg_company_sk_hynix#T1 · hbm_pkg_investment_map#T2,T5 · hbm_pkg_overview#T1 · hbm_pkg_theme_memory_cycle#T1,T2,T7 · kr_semi_equip_6#T5 · kr_semi_materials_gas#T1 · kr_drawdown_2026#T4 · q2_2026_earnings_overview#T1 · ns_semiconductor_war#T3 · node_screener_hbm_scoreboard#T1 · robot_theme_supply_chain#T2 | 14 |
 | KR | 삼성전자우 | 005935 | — | hbm_pkg_company_samsung#T9 | — |
 | KR | 삼성중공업 | 010140 | ✓  | kr_power_10_deep#T4 · kr_4sector_cross_valuation#T1 · k_ship_industry_overview#T2 · k_ship_theme_lng_ai_nexus#T1,T3 · k_ship_theme_masga_us_alliance#T2 | — |
-| KR | 삼성증권 | 016360 | ✓  | ai_chip_company_nvidia#T5 · ai_sw_company_anthropic#T4,T5 · ai_sw_overview#T1 · hbm_pkg_theme_memory_cycle#T1,T2 · ns_bigtech_capex_roi#T1,T2 · ns_china_ai_ecosystem#T1 · space_update_2026#T3 · cyber_ai_security#T1 | — |
+| KR | 삼성증권 | 016360 | ✓  | ai_chip_company_nvidia#T5 · ai_sw_company_anthropic#T4,T5 · ai_sw_overview#T1 · hbm_pkg_theme_memory_cycle#T1,T2 · ns_bigtech_capex_roi#T1,T2 · ns_china_ai_ecosystem#T1 · space_update_2026#T3 · cyber_ai_security#T1,T3 | — |
 | KR | 삼아알미늄 | 006110 | — | — | — |
 | KR | 삼양식품 | 003230 | ✓  | — | — |
 | KR | 삼현 | 437730 | ✓  | robot_kr_16_valuation#T1,T5 | — |
 | KR | 삼화콘덴서 | 001820 | — | — | — |
 | KR | 상신이디피 | 091580 | — | — | — |
-| KR | 샘씨엔에스 | 252990 | — | — | — |
+| KR | 샘씨엔에스 | 252990 | — | node_screener_hbm_scoreboard#T6 | — |
 | KR | 서울바이오시스 | 092190 | — | kr_cooling_optical_layer#T5 | — |
 | KR | 서진시스템 | 178320 | ✓ 3Q26 연결 영업이익 > 0 이면 부정 스탠스가 깨진다 | us_bloom_intel_deep#T1,T5 · energy_ess_ai_power#T5 | 7 |
 | KR | 성광벤드 | 014620 | ✓ 2026-11-08 회사 관측 페이지 신설. nuclear T2(순현금·LNG, 상태 유지)와 별개. 3Q  | company_sungkwang_bend_014620#T1 · ai_power_company_nuclear_smr#T2 | — |
@@ -377,7 +377,7 @@
 | US | Airbnb | ABNB.O | ✓  | — | — |
 | US | Alibaba | BABA | ✓ 2026-09-20 유니버스 편입 — 시세만 추적, 판단 0편(§B4). 아카이브에 중국 스택은 ai_val | ns_china_ai_ecosystem#T1 | — |
 | US | Alphabet | GOOGL.O | ✓  | ns_bigtech_capex_roi#T1,T2,T4,T5 · ai_value_chain_guide_v2#T1 · us_power_regulated_vs_merchant#T5 · ai_sw_company_anthropic#T4 · ai_sw_overview#T2,T4 · hbm_pkg_company_samsung#T9 · hbm_pkg_theme_memory_cycle#T2 · us_7axis_cross_valuation#T2 · 13f_2026q2#T4 · space_update_2026#T1 · ai_sw_company_microsoft#T1 | — |
-| US | Amazon | AMZN.O | ✓ T1 AWS 성장률 30% 미만·수주잔고 감소, T2 분기 FCF 플러스 전환·순차입 정지, T3 아마존 I | ai_sw_company_amazon#T1,T2,T3,T4 · ns_bigtech_capex_roi#T1,T2,T4,T5 · ai_power_company_nuclear_smr#T3 · ai_power_infra_investment_map#T1,T3 · ai_value_chain_guide_v2#T1,T2,T4 · us_bloom_intel_deep#T4 · us_power_regulated_vs_merchant#T5 · us_vertiv_corning_deep#T6 · ai_sw_company_anthropic#T4 · hbm_pkg_theme_memory_cycle#T2,T7 · k_beauty_company_apr#T3 · k_beauty_company_pharmaresearch#T1 · space_update_2026#T1 · energy_company_doosan_enerbility#T2 | — |
+| US | Amazon | AMZN.O | ✓ T1 AWS 성장률 30% 미만·수주잔고 감소, T2 분기 FCF 플러스 전환·순차입 정지, T3 아마존 I | ai_sw_company_amazon#T1,T2,T3,T4 · ns_bigtech_capex_roi#T1,T2,T4,T5 · ai_power_company_nuclear_smr#T3 · ai_power_infra_investment_map#T1,T3 · ai_value_chain_guide_v2#T1,T2,T4 · us_bloom_intel_deep#T4 · us_power_regulated_vs_merchant#T5 · us_vertiv_corning_deep#T6 · ai_sw_company_anthropic#T4 · hbm_pkg_theme_memory_cycle#T1,T2,T7 · k_beauty_company_apr#T3 · k_beauty_company_pharmaresearch#T1 · space_update_2026#T1 · energy_company_doosan_enerbility#T2 | — |
 | US | Amkor Technology | AMKR | ✓  | — | — |
 | US | Amphenol | APH | ✓  | us_ai_adjacent_cross_valuation#T11,T4 · us_ai_adjacent_sectors#T2,T7 · us_epc_datacenter_build#T1 | 9 |
 | US | Anduril | ANDURIL | ✓  | — | — |
@@ -449,7 +449,7 @@
 | US | Fabrinet | FN | ✓  | optical_valuechain_9#T1 | 10 |
 | US | Firefly Aerospace | FLY | ✓  | — | — |
 | US | First Solar | FSLR.O | ✓ 정본 테제 페이지 없음. energy 축 관측 카드. 비중·집행 아님. | us_7axis_cross_valuation#T3 | — |
-| US | Fluence Energy | FLNC.O | ✓  | energy_ess_ai_power#T1,T2,T4 · ai_power_company_semi_ess_dc#T2 · energy_battery_valuechain_update#T3 | — |
+| US | Fluence Energy | FLNC.O | ✓  | energy_ess_ai_power#T1,T2,T4 · ai_power_company_semi_ess_dc#T2,T5 · energy_battery_valuechain_update#T3 | — |
 | US | Fortinet | FTNT.O | ✓  | cyber_ai_security#T1,T2,T3,T4 | 9 |
 | US | Fox Corporation | FOXA | ✓  | — | — |
 | US | Freeport-McMoRan | FCX | — | — | — |
@@ -467,7 +467,7 @@
 | US | Humana | HUM | ✓  | — | — |
 | US | Hut 8 | HUT.O | — | ai_dc_miner_conversion#T1,T2,T3,T4,T5 | — |
 | US | IREN | IREN | ✓ 정본 페이지 없음. NVDA·MSFT 워치는 안 늘림. 비중·집행 아님. 2026-11-30 현물 컴퓨트 관 | ai_dc_miner_conversion#T1,T2,T3 · ai_infra_theme_spot_compute#T1,T2,T3 · ai_power_infra_investment_map#T1,T3 · ai_value_chain_guide_v2#T2 · ns_bigtech_capex_roi#T2,T4 · 13f_2026q2#T4 · ai_sw_company_microsoft#T3 | — |
-| US | Intel | INTC.O | ✓ 정본 카드가 없어 US 메가로 후보만. 테라팹 서사 전체는 넣지 않음. 블룸 편 테제는 비접촉. 비중·집행  | ai_chip_architecture_war#T1 · ai_chip_company_nvidia#T1,T3 · ai_power_company_semi_ess_dc#T1 · us_bloom_intel_deep#T1,T2,T3,T4,T5 · us_power_regulated_vs_merchant#T1 · us_vertiv_corning_deep#T7 · ai_sw_company_anthropic#T1 · hbm_pkg_company_samsung#T5 · hbm_pkg_company_sk_hynix#T1,T2 · hbm_pkg_theme_memory_cycle#T2,T5,T7 · hbm_pkg_theme_substrate#T1,T4,T5 · kr_semi_equip_cross_valuation#T7 · kr_semi_fab_timeline#T4 · ns_bigtech_capex_roi#T1 · ns_semiconductor_war#T1,T2,T3,T4,T5 · 13f_2026q2#T1,T4,T5,T6 · space_update_2026#T1 | 4 |
+| US | Intel | INTC.O | ✓ 정본 카드가 없어 US 메가로 후보만. 테라팹 서사 전체는 넣지 않음. 블룸 편 테제는 비접촉. 비중·집행  | ai_chip_architecture_war#T1 · ai_chip_company_nvidia#T1,T3,T4,T5 · ai_power_company_semi_ess_dc#T1 · us_bloom_intel_deep#T1,T2,T3,T4,T5 · us_power_regulated_vs_merchant#T1 · us_vertiv_corning_deep#T7 · ai_sw_company_anthropic#T1 · hbm_pkg_company_samsung#T5 · hbm_pkg_company_sk_hynix#T1,T2 · hbm_pkg_theme_memory_cycle#T2,T5,T7 · hbm_pkg_theme_substrate#T1,T4,T5 · kr_semi_equip_cross_valuation#T7 · kr_semi_fab_timeline#T4 · ns_bigtech_capex_roi#T1 · ns_semiconductor_war#T1,T2,T3,T4,T5 · 13f_2026q2#T1,T4,T5,T6 · robot_theme_supply_chain#T6 · space_update_2026#T1 | 4 |
 | US | Intl Seaways | INSW.K | — | — | 4 |
 | US | IonQ | IONQ | ✓ 정본 테제 페이지 없음. 양자 테제 신설 안 함. 비중·집행 아님. | — | — |
 | US | Iron Mountain | IRM | ✓  | — | — |
@@ -491,7 +491,7 @@
 | US | Moderna | MRNA.O | ✓  | us_7axis_cross_valuation#T1 | — |
 | US | Modine Manufacturing(모딘) | MOD | ✓  | — | — |
 | US | NRG Energy | NRG | ✓ 2026-09-20 판단 신설 → 같은 날 페이지 분리(us_merchant_power_vst_nrg). 「 | us_merchant_power_vst_nrg#T1 · us_7axis_cross_valuation#T3 | 14 |
-| US | NVIDIA | NVDA.O | ✓  | ai_chip_company_nvidia#T1,T2,T3,T4,T5 · ai_chip_architecture_war#T1,T4 · ai_chip_company_broadcom#T2,T3 · ai_chip_company_marvell#T2 · ai_korea_g3_sovereign_ai#T1,T2 · ai_power_company_semi_ess_dc#T1 · ai_power_company_transformer_grid#T1 · ai_power_infra_investment_map#T6 · ai_value_chain_guide_v2#T1,T3 · kr_cooling_optical_layer#T5 · optical_valuechain_9#T2,T5 · us_ai_adjacent_sectors#T1 · us_bloom_intel_deep#T4 · us_epc_datacenter_build#T1 · us_vertiv_corning_deep#T6 · ai_sw_company_anthropic#T4,T5 · ai_sw_company_msft_pltr#T4 · us_defense_primes#T1 · hbm_pkg_company_hanmi_semi#T3 · hbm_pkg_company_samsung#T1,T5,T9 · hbm_pkg_company_sk_hynix#T1,T4,T7 · hbm_pkg_overview#T2,T3 · hbm_pkg_theme_memory_cycle#T1,T2,T4,T6,T7 · hbm_pkg_theme_substrate#T1,T4,T5 · q2_2026_earnings_overview#T5 · ns_bigtech_capex_roi#T1,T2,T4 · ns_china_ai_ecosystem#T1,T5 · ns_korea_impact_strategy#T3 · ns_semiconductor_war#T1,T2,T4,T5 · node_screener_hbm_scoreboard#T4,T5 · 13f_2026q2#T4 · consumer_company_hyundai#T3 | — |
+| US | NVIDIA | NVDA.O | ✓  | ai_chip_company_nvidia#T1,T2,T3,T4,T5 · ai_chip_architecture_war#T1,T4 · ai_chip_company_broadcom#T2,T3 · ai_chip_company_marvell#T2 · ai_korea_g3_sovereign_ai#T1,T2 · ai_power_company_semi_ess_dc#T1 · ai_power_company_transformer_grid#T1 · ai_power_infra_investment_map#T6 · ai_value_chain_guide_v2#T1,T3 · kr_cooling_optical_layer#T5 · optical_valuechain_9#T2,T5 · us_ai_adjacent_sectors#T1 · us_bloom_intel_deep#T4 · us_epc_datacenter_build#T1 · us_vertiv_corning_deep#T6 · ai_sw_company_anthropic#T4,T5 · ai_sw_company_msft_pltr#T4 · us_defense_primes#T1 · hbm_pkg_company_hanmi_semi#T3 · hbm_pkg_company_samsung#T1,T5,T9 · hbm_pkg_company_sk_hynix#T1,T4,T7 · hbm_pkg_overview#T2,T3 · hbm_pkg_theme_memory_cycle#T1,T2,T4,T6,T7 · hbm_pkg_theme_substrate#T1,T4,T5 · q2_2026_earnings_overview#T5 · ns_bigtech_capex_roi#T1,T2,T4 · ns_china_ai_ecosystem#T1,T5 · ns_korea_impact_strategy#T3 · ns_semiconductor_war#T1,T2,T4,T5 · node_screener_hbm_scoreboard#T4,T5 · 13f_2026q2#T4 · space_update_2026#T1 · cyber_ai_security#T1 · consumer_company_hyundai#T3 · ai_infra_theme_spot_compute#T2 | — |
 | US | Natera | NTRA.O | ✓ 2026-09-20 판단 신설 — 13F 상위 보유인데 12사 지도에 없던 자리. 「현금흐름 플러스」와 「G | ai_bio_investment_map#T5 · optical_valuechain_9#T1 · 13f_2026q2#T5 | 12 |
 | US | Nebius | NBIS.O | ✓ 정본 테제 페이지 없음. name_index 코드는 NBIS.O, 카드 키는 NBIS. architectur | ai_dc_miner_conversion#T3,T4 · ai_infra_theme_spot_compute#T1,T2,T3 · ai_chip_architecture_war#T1 | — |
 | US | Nextracker | NXT.O | — | us_7axis_cross_valuation#T2 | — |
@@ -544,7 +544,7 @@
 | US | Targa Resources | TRGP.K | ✓ 09-15 정정 반영(C1): TTM FCF $7.4억(수익률 1.2%) · CapEx/OCF 82.7% · | us_energy_five#T2,T6 · us_energy_hegemony_17#T1,T2 | 10 |
 | US | Teekay Tankers | TNK | — | — | 4 |
 | US | Tempus AI | TEM | ✓ 정본 테제 페이지는 없음. 서술 위치 ai-bio/ai_bio_company_global.html · ai- | — | — |
-| US | Tesla | TSLA.O | ✓  | robot_theme_supply_chain#T2,T6 · energy_ess_ai_power#T3,T4 · hbm_pkg_company_samsung#T5 · hbm_pkg_theme_substrate#T1,T2 · ns_bigtech_capex_roi#T1 · 13f_2026q2#T4 · space_update_2026#T1,T3 | 10 |
+| US | Tesla | TSLA.O | ✓  | robot_theme_supply_chain#T2,T6 · energy_ess_ai_power#T3,T4 · hbm_pkg_company_samsung#T5 · hbm_pkg_company_sk_hynix#T4 · hbm_pkg_theme_substrate#T1,T2 · ns_bigtech_capex_roi#T1 · 13f_2026q2#T4 · space_update_2026#T1,T3 | 10 |
 | US | Thinking Machines Lab | THINKINGMACHINES | ✓  | — | — |
 | US | Trump Media & Technology Group | DJT | ✓ — | — | — |
 | US | Tsakos | TEN | — | — | 4 |
@@ -617,7 +617,7 @@
 | 방송명/테마(코드 원문 미기재) | 론 파인 캐피털 | LONE_PINE | ✓  | — | — |
 | 방송명/테마(코드 원문 미기재) | 미국 고용 방송수치 불일치(관측) | US_EMPLOYMENT_SOURCE_CONFLICT | ✓  | — | — |
 | 방송명/테마(코드 원문 미기재) | 버크셔 해서웨이 | BRK | ✓  | ai_sw_overview#T4 | — |
-| 방송명/테마(코드 원문 미제시) | CATL | CATL | ✓  | energy_battery_valuechain_update#T3 · ns_cn_ai_supply_chain#T3,T4 · ns_semiconductor_war#T2 · consumer_company_hyundai#T2 | — |
+| 방송명/테마(코드 원문 미제시) | CATL | CATL | ✓  | energy_battery_valuechain_update#T2,T3 · ns_cn_ai_supply_chain#T3,T4 · ns_semiconductor_war#T2 · consumer_company_hyundai#T2 | — |
 | 방송명/테마(코드 원문 미제시) | 르노코리아/르노(방송 관측) | RENAULT_KOREA | ✓  | — | — |
 | 방송명/테마(코드 원문 미제시) | 베이징자동차 | BAIC | ✓  | consumer_company_hyundai#T3 | — |
 | 방송명/테마(코드 원문 미제시) | 자동차 중국 R&D·협력사 생태계(테마) | AUTO_CHINA_RND | ✓  | — | — |
@@ -637,4 +637,4 @@
 | 테마/방송명(코드 검증 없음) | 자산손실·투자심리 교육(테마) | WEALTH_RISK_EDUCATION | ✓  | — | — |
 | 테마/방송명(코드 검증 없음) | 중국 외환관리·위안화 국제화(테마) | CHINA_FX_RMB | ✓  | — | — |
 | 테마/방송명(코드 검증 없음) | 헝다 | EVERGRANDE | ✓  | — | — |
-| 테마/방송명(코드 검증 없음) | 화웨이 | HUAWEI | ✓  | ai_chip_architecture_war#T6 · ai_chip_company_nvidia#T4 · hbm_pkg_theme_memory_cycle#T2 · ns_china_ai_ecosystem#T1 · ns_cn_ai_supply_chain#T4 · ns_global_strategy_overview#T4,T5 · ns_semiconductor_war#T2,T5 | — |
+| 테마/방송명(코드 검증 없음) | 화웨이 | HUAWEI | ✓  | ai_chip_architecture_war#T1,T6 · ai_chip_company_nvidia#T4 · hbm_pkg_theme_memory_cycle#T2 · ns_china_ai_ecosystem#T1 · ns_cn_ai_supply_chain#T4 · ns_global_strategy_overview#T4,T5 · ns_semiconductor_war#T2,T5 | — |
