@@ -829,3 +829,9 @@ AI와 보안의 관계는 두 개의 명확히 구분되는 시장으로 분리�
 
 *본 리서치는 공개된 정보 및 웹 검색 데이터를 기반으로 작성되었으며 투자 권고가 아닙니다.*
 *주요 출처: [MarketsandMarkets](https://www.marketsandmarkets.com/Market-Reports/ai-agents-market-15761548.html) | [Grand View Research](https://www.grandviewresearch.com/industry-analysis/enterprise-agentic-ai-market-report) | [Gartner](https://www.gartner.com/en/newsroom/press-releases/2025-08-26-gartner-predicts-40-percent-of-enterprise-apps-will-feature-task-specific-ai-agents-by-2026-up-from-less-than-5-percent-in-2025) | [Mordor Intelligence](https://www.mordorintelligence.com/industry-reports/ai-cybersecurity-solutions-market) | [Lakera AI Security](https://www.lakera.ai/blog/ai-security-trends) | [SaaS Mag](https://www.saasmag.com/vertical-saas-outperforming-horizontal-2026/) | [Fortinet IR](https://www.fortinet.com/corporate/about-us/newsroom/press-releases/2026/fortinet-reports-first-quarter-2026-financial-results) | [보안뉴스](https://m.boannews.com/html/detail.html?idx=141098)*
+
+## 2026-12-08 덧붙임 (Lead · 판단은 brain/routing)
+| 항목 | 내용 | 등급·출처 |
+|---|---|---|
+| 소비자 에이전트 | 메타 뮤즈 EU 출시(12/7) — 사용자별 클라우드 VM·커넥터·구매/이메일 사전 승인·무료+구독 | ① 메타 뉴스룸 (r-20261208-20) |
+| 네오클라우드 자금 | 코어위브 95억$+ (Jane Street 30억$ 지분·선수금 105억$+·DDTL 43억$), 단기 계약 MW당 연환산 약 4,000만$ | ① IR · ② (r-20261208-19) |
