@@ -183,3 +183,5 @@
 | industry | [lng-carrier-newbuild-price](industry/lng-carrier-newbuild-price.md) | 한국 174K LNG선 척당 선가 시계열(11/6 2.47억$ 저점 → 12/2 2.49억$)·미국 LNG FID·대중 제재 2027-01-10 |
 | industry | [glp1-demand-side-effects](industry/glp1-demand-side-effects.md) | GLP-1 수요 측 파급 — 「스시자로」 국경 간 구매(11/12 반입 허용 → 대마도 차단)·식품 소비 구성 변화 |
 | battery | [china-battery-tax-policy](battery/china-battery-tax-policy.md) | 중국 리튬이온 수출 환급 13→9→6→0%(2027-01)·소비세 2→4%(2027-09)·60일 현금지급 규범(CATL 영업현금흐름) |
+| policy | [korea-inheritance-tax-pbr-valuation](policy/korea-inheritance-tax-pbr-valuation.md) | 상증세법 주가 누르기 방지 — PBR 0.8배 미만 보충적 평가·2028 시행·업종 상대평가 제외요건(12/8 신규) |
+| autos | [robotaxi-operators](autos/robotaxi-operators.md) | 미국 무인 로보택시 운영사 도시별 배치 — Motional 라스베이거스 Uber 무인 개시(12/2)·Waymo·Zoox (12/8 신규) |
