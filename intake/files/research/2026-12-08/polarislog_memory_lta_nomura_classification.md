@@ -2,7 +2,7 @@
 
 - 대상: @PolarisLog 포스트 https://x.com/PolarisLog/status/2130069152404742399 (2026-12-08 07:37 KST) — 노무라 「Fig. 13: Summary of LTA disclosures by major companies」(~12/3 보고서로 추정, 유료 PDF 미확보) 표 옮김.
 - 검증: 리서치봇(2026-12-08), Kenneth 전달. 전체 판정표는 `polarislog_memory_lta_nomura_factcheck_report.md`, 원문 파일은 `/workspace/research/x-polarislog-2130069152404742399/originals/`(박스 보관).
-- 투자 권유 아님. 이 파일은 사실 분류만 담는다 — 판단은 routing r-20261208-02.
+- 투자 권유 아님. 이 파일은 사실 분류만 담는다 — 판단은 routing r-20261208-03.
 
 ## A. 검증됨 (① 회사 실적 콜·공시 원문과 일치)
 
