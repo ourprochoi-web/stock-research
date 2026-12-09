@@ -22,3 +22,4 @@ related: ai-sw/ai_sw_overview.html#T1 · entity:ANTHROPIC · entity:OPENAI · en
 | 2026-12-04 | 채널 t.me/Samsung_Global_AI_SW/5229 (routing r-20261205-10) | B | Z.ai GLM-5.4(7,500억, 루프 트랜스포머) | AAII | 42 | GLM-5.3 32 · Qwen4 Max 43 · Step 5 40 · 태스크당 5.08$ |
 | 2026-12-04 | 채널 t.me/Samsung_Global_AI_SW/5230 (routing r-20261205-10) | B | 미니맥스 M4(2.74조/활성 660억, 100만 토큰) | AAII | 47 | M3 19 · Kimi K3.1 Pro 와 중국 공동 1위 · 화웨이 Ascend 950DT·T-Head M890 활용 |
 | 2026-12-04 | 피차이 X 인용 t.me/Samsung_Global_AI_SW/5228 (routing r-20261205-07) | B | Gemini 4 Neon | API 누적 토큰 | 100조(2주) | 기존 최단 대비 50% 빠름 · Ultra 유료 구독 2배+ · Antigravity DAU +60% · 퍼플렉시티 2주 1.11조 |
+| 2026-12-08 | research.meta.ai/blog/muse-ember-1-1 via t.me/Samsung_Global_AI_SW/5252 (c-20261209-t71, routing r-20261209-08) | C | Meta Muse Ember 1.1 | AAII / Terminal-Bench 4.1 / AutomationBench | 40.8 / 54.0 / 42.2 | Ember 1.0 36.1·41.9·37.8 · Claude Haiku 5.5 36.5 · GPT-6 Luna 27.9 · 작업당 0.077$(−43%) |

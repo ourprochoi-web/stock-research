@@ -185,3 +185,8 @@
 | battery | [china-battery-tax-policy](battery/china-battery-tax-policy.md) | 중국 리튬이온 수출 환급 13→9→6→0%(2027-01)·소비세 2→4%(2027-09)·60일 현금지급 규범(CATL 영업현금흐름) |
 | policy | [korea-inheritance-tax-pbr-valuation](policy/korea-inheritance-tax-pbr-valuation.md) | 상증세법 주가 누르기 방지 — PBR 0.8배 미만 보충적 평가·2028 시행·업종 상대평가 제외요건(12/8 신규) |
 | autos | [robotaxi-operators](autos/robotaxi-operators.md) | 미국 무인 로보택시 운영사 도시별 배치 — Motional 라스베이거스 Uber 무인 개시(12/2)·Waymo·Zoox (12/8 신규) |
+| consumer | [korea-department-store-sales](consumer/korea-department-store-sales.md) | 국내 백화점 주간 인덱스·월 기존점 성장률(메리츠 트래커) 시계열 — 8월 +18% → 11월 예상 −9.0% (12/9) |
+| industry | [lcd-panel-prices](industry/lcd-panel-prices.md) | Witsview 반월 LCD 패널가(TV·IT) 이력 — 9월부터 전 사이즈 보합 (12/9) |
+| ai-models | [openrouter-usage-share](ai-models/openrouter-usage-share.md) | 오픈라우터 토큰·지출 점유 이력(State of AI 2026: 앤트로픽 68%→42~54%·구글 34%·딥시크 코딩 36%) (12/9) |
+| policy | [us-ai-safety-legislation](policy/us-ai-safety-legislation.md) | 미 AI 안전 입법(MS 5대 제안·나델라 프런티어 분리·아모데이 10²⁵ FLOP 기준) (12/9) |
+| policy | [eu-dma-cloud](policy/eu-dma-cloud.md) | EU DMA 클라우드 게이트키퍼 지정(AWS·Azure, 6개월 준수) (12/9) |

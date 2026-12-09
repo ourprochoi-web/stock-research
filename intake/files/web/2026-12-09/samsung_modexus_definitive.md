@@ -1,0 +1,9 @@
+# 삼성전자 — 모덱서스 솔루션스 인수 확정계약 (2026-12-09)
+- 단계 변화: 12/7 조회공시 답변(DART 20261207800533) 「아직 확정된 사항은 없습니다」·재공시 예정일 2027-01-06(r-20261207-05) → 12/9 확정계약.
+- DART 「타법인주식및출자증권취득결정(종속회사의주요경영사항)」 2026-12-09 07:53:51, rcpNo 20261209800009 (①, aethersemiconductor 27571 전재): 자회사 Samsung Electronics America, Inc.(SEA). 대상 Modexus Solutions, Inc.(미국), 주요사업 데이터센터 및 상업/산업용 공조기기의 개발·제조·공급. 취득금액 190,199억, 취득 후 지분율 100%, 취득목적 경영권 확보, 취득방법 현금취득.
+- Modexus Solutions(NYSE: MOD) 공식 보도자료 (①, jsheo 1822 전재): 「Modexus Solutions and Samsung Announce Definitive Agreement for Samsung to Acquire Modexus for $267.35 Per Share in Cash」. 패킷 보강 요약: 지분가치 약 145억$, 보유 현금 조달·금융조달 조건 없음, 양사 이사회 만장일치, 종결 2027년 중반 예상, Modexus 주주 2/3 이상 승인·HSR·CFIUS 선행. https://investors.modexussolutions.com/news/news-details/2026/Modexus-Solutions-and-Samsung-Announce-Definitive-Agreement-for-Samsung-to-Acquire-Modexus-for-267-35-Per-Share-in-Cash/default.aspx
+- 블로터 (②, YeouidoStory2 120820): 삼성전자 12/9 임시 이사회, 모덱서스 솔루션스 지분 100%를 145억달러(약 19조원)에 인수 승인. 2016년 11월 하만 80억달러(약 9조4000억원) 이후 10년 만의 초대형 M&A, 창사 이래 최대. 2025년 5월 플랙트 15억유로(약 2조4000억원). 3분기 말 현금성+단기금융상품 214조7743억원.
+- 메리츠증권 반도체/디스플레이 김선우 (③, YeouidoStory2 120798): 인수가액 19.0조원(예정금액, 향후 변동 가능). SEA를 통해 Modexus 발행주식 일체를 인수하는 Agreement and Plan of Merger 체결 — Modexus가 Santana를 흡수합병, SEA 보유 Santana 주식이 존속법인 Modexus 주식으로 전환, Modexus는 SEA 자회사. 거래 종결: Modexus 주주총회 합병승인·각국 기업결합승인 등 선행조건 충족 전제 2027년 3분기 내 종결 예정(변동 가능).
+- Modexus 주가 (②, insidertracking 71263 차트): 12/8 정규장 204.57$(+8.20%), 애프터마켓 250.90$(+46.33, +22.65%) — 본문 「애프터마켓 23% 상승」.
+- 12/9 국내 정규장(intake/files/web/2026-12-09/krx_close.md): 삼성전자 182,400원(−4,600, −2.46%) · SK하이닉스 1,229,000원(−3.23%). 외국인 순매도 삼성전자 −1,282억 — 4거래일 연속(연합 ①).
+- 금액 표기: DART 190,199억원 · 보도자료 지분가치 약 145억$ · 블로터 145억달러(약 19조원) · 메리츠 19.0조원 · 12/4 블룸버그 약 150억$(약 19.8조원). 환율 환산 근거는 게시물에 없음.
