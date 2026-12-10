@@ -190,3 +190,6 @@
 | ai-models | [openrouter-usage-share](ai-models/openrouter-usage-share.md) | 오픈라우터 토큰·지출 점유 이력(State of AI 2026: 앤트로픽 68%→42~54%·구글 34%·딥시크 코딩 36%) (12/9) |
 | policy | [us-ai-safety-legislation](policy/us-ai-safety-legislation.md) | 미 AI 안전 입법(MS 5대 제안·나델라 프런티어 분리·아모데이 10²⁵ FLOP 기준) (12/9) |
 | policy | [eu-dma-cloud](policy/eu-dma-cloud.md) | EU DMA 클라우드 게이트키퍼 지정(AWS·Azure, 6개월 준수) (12/9) |
+| companies | [broadcom-quarterly](companies/broadcom-quarterly.md) | 브로드컴 분기 실적·AI 가이던스(FY27 1,250억$)·잔존가치 보증 15억→500억$ (12/10) |
+| policy | [us-congress-stock-trading-ban](policy/us-congress-stock-trading-ban.md) | 미 의원·대통령·대법관 주식거래 금지법(하원 296-126 통과, 12/9) |
+| ai-models | [inference-energy-per-query](ai-models/inference-energy-per-query.md) | AI 쿼리당 전력·물 실측(오픈AI 평균 2.9Wh, 3~7월 −27%) (12/10) |
