@@ -1149,14 +1149,6 @@
       "note": "분기 말 9/30 + 45일 = 11/14(토) → 다음 영업일 11/16. DART 11/4 조회: 미제출(10/29 잠정실적·10/28 기타경영사항만). lead 11/4."
     },
     {
-      "when": "2026-12-09 14:00 ET (12/10 04:00 KST · 파월 회견 04:30)",
-      "what": "FOMC 12월 결정 + SEP(점도표) — 10월 동결 뒤 「연내 1회 더」 인상 여부",
-      "judges": "regime · macro",
-      "grade": "①",
-      "due": "2026-12-10",
-      "note": "federalreserve.gov FOMC 캘린더 December 8-9*(SEP 동반). lead 11/4."
-    },
-    {
       "when": "2026-12-10",
       "what": "텍사스 ERCOT 결론(③ 양형모 milperc) — 애벗 주지사 DC 심사 중단의 기한. 신규 DC 인허가·전력 연결 불확실성 해소 여부. ai_power T3·memory 수급 촉매.",
       "judges": "ai-infra/ai_power_infra_investment_map.html#T3 · hbm-packaging/hbm_pkg_theme_memory_cycle.html#T2",
@@ -1653,14 +1645,6 @@
       "note": "r-20261204-12"
     },
     {
-      "when": "2026-12-09(화) 미 동부 — 12b-25 연장 기한",
-      "what": "엔비디아 10-Q 연장 기한 — 기한 내 제출 여부, 재무 수치 수정·PwC 유지 여부, 대만 통제품목 출하 재평가 결과와 법무부·상무부 조사 위험요인 명시 여부.",
-      "judges": "ai-infra/ai_chip_company_nvidia.html#T4",
-      "grade": "①",
-      "due": "2026-12-09",
-      "note": "r-20261205-01 · NT 10-Q 2026-12-04"
-    },
-    {
       "when": "2026-12-15 EU 회의",
       "what": "EU 테슬라 주행 보조(FSD 감독형) 승인 표결 — 27개국 중 15개국·인구 65% 찬성 여부(프랑스 찬성 예정 ②).",
       "judges": "robot/robot_theme_supply_chain.html#T6",
@@ -1693,12 +1677,12 @@
       "note": "r-20261209-23"
     },
     {
-      "when": "2026-12-10(목) 06:00 KST 전후",
-      "what": "브로드컴 FQ4 FY26 실적 — AI 반도체 매출·FQ1 가이던스, 맞춤형 가속기 고객 수, 광 스위치·이더넷 언급. 보유 코히어런트·셈테크(광 인터커넥트) 경로 입력.",
-      "judges": "ai-infra/ai_chip_company_broadcom.html#T2",
-      "grade": "①",
-      "due": "2026-12-10",
-      "note": "r-20261209-26"
+      "when": "2026-12-14~18(다음 주) 추정",
+      "what": "SK하이닉스 20조 자사주 매입 종료(12/10 기준 16.64조·83.2% 집행, 일 70만주 ② 매일경제 전언) — 종료 뒤 외국인 순매도가 가격에 그대로 드러나는지.",
+      "judges": "hbm-packaging/hbm_pkg_company_sk_hynix.html#T3",
+      "grade": "②",
+      "due": "2026-12-18",
+      "note": "r-20261210-01"
     }
   ]
 }
