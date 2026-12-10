@@ -31,3 +31,4 @@ related: cyber_ai_security#T1 · ai_sw_company_anthropic#T3 · entity:ANT (판�
 | 2026-12-08 | 보도 정리 t.me/Samsung_Global_AI_SW/5255 (c-20261209-t74, routing r-20261209-09) | B | (보도) 앤트로픽 10월 타원곡선 암호(ECC) 수학적 공격법 발견, 오픈AI 11월 유사 성과. 일부는 양자컴 없이 현실적 공격 가능, 일부는 취약한 ECC 버전 한정 — 심각성 미확인. NSA는 양사에 후속 연구 소수 전담·협력 요청. ECC 전반·RSA·NIST PQC 훼손 확인 없음. |
 | 2026-12-08 | claude.com/ko/changelog/cyber-safeguards-cryptanalysis (채널 5251, c-20261209-t70) | A | 앤트로픽 이용정책: Claude로 새 암호 해독법 개발·기존법 개선·암호 기반 수학 문제 해결 금지(PQC·보안 프로토콜 공격 포함). Opus 5.5·Fable 5.2·Mythos 5.2 적용, Opus 세션 0.006% 미만 영향 예상. |
 | 2026-12-08 | 전재 t.me/insidertracking/71228 (c-20261209-t17) | B | 블록체인 템포, 코인베이스·스트라이프 등과 양자내성 보안 협의체 출범. 국내 한컴위드(2027 상반기 전 제품 PQC)·파수AI(문서 보안 PQC) 적용 보도(c-20261209-t85). |
+| 2026-12-09 | X @NURadu_ (SEALSQ 6-K 전언) · intake/files/x/2026-12-10/a_tier_digest.md | C | (주장) SEALSQ(LAES) 100% 자회사가 텍사스인스트루먼트와 보안 칩 구매·기술 라이선스·공동개발 등 4건 계약, 7년 최대 5,000만$ 규모 양자내성 칩. 6-K 원문 미대조. |
