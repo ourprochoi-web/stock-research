@@ -193,3 +193,5 @@
 | companies | [broadcom-quarterly](companies/broadcom-quarterly.md) | 브로드컴 분기 실적·AI 가이던스(FY27 1,250억$)·잔존가치 보증 15억→500억$ (12/10) |
 | policy | [us-congress-stock-trading-ban](policy/us-congress-stock-trading-ban.md) | 미 의원·대통령·대법관 주식거래 금지법(하원 296-126 통과, 12/9) |
 | ai-models | [inference-energy-per-query](ai-models/inference-energy-per-query.md) | AI 쿼리당 전력·물 실측(오픈AI 평균 2.9Wh, 3~7월 −27%) (12/10) |
+| companies | [ciena-quarterly](companies/ciena-quarterly.md) | 시에나 분기 실적·잔고 109억$·FY27 86억$·공급 제약 2028(12/11) |
+| industry | [mlcc-pricing](industry/mlcc-pricing.md) | 범용 MLCC 판가 인상(삼화콘덴서 일부 +100%)·AI향 캐파 재배분(12/10) |
