@@ -8,16 +8,24 @@
   macro    FRED(10Y·2Y·30Y·BEI·WTI·브렌트·Henry Hub·VIX) + 네이버(KOSPI·KOSDAQ 종가·투자자별·VIX·S&P·NASDAQ)
            + prices.json 로 추적 종목 breadth(상승/하락 수·중앙값) → intake/files/macro/{date}.json · 한 줄
            ⚠ 네이버 국내 closePrice 는 2026-09-14부터 20:00 애프터마켓가다(session 필드에 기록)
-  soonsal  일일 브리핑 soonsal.com/newsletters/{YYYY}/{MMDD}.html — 매일 11~12시 KST 발행 · 2차 요약(②~③)
+  soonsal  일일 브리핑 soonsal.com/newsletters/{YYYY}/{MMDD}.html — 평일 09:00 KST 발행 · 2차 요약(②~③)
   tsmc     월별 매출 investor.tsmc.com/english/monthly-revenue/{YYYY} — 월 10일경 갱신 · ① 등급
 실패(차단·404)도 status 와 host 를 남긴다 — 「못 한다」에는 시도 기록이 붙어야 한다(§W5).
-용법: collect.py [--dry-run] [--no-macro] [--date YYYY-MM-DD]
+용법: collect.py [--dry-run] [--no-macro] [--date YYYY-MM-DD] [--soonsal-only] [--no-backfill]
 
 2026-10-21 (Kenneth 승인 — 10/07·10/19 거짓 404 재발 방지):
   · 수집일: --date > 환경변수 COLLECT_DATE(update-prices.yml 이 잡 시작 시각의 KST 날짜로 고정) >
     KST 현재 시각(단 06:00 KST 전이면 전날). 시세 봇이 몇 시간 밀려 자정을 넘겨도 시작일로 적는다.
   · 같은 날 (host, kind) 중복 방지는 status=ok 행만 건너뛴다. 404·blocked 등 실패 행은 다시 받고,
     결과(성공이든 또 실패든)로 그 행을 같은 id 그대로 제자리 교체한다 — 줄이 늘지 않는다.
+
+2026-12-12 (Kenneth 승인 — 순살 12/1·12/9·12/10 누락 재발 방지):
+  · 원인: 예약 실행이 13~17시간 밀리면 수집일(잡 시작 -6h)이 하루 넘어가고, 옛 collect.py 는 그 하루치만
+    시도해서 건너뛴 날이 영영 빠졌다. 순살은 평일 09:00 KST 발행이다(코드 주석의 11~12시는 틀렸다).
+  · 자동 백필: 순살은 수집일 기준 최근 7영업일(주말 제외)을 돌며, 「ok 행 + 파일 실재」가 아닌 날을 받는다.
+    ok+파일이면 네트워크 없이 건너뛴다. 실패 행은 같은 id 제자리 교체(retry_of), 행이 없으면 그 날짜 id 로 추가.
+    수집일 당일이 09:00 KST 전이면(발행 전) 그날은 시도하지 않는다 — 거짓 404 를 남기지 않는다.
+  · --soonsal-only: 순살만(TSMC·매크로 제외) — 오전 보조 크론용. --no-backfill: 수집일 하루치만(옛 동작).
 """
 import hashlib
 import io
@@ -54,6 +62,30 @@ def collection_day(argv, now=None):
     if now.hour < DAY_CUTOFF_HOUR:
         return (now - timedelta(days=1)).date()
     return now.date()
+
+
+SOONSAL_PUBLISH_HOUR = 9   # 순살 발행 시각(KST) — datePublished 09:00
+BACKFILL_BUSINESS_DAYS = 7
+
+
+def recent_business_days(anchor, n=BACKFILL_BUSINESS_DAYS):
+    """anchor(포함)까지 거슬러 올라간 최근 n개 평일(주말 제외, 오래된 날 → 최신 순). 공휴일은 모른다 —
+    공휴일은 404 로 남고 다음 실행에서 같은 행이 제자리 재시도된다(줄 수 불변)."""
+    out, d = [], anchor
+    while len(out) < n:
+        if d.weekday() < 5:
+            out.append(d)
+        d -= timedelta(days=1)
+    return out[::-1]
+
+
+def soonsal_days(anchor, now=None, backfill=True):
+    """이번 실행이 순살을 시도할 날짜들. 오늘이 KST 09:00 전이면 오늘은 뺀다(발행 전 = 거짓 404)."""
+    now = now or datetime.now(KST)
+    days = recent_business_days(anchor) if backfill else ([anchor] if anchor.weekday() < 5 else [])
+    if now.date() == anchor and now.hour < SOONSAL_PUBLISH_HOUR:
+        days = [d for d in days if d != anchor]
+    return [d for d in days if d <= now.date()]
 
 
 def replace_line(rec_id, new_rec):
@@ -265,38 +297,48 @@ def macro_record(day, ids, dry):
     return 1
 
 
+def soonsal_target(d):
+    return dict(kind="뉴스레터", key="soonsal", host="soonsal.com", day=d,
+                url=f"https://soonsal.com/newsletters/{d:%Y}/{d:%m%d}.html",
+                subject=f"일일 브리핑 {d:%Y-%m-%d}", grade_hint="②~③(2차 요약 — 항목마다 등급을 따로 매긴다)",
+                file=f"soonsal/{d:%Y}/{d:%m%d}.html", monthly=False)
+
+
 def main(argv):
     dry = "--dry-run" in argv
     day = collection_day(argv)
+    soonsal_only = "--soonsal-only" in argv
     ids, hashes = existing_ids_and_hashes()
-    targets = [
-        dict(kind="뉴스레터", key="soonsal", host="soonsal.com",
-             url=f"https://soonsal.com/newsletters/{day:%Y}/{day:%m%d}.html",
-             subject=f"일일 브리핑 {day:%Y-%m-%d}", grade_hint="②~③(2차 요약 — 항목마다 등급을 따로 매긴다)",
-             file=f"soonsal/{day:%Y}/{day:%m%d}.html", monthly=False),
-        dict(kind="월지표", key="tsmc", host="investor.tsmc.com",
+    targets = [soonsal_target(d) for d in soonsal_days(day, backfill="--no-backfill" not in argv)]
+    if not soonsal_only:
+        targets.append(dict(kind="월지표", key="tsmc", host="investor.tsmc.com", day=day,
              url=f"https://investor.tsmc.com/english/monthly-revenue/{day:%Y}",
              subject=f"TSMC 월별 매출 페이지 {day:%Y}", grade_hint="①(회사 공시 · NT$ · 가이던스는 US$라 환율 가정 대조 필요)",
-             file=f"tsmc/monthly-revenue-{day:%Y}.html", monthly=True),
-    ]
+             file=f"tsmc/monthly-revenue-{day:%Y}.html", monthly=True))
     written = 0
-    # 같은 날 같은 (host, kind) 행: ok 면 건너뛰고(2026-09-15 중복 방지), 실패 행이면 다시 받아 제자리 교체(2026-10-21)
-    seen_today = {}
+    # 같은 날 같은 (host, kind) 행: ok 면 건너뛰고(2026-09-15 중복 방지), 실패 행이면 다시 받아 제자리 교체(2026-10-21).
+    # 2026-12-12: 날짜별로 본다(백필). 같은 날 행이 여럿이면 ok 행을 우선한다.
+    seen = {}
     if os.path.exists(LOG):
         for ln in io.open(LOG, encoding="utf-8"):
             if ln.strip():
                 d = json.loads(ln)
-                if d.get("date") == f"{day:%Y-%m-%d}":
-                    seen_today.setdefault((d.get("host"), d.get("kind")), d)
+                k = (d.get("date"), d.get("host"), d.get("kind"))
+                if k not in seen or (seen[k].get("status") != "ok" and d.get("status") == "ok"):
+                    seen[k] = d
     for t in targets:
-        prev = seen_today.get((t["host"], t["kind"]))
-        if prev and prev.get("status") == "ok":
-            continue
+        tday = t["day"]
+        prev = seen.get((f"{tday:%Y-%m-%d}", t["host"], t["kind"]))
+        file_ok = os.path.exists(os.path.join(FILES, t["file"]))
+        if prev and prev.get("status") == "ok" and (file_ok or t["key"] != "soonsal"):
+            continue  # ok(+순살은 파일 실재)면 네트워크 요청 없이 건너뛴다
         status, body = fetch(t["url"])
-        rec = {"id": prev["id"] if prev else next_id(ids, day), "date": f"{day:%Y-%m-%d}", "kind": t["kind"], "host": t["host"],
+        rec = {"id": prev["id"] if prev else next_id(ids, tday), "date": f"{tday:%Y-%m-%d}", "kind": t["kind"], "host": t["host"],
                "path": t["url"].split(t["host"], 1)[1], "subject": t["subject"], "grade_hint": t["grade_hint"],
                "status": "ok" if status == 200 and body else ("blocked" if status in (0, 403, 407) else str(status)),
                "file": None, "routed": ("data" if t["kind"] in ("XBRL", "매크로", "월지표", "연결성", "원문", "시세") else False), "auto": True}
+        if prev and prev.get("status") == "ok" and prev.get("routed"):
+            rec["routed"] = prev["routed"]  # ok 인데 파일만 없던 행을 다시 받는 경우 라우팅 표시를 잃지 않는다
         if rec["status"] == "ok" and t["kind"] == "뉴스레터":
             # 2026-09-17 구조 개선 B — 이름 색인으로 후보 테제를 붙인다(라우팅은 사람이 한다)
             try:
@@ -313,6 +355,8 @@ def main(argv):
                     rec["candidates"] = cands[:20]
             except Exception:  # noqa: BLE001
                 pass
+        if prev and prev.get("status") == "ok" and rec["status"] != "ok":
+            continue  # 파일만 없던 ok 행을 다시 받다 실패하면 기존 ok 행을 실패로 덮지 않는다
         if prev:
             rec["retry_of"] = prev.get("status")
         if rec["status"] == "ok":
@@ -338,7 +382,7 @@ def main(argv):
         else:
             io.open(LOG, "a", encoding="utf-8").write(json.dumps(rec, ensure_ascii=False) + "\n")
         written += 1
-    if "--no-macro" not in argv:
+    if "--no-macro" not in argv and not soonsal_only:
         try:
             written += macro_record(day, ids, dry)
         except Exception as e:  # noqa: BLE001
