@@ -2,8 +2,12 @@ name: Update Portfolio Prices
 
 on:
   schedule:
-    # 평일 장 마감 후 (KST 16:30 = UTC 07:30)
+    # 평일 장 마감 후 (KST 16:30 = UTC 07:30) — 시세 · 매크로 · TSMC · 순살
     - cron: '30 7 * * 1-5'
+    # 2026-12-12: 순살 보조 실행 — 평일 KST 10:20 = UTC 01:20. 순살은 평일 09:00 KST 발행이다.
+    #   16:30 예약이 12월 들어 13~17시간씩 밀려(Actions 지연) 순살 12/1·12/9·12/10 이 빠졌다.
+    #   오전에 순살만 받고(--soonsal-only), 놓친 날은 collect.py 가 최근 7영업일 백필로 메운다.
+    - cron: '20 1 * * 1-5'
   workflow_dispatch: # 수동 실행 가능
 
 # 2026-08-08: permissions 블록이 없어 기본 read-only 토큰으로 동작했고,
@@ -16,6 +20,8 @@ jobs:
   update:
     runs-on: ubuntu-latest
     steps:
+      # 2026-12-12: github.event.schedule 이 '20 1 * * 1-5' 면 순살 보조 실행이다 — 시세·매크로·TSMC 는 건너뛴다.
+      #   (수동 실행·16:30 예약은 전과 같다.) 지연이 커도 collect.py 가 최근 7영업일을 백필한다.
       # 2026-10-21: 수집일을 잡 시작 시각(KST)으로 고정한다. 예약 실행이 몇 시간 밀려 자정을 넘기면
       #   collect.py 가 다음 날 날짜로 순살을 받아 거짓 404 를 남겼다(10/07·10/19, 10745b4).
       #   잡 자체가 자정 뒤에 시작될 수도 있어 collect.py 와 같은 규칙(06:00 KST 전 = 전날)을 여기서도 쓴다.
@@ -29,12 +35,19 @@ jobs:
           python-version: '3.12'
 
       - name: Fetch latest prices
+        if: github.event.schedule != '20 1 * * 1-5'
         run: python3 portfolio/data/update_prices.py
 
       # 2026-09-13: 수집 층(intake/) 자동 수집 — 일일 브리핑·TSMC 월매출. 판단 없이 받아서 남긴다.
       # 실패해도 워크플로를 막지 않는다(실패 자체가 collected.jsonl 에 status 로 기록된다).
       - name: Collect intake (soonsal · TSMC)
+        if: github.event.schedule != '20 1 * * 1-5'
         run: python3 intake/collect.py || true
+
+      # 2026-12-12: 오전 보조 실행 — 순살만(최근 7영업일 백필 포함). 수집일이 09:00 KST 전이면 오늘은 건드리지 않는다.
+      - name: Collect intake (soonsal only · morning)
+        if: github.event.schedule == '20 1 * * 1-5'
+        run: python3 intake/collect.py --soonsal-only || true
 
       - name: Commit if changed
         run: |

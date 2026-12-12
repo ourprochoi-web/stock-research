@@ -19,6 +19,26 @@ def jsonl(path):
         return []
 
 
+def soonsal_gaps(now=None, rows=None, exists=None):
+    """최근 7영업일 중 순살 ok 파일이 빠진 날짜(2026-12-12 추가 — 12/1·12/9·12/10 이 조용히 빠졌다).
+    평일 09:00 KST 발행이라 오늘은 09:30 KST 이후에만 센다. 공휴일은 모르므로 경고만 한다(exit 0 유지)."""
+    import os
+    from datetime import datetime, timedelta, timezone
+    kst = timezone(timedelta(hours=9))
+    now = now or datetime.now(kst)
+    rows = jsonl("intake/collected.jsonl") if rows is None else rows
+    exists = exists or os.path.exists
+    end = now.date() if (now.hour, now.minute) >= (9, 30) else now.date() - timedelta(days=1)
+    days, d = [], end
+    while len(days) < 7:
+        if d.weekday() < 5:
+            days.append(d)
+        d -= timedelta(days=1)
+    have = {r.get("date") for r in rows
+            if r.get("host") == "soonsal.com" and r.get("status") == "ok" and r.get("file") and exists(r["file"])}
+    return [x.isoformat() for x in sorted(days) if x.isoformat() not in have]
+
+
 def main():
     ids = {r["id"] for r in jsonl("intake/user.jsonl") + jsonl("intake/collected.jsonl")}
     bad = []
@@ -74,6 +94,12 @@ def main():
             print(f"[intake] 🔴 {f} id 중복 {len(dup)}건 — 라우팅이 어느 줄을 가리키는지 알 수 없다")
             for k, v in list(dup.items())[:8]:
                 print(f"    · {k} ×{v}")
+
+    # 순살 누락 검사(경고만) — 최근 7영업일 중 ok 파일이 없는 날
+    gaps = soonsal_gaps()
+    if gaps:
+        print(f"[soonsal] ⚠ 최근 7영업일 중 순살 ok 파일 없는 날 {len(gaps)}건 — " + ", ".join(gaps)
+              + " (공휴일이면 무시 · 아니면 python3 intake/collect.py --soonsal-only --date <오늘> 로 백필)")
 
     # WATCH 중복 키 검사(2026-09-20 추가) — 파이썬 dict 는 <같은 키를 조용히 덮는다>.
     #   뒤에 쓴 값이 이기고 앞의 것은 사라지는데 문법 오류도 경고도 없다.
