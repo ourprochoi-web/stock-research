@@ -195,3 +195,5 @@
 | ai-models | [inference-energy-per-query](ai-models/inference-energy-per-query.md) | AI 쿼리당 전력·물 실측(오픈AI 평균 2.9Wh, 3~7월 −27%) (12/10) |
 | companies | [ciena-quarterly](companies/ciena-quarterly.md) | 시에나 분기 실적·잔고 109억$·FY27 86억$·공급 제약 2028(12/11) |
 | industry | [mlcc-pricing](industry/mlcc-pricing.md) | 범용 MLCC 판가 인상(삼화콘덴서 일부 +100%)·AI향 캐파 재배분(12/10) |
+| ai-models | [anthropic-risk-reports](ai-models/anthropic-risk-reports.md) | 앤트로픽 위험 보고서·AECI 가속 연구 수치 · 사전학습 2027-01 연기(12/11) |
+| ai-models | [meta-muse-rollout](ai-models/meta-muse-rollout.md) | 메타 Muse 국가별 출시 일정·앱 순위·채택 지표(12/11 49개국) |
