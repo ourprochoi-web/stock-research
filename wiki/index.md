@@ -198,3 +198,4 @@
 | industry | [mlcc-pricing](industry/mlcc-pricing.md) | 범용 MLCC 판가 인상(삼화콘덴서 일부 +100%)·AI향 캐파 재배분(12/10) |
 | ai-models | [anthropic-risk-reports](ai-models/anthropic-risk-reports.md) | 앤트로픽 위험 보고서·AECI 가속 연구 수치 · 사전학습 2027-01 연기(12/11) |
 | ai-models | [meta-muse-rollout](ai-models/meta-muse-rollout.md) | 메타 Muse 국가별 출시 일정·앱 순위·채택 지표(12/11 49개국) |
+| ai-models | [computer-use-agents](ai-models/computer-use-agents.md) | 컴퓨터 사용 에이전트 출시·권한·작업 단가 사례(GPT-6.3 스캐너 롤당 0.5$) (12/14) |
