@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01",
+ "generated": "2026-12-08",
  "names": {
   "Optus": {
    "code": "OPTUS",
@@ -434,6 +434,9 @@
    "theses": {
     "hbm-packaging/hbm_pkg_theme_memory_cycle.html": [
      "T2"
+    ],
+    "cybersecurity/cyber_ai_security.html": [
+     "T1"
     ]
    },
    "aliases": [],
@@ -1160,7 +1163,11 @@
    "entity": null,
    "falsifier": null,
    "facts": 0,
-   "theses": {},
+   "theses": {
+    "ai-infra/kr_power_cross_valuation.html": [
+     "T3"
+    ]
+   },
    "aliases": [],
    "auto_candidate": true
   },
@@ -1487,7 +1494,11 @@
    "entity": "181710",
    "falsifier": null,
    "facts": 0,
-   "theses": {},
+   "theses": {
+    "cybersecurity/cyber_ai_security.html": [
+     "T1"
+    ]
+   },
    "aliases": [],
    "auto_candidate": true
   },
@@ -1822,6 +1833,9 @@
     "energy/oil_hedge_vehicles.html": [
      "T1",
      "T3"
+    ],
+    "ai-sw/ai_sw_company_amazon.html": [
+     "T4"
     ]
    },
    "aliases": [
@@ -2861,6 +2875,9 @@
      "T4",
      "T5"
     ],
+    "hbm-packaging/hbm_pkg_company_sk_hynix.html": [
+     "T1"
+    ],
     "hbm-packaging/hbm_pkg_investment_map.html": [
      "T2",
      "T5"
@@ -2973,7 +2990,8 @@
      "T3"
     ],
     "cybersecurity/cyber_ai_security.html": [
-     "T1"
+     "T1",
+     "T3"
     ]
    },
    "aliases": [],
@@ -3040,7 +3058,11 @@
    "entity": null,
    "falsifier": null,
    "facts": 0,
-   "theses": {},
+   "theses": {
+    "node-screener/node_screener_hbm_scoreboard.html": [
+     "T6"
+    ]
+   },
    "aliases": [],
    "auto_candidate": true
   },
@@ -5656,7 +5678,7 @@
    "code": "US_POLITICS",
    "market": "Macro",
    "entity": "US_POLITICS",
-   "falsifier": "Kenneth 2026-11-13 23:30 KST: 테제 카드로 승격하지 않고 regime.narratives n-us-politics에서 관리. 승격 후보 플래그 제거(regime_managed). watch는 routing 접촉을 위해 유지. regime.one 불변.",
+   "falsifier": "Kenneth 2026-11-13 23:30 KST: 테제 카드로 승격하지 않고 regime.narratives n-us-politics에서 관리. regime.one 불변. Kenneth 2026-12-01: watch 47줄을 open id us-politics로 이관(상한 12 해소). routing parked의 entity:US_POLITICS는 open으로 바꿨다. 테제 status는 안 바꿈.",
    "facts": 0,
    "theses": {},
    "aliases": [],
@@ -6052,6 +6074,7 @@
      "T4"
     ],
     "hbm-packaging/hbm_pkg_theme_memory_cycle.html": [
+     "T1",
      "T2",
      "T7"
     ],
@@ -7217,7 +7240,8 @@
      "T4"
     ],
     "ai-infra/ai_power_company_semi_ess_dc.html": [
-     "T2"
+     "T2",
+     "T5"
     ],
     "energy/energy_battery_valuechain_update.html": [
      "T3"
@@ -7487,7 +7511,9 @@
     ],
     "ai-infra/ai_chip_company_nvidia.html": [
      "T1",
-     "T3"
+     "T3",
+     "T4",
+     "T5"
     ],
     "ai-infra/ai_power_company_semi_ess_dc.html": [
      "T1"
@@ -7545,6 +7571,9 @@
      "T1",
      "T4",
      "T5",
+     "T6"
+    ],
+    "robot/robot_theme_supply_chain.html": [
      "T6"
     ],
     "space/space_update_2026.html": [
@@ -8108,8 +8137,17 @@
     "research/13f_2026q2.html": [
      "T4"
     ],
+    "space/space_update_2026.html": [
+     "T1"
+    ],
+    "cybersecurity/cyber_ai_security.html": [
+     "T1"
+    ],
     "consumer/consumer_company_hyundai.html": [
      "T3"
+    ],
+    "ai-infra/ai_infra_theme_spot_compute.html": [
+     "T2"
     ]
    },
    "aliases": [
@@ -9060,6 +9098,9 @@
     "hbm-packaging/hbm_pkg_company_samsung.html": [
      "T5"
     ],
+    "hbm-packaging/hbm_pkg_company_sk_hynix.html": [
+     "T4"
+    ],
     "hbm-packaging/hbm_pkg_theme_substrate.html": [
      "T1",
      "T2"
@@ -9933,6 +9974,7 @@
    "facts": 0,
    "theses": {
     "energy/energy_battery_valuechain_update.html": [
+     "T2",
      "T3"
     ],
     "national-strategy/ns_cn_ai_supply_chain.html": [
@@ -10163,6 +10205,7 @@
    "facts": 0,
    "theses": {
     "ai-infra/ai_chip_architecture_war.html": [
+     "T1",
      "T6"
     ],
     "ai-infra/ai_chip_company_nvidia.html": [
