@@ -129,3 +129,12 @@ CONFLICT: <wsnext.com·gmt8press, 2026-10-16~17, 등급 B> SpaceX 5Y CDS 약 195
 | 2026-12-11 | 同 | B | 오라클 회사채(BBB−) | BB 등급 정크 채권보다 가산금리 2%p 넘게 높음 |
 | 2026-12-11 | 同 | B | 블루아울 아시아 DC 사업 매각 | 최대 250억$ 거론, 가격 불일치로 보류 |
 | 2026-12-10 | Nscale 성명 · intake/files/web/2026-12-11/us_events.md (routing r-20261211-02) | A | 엔스케일 모나크 조달 | 「전체 조달 미확보」로 공사 단계 중단, 1Q27 조달 기대 |
+| 2026-12-11 | 밀리언퍼센트 t.me/milperc/440 (c-20261212-t56, routing r-20261212-09) | C | DC 프로젝트 채권 스프레드 | 3개월 새 1%p 넘게 확대(게시자 수치, 원자료 미제시) |
+| 2026-12-11 | 同 | C | 하이일드 스프레드 | 한 달 +0.3%p, 3.6%대 — 게시자 경계선 4% |
+| 2026-12-11 | 同 | C | 대형 은행 지수 | 8월 고점 대비 −21%(약세장 진입) |
+| 2026-12-11 | 네이버 foreign chart · intake/files/web/2026-12-12/us_close.md (routing r-20261212-17) | A | 네오클라우드 주가(12/11) | 코어위브 40.75$(−7.2%)·네비우스 84.29$(−6.6%) vs SMH +3.3% |
+| 2026-12-12 | 포천 https://fortune.com/2026/12/12/ai-debt-boom-hyperscaler-bond-stock-offerings-fed-rate-hikes-credit-bust-contagion-circular-financing/ · intake/files/web/2026-12-13/ai_financing.md (routing r-20261213-03) | B | 하이퍼스케일러 회사채 발행 | 11월 초중순(MS·오라클·알파벳·메타) 이후 사실상 정지 — 지난 한 달 유일 건 아마존 130억$ 전환사채. 오라클 CDS 내재 5년 부도 확률 29%(1년 전 <10%). |
+| 2026-12-13 | Data Center Intelligence Vol.1 Issue 19 (12/7~11 커버) (同) | B | 오라클 5년 CDS | 사상 최고 400bp 돌파(12/14 실적 전) |
+| 2026-12-13 | 同 | B | 코어위브 조달 | 95억$+ 패키지 — 제인스트리트 30억$ 주식·사전 워런트(60$, 25% 할증)·지연인출 대출 43억$·고객 선급 15억$+; 주간 주가 약 −15% |
+| 2026-12-13 | 同 (블룸버그 인텔리전스 인용) | C | capex 전망 | 2027~30 네오클라우드 capex −5,150억$, MS −11%·아마존 −2% 하향 |
+| 2026-12-11 | RBA Insight 2026-14 https://www.rba.gov.au/publications/insights/financial-markets/2026/the-ai-investment-boom-what-are-financial-markets-signalling.html (同) | A | AI 관련 채권 발행 | 미국 AI 관련 기업 2026 약 4,000억$(2024 500억$) — 미국 순회사채 발행의 약 40%, 전체 순채권의 약 20%. 하이퍼스케일러 5사 2026 capex 8,000억$+ |
