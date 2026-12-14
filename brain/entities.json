@@ -11336,13 +11336,6 @@
       "note": "Kenneth 지시 관측 카드(2026-11-02 22:27 「마이크로소프트 카드 만들고」, r-20261102-303). 정본 페이지 ai-sw/ai_sw_company_microsoft.html T1~T3 status 관측. Lead 기본 스탠스 중립 25/50/25: 상방 25 — FCF 플러스 유지·Maia 일정 준수 / 기본 50 — FCF는 플러스지만 capex 확대로 FCF/NI 하락 지속 / 하방 25 — 분기 FCF 음전환·리스 급증·capex 추가 상향. 판단 트리거(재검토 조건·집행 아님): FY27 2Q 분기 FCF·capex. 장부 행 없음. 비중·집행 아님. name_index 코드는 MSFT.O, 카드 키는 MSFT. 출처: intake/files/sec/2026-11-02/bigtech_cashflow_latest_10q.md",
       "watch": [
         {
-          "date": "2026-11-13",
-          "grade": "②",
-          "rid": "r-20261113-26",
-          "one": "M365·아웃룩·팀즈 5시간+ 장애(②). NathanCross 「11월 MSFT 매수 말라」(④).",
-          "source": "https://t.me/aethersemiconductor/26897"
-        },
-        {
           "date": "2026-11-16",
           "grade": "②",
           "rid": "r-20261116-05",
@@ -11418,6 +11411,13 @@
           "rid": "r-20261209-11",
           "one": "EU 집행위, Azure를 DMA 게이트키퍼로 지정(6개월 내 준수·멀티클라우드 허용 검토). MS는 구글 클라우드 간과라며 반발.",
           "source": "t.me/insidertracking/71228"
+        },
+        {
+          "date": "2026-12-14",
+          "grade": "②",
+          "rid": "r-20261214-04",
+          "one": "12/14 애저 스토리지 관련 장애 여러 지역 발생(회사 발표, 규모 미기재) — 11/12 M365 장애 뒤 신뢰성 사건 반복.",
+          "source": "t.me/insidertracking/71643"
         }
       ],
       "facts": [],
@@ -11647,13 +11647,6 @@
       "note": "Kenneth 지시 관측 카드(2026-11-02 07:54 「아마존 테제 카드 올리고」, r-20261102-301). 정본 페이지 ai-sw/ai_sw_company_amazon.html T1~T4 status 관측. Lead 기본 스탠스 중립 25/50/25: 상방 25 — AWS 40%+ 유지와 4Q부터 OCF가 capex를 따라잡음 / 기본 50 — 수요는 확인되나 FCF 음수가 2027까지, 시장은 FCF 회복 시점을 기다림 / 하방 25 — 스프레드 확대·앤트로픽 약정 흔들림·capex 추가 상향. 판단 트리거(재검토 조건·집행 아님): 4Q26 실적의 AWS 성장률·분기 FCF·2027 capex. 장부 행 없음. 비중·집행 아님. 출처: intake/files/sec/2026-11-02/bigtech_cashflow_latest_10q.md",
       "watch": [
         {
-          "date": "2026-11-14",
-          "grade": "②",
-          "rid": "r-20261114-22",
-          "one": "② 10/16 재등급: 머스크 아마존 경쟁 사업 「어쩌면」. 아마존의 외부 AI 에이전트 차단 뒤. 사업 계획 아님.",
-          "source": "https://t.me/aetherjapanresearch/25880"
-        },
-        {
           "date": "2026-11-17",
           "grade": "①",
           "rid": "r-20261117-16",
@@ -11729,6 +11722,13 @@
           "rid": "r-20261129-08",
           "one": "IEEPA 관세 환급(CBP 약 1,660억$ 진행) 중 아마존 6.4억$ 회수(채널 ②). 블프 온라인 어도비 131억$(+11%) vs 97억$(+12.8%) 보도 상충.",
           "source": "t.me/insidertracking (t39·t30·t09)"
+        },
+        {
+          "date": "2026-12-14",
+          "grade": "②",
+          "rid": "r-20261214-04",
+          "one": "캘리포니아 레드랜즈 아마존 직원들 팀스터스 가입 노조 조직화 착수(사업장 1곳 단계).",
+          "source": "t.me/insidertracking/71643"
         }
       ],
       "folded": [
@@ -16229,6 +16229,13 @@
           "rid": "r-20261123-28",
           "one": "지디넷: 2027년 2~3월 아이폰18e·아이폰18·맥북 네오2 출시 예정(②). 메모리 원가 상승 국면 출하.",
           "source": "zdnet.co.kr 20261123080815"
+        },
+        {
+          "date": "2026-12-14",
+          "grade": "②",
+          "rid": "r-20261214-05",
+          "one": "거먼: 2027 역대 최대 신제품 — 아이폰18·18e 3월, 에어2 봄, 20 프로 가을(4면 곡면), 듀오2, 글래스 6월 WWDC, M7 맥북, 탁상 로봇 연말 전.",
+          "source": "t.me/insidertracking/71645 · /71647"
         }
       ],
       "ticker": "AAPL",
