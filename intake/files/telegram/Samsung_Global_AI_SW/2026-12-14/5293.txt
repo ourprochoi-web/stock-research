@@ -1,0 +1,35 @@
+딥시크, V4.1 Flash 업데이트, 엔비디아와 화웨이 칩 공동 학습
+
+: 딥시크가 DeepSeek-V4.1-Flash-1214 공개. 웹, 앱, API에 즉시 적용되며 기존 API 호출 방식 및 가격 유지
+
+: 엔비디아와 화웨이 Ascend 950DT를 함께 활용해 모델을 학습했다고 공식 발표
+
+: 자체 벤치마크 기준 수배 큰 규모의 오픈소스 모델과 대등한 종합 성능 달성. 다만 선두 폐쇄형 모델과는 여전히 성능 격차 존재
+
+: 10월 모델 대비 주요 벤치마크 성능 대폭 개선
+
+Terminal-Bench 4.1: 39.2 → 61.1
+Terminal-Bench Science 0.1: 11.3 → 46.5
+SWE-sweep: 4.9 → 13.1
+OSWorld V2.1: 74.9 → 83.3
+THU-ResearchMath: 42.7 → 65.7
+
+: SWE-sweep에서는 GPT-6.2 Sol(11.6)과 Claude Opus 5.5(10.1)를 모두 상회. OSWorld에서도 GPT-6.2 Sol(75.5)을 상회
+
+: 기존 모델과 유사한 전체 출력 길이를 유지하면서 병렬 도구 호출을 통해 대기 횟수 및 전체 작업 수행 시간 대폭 단축
+
+: 장시간 컴퓨터 자율 조작 역량 강화. DeepSeek Harness, Codex, Claude Code, OpenCode 등 주요 에이전트 프레임워크 지원
+
+: 적은 프롬프트와 참고 자료만으로 완성된 프로젝트를 구축하는 역량 개선. 3D 모델링 및 영상 기반 동적 장면 재구성 등 포함
+
+: 재귀적 자기 개선(RSI)을 목표로 커널 개발, 인프라 및 프레임워크 설계 등 모델 자체 학습에 필요한 핵심 역량 강화
+
+: 자체 학습 역량 평가를 위한 내부 벤치마크 2종 개발(Internal-RSI-Infra-Bench, Internal-Ascend-Kernel-Bench)
+
+: 분산 병렬 처리, 강화학습 인프라, 에이전트 하네스 개발, 대규모 클러스터 장애 진단 및 성능 최적화, 화웨이 Ascend 950DT용 복잡한 연산 커널 작성 역량 등을 평가
+
+: 100만 토큰 컨텍스트 윈도우 지원. 모델 가중치 및 저장소는 MIT 라이선스로 공개
+
+https://api-docs.deepseek.com/updates/
+
+https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214
