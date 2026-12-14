@@ -183,3 +183,19 @@
 | industry | [lng-carrier-newbuild-price](industry/lng-carrier-newbuild-price.md) | 한국 174K LNG선 척당 선가 시계열(11/6 2.47억$ 저점 → 12/2 2.49억$)·미국 LNG FID·대중 제재 2027-01-10 |
 | industry | [glp1-demand-side-effects](industry/glp1-demand-side-effects.md) | GLP-1 수요 측 파급 — 「스시자로」 국경 간 구매(11/12 반입 허용 → 대마도 차단)·식품 소비 구성 변화 |
 | battery | [china-battery-tax-policy](battery/china-battery-tax-policy.md) | 중국 리튬이온 수출 환급 13→9→6→0%(2027-01)·소비세 2→4%(2027-09)·60일 현금지급 규범(CATL 영업현금흐름) |
+| policy | [korea-inheritance-tax-pbr-valuation](policy/korea-inheritance-tax-pbr-valuation.md) | 상증세법 주가 누르기 방지 — PBR 0.8배 미만 보충적 평가·2028 시행·업종 상대평가 제외요건(12/8 신규) |
+| autos | [robotaxi-operators](autos/robotaxi-operators.md) | 미국 무인 로보택시 운영사 도시별 배치 — Motional 라스베이거스 Uber 무인 개시(12/2)·Waymo·Zoox (12/8 신규) |
+| consumer | [korea-department-store-sales](consumer/korea-department-store-sales.md) | 국내 백화점 주간 인덱스·월 기존점 성장률(메리츠 트래커) 시계열 — 8월 +18% → 11월 예상 −9.0% (12/9) |
+| industry | [lcd-panel-prices](industry/lcd-panel-prices.md) | Witsview 반월 LCD 패널가(TV·IT) 이력 — 9월부터 전 사이즈 보합 (12/9) |
+| ai-models | [openrouter-usage-share](ai-models/openrouter-usage-share.md) | 오픈라우터 토큰·지출 점유 이력(State of AI 2026: 앤트로픽 68%→42~54%·구글 34%·딥시크 코딩 36%) (12/9) |
+| policy | [us-ai-safety-legislation](policy/us-ai-safety-legislation.md) | 미 AI 안전 입법(MS 5대 제안·나델라 프런티어 분리·아모데이 10²⁵ FLOP 기준) (12/9) |
+| policy | [eu-dma-cloud](policy/eu-dma-cloud.md) | EU DMA 클라우드 게이트키퍼 지정(AWS·Azure, 6개월 준수) (12/9) |
+| policy | [eu-industrial-accelerator-act](policy/eu-industrial-accelerator-act.md) | EU 산업가속화법 — 의회 보고자 합의(12/8)·배터리 셀 EU산 요건·12/14 상임위 위임 표결·이사회 12/16 |
+| companies | [broadcom-quarterly](companies/broadcom-quarterly.md) | 브로드컴 분기 실적·AI 가이던스(FY27 1,250억$)·잔존가치 보증 15억→500억$ (12/10) |
+| policy | [us-congress-stock-trading-ban](policy/us-congress-stock-trading-ban.md) | 미 의원·대통령·대법관 주식거래 금지법(하원 296-126 통과, 12/9) |
+| ai-models | [inference-energy-per-query](ai-models/inference-energy-per-query.md) | AI 쿼리당 전력·물 실측(오픈AI 평균 2.9Wh, 3~7월 −27%) (12/10) |
+| companies | [ciena-quarterly](companies/ciena-quarterly.md) | 시에나 분기 실적·잔고 109억$·FY27 86억$·공급 제약 2028(12/11) |
+| industry | [mlcc-pricing](industry/mlcc-pricing.md) | 범용 MLCC 판가 인상(삼화콘덴서 일부 +100%)·AI향 캐파 재배분(12/10) |
+| ai-models | [anthropic-risk-reports](ai-models/anthropic-risk-reports.md) | 앤트로픽 위험 보고서·AECI 가속 연구 수치 · 사전학습 2027-01 연기(12/11) |
+| ai-models | [meta-muse-rollout](ai-models/meta-muse-rollout.md) | 메타 Muse 국가별 출시 일정·앱 순위·채택 지표(12/11 49개국) |
+| ai-models | [computer-use-agents](ai-models/computer-use-agents.md) | 컴퓨터 사용 에이전트 출시·권한·작업 단가 사례(GPT-6.3 스캐너 롤당 0.5$) (12/14) |

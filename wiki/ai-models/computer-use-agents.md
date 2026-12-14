@@ -1,0 +1,20 @@
+---
+name: 컴퓨터 사용(Computer Use) 에이전트 이력
+description: 모델이 화면·앱·장비를 직접 조작하는 컴퓨터 사용 기능의 출시·권한·작업 단가 사례 이력
+aliases: [computer use, 컴퓨터 사용, CUA]
+related:
+  - ai-sw/ai_sw_overview.html#T1
+  - entity:OPENAI
+  - entity:AAPL
+---
+# 컴퓨터 사용(Computer Use) 에이전트 이력
+
+배경 기록만 둔다. 판단은 brain/routing.
+
+| 날짜 | 출처 | 등급 | 내용 |
+|---|---|---|---|
+| 2026-11-19 | 텐센트 3Q26 콜 요약 t.me/Samsung_Global_AI_SW/5117 (c-20261119-t54, routing r-20261119-11) | B | 텐센트 Hunyuan 4: 사전·사후학습 확대로 추론·장기 작업·컴퓨터 사용 성능 개선(회사 설명). |
+| 2026-11-20 | 블룸버그 전재 t.me/insidertracking/69806 (c-20261120-t114, routing r-20261120-29) | B | macOS 27.3에서 챗GPT 컴퓨터 사용 기능 활성화 설정 절차가 기존 4단계 → 14단계로 늘어남. 애플 자체 에이전트(앱 제어·다단계 작업)는 이르면 2027년 말 출시 검토, 개발 초기. |
+| 2026-12-02 | grok.com/news/cursor-is-now-grok-build 요약 t.me/Samsung_Global_AI_SW/5185 (c-20261202-t19, routing r-20261202-22) | B | Grok Build 신규 기능에 로컬·클라우드 컴퓨터 사용(Computer Use) 포함. |
+| 2026-12-04 | 미니맥스 X 요약 t.me/Samsung_Global_AI_SW/5221 (c-20261204-t26, routing r-20261204-18) | C | 미니맥스 M4: 컴퓨터 사용 등 영역 성능 개선 주장(자체 테스트), 100만 토큰당 입력 0.8$·출력 3.1$. |
+| 2026-12-12 | 험프리스 서브스택 「Generative History」 전재 t.me/insidertracking/71657 (c-20261214-t19, routing r-20261214-09) | B | GPT-6.3 아스트라 컴퓨터 사용으로 마이크로필름 스캐너 조작 — 필름 장착·이동·밝기·초점·파일 정리까지 수행, 페이지당 3.7초, 필름 한 롤당 약 0.5달러(개인 실험 1건). |
