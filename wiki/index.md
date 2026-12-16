@@ -98,6 +98,8 @@
 | power | [mankala-model](power/mankala-model.md) | 핀란드 망칼라 원가 공급 모델(TVO) |
 | power | [us-project-power-large-reactors](power/us-project-power-large-reactors.md) | 미국 대형원전 8기(Project Power)·웨스팅하우스 지분 검토·400GW 목표·APR1400 DC·재가동 비용 대조 |
 | companies | [western-digital-quarterly](companies/western-digital-quarterly.md) | 웨스턴디지털 FQ1'27 실적·콜(출하·클라우드 88%·ePMR/HAMR 일정) |
+| macro | [chipflation-device-prices](macro/chipflation-device-prices.md) | 칩플레이션: 컴퓨터·휴대전화 물가(미 10.5%·유로존 13.4%·한국 +25%, 11월)·굴스비 발언 (12/16 신설) |
+| policy | [korea-ai-for-all-service](policy/korea-ai-for-all-service.md) | 정부·통신사 「모두의 AI」(KT 이음큐브·카카오 톡톡박사·SKT 에이닷) 12/15 출범·첫날 차질 (12/16 신설) |
 | companies | [tesla-q3-2026-analysts](companies/tesla-q3-2026-analysts.md) | 테슬라 3Q26 실적 후 애널리스트 시각(GS·HSBC·트루이스트 등, CNBC 대조) |
 | companies | [us-earnings-slb-axp-3q26](companies/us-earnings-slb-axp-3q26.md) | SLB·AXP 3Q26 실적(10/23) |
 | companies | [revmed-rasonque-rasolute302](companies/revmed-rasonque-rasolute302.md) | 레볼루션 메디슨스 RASONQUE 췌장암 RASolute 302·FDA·CHMP |
