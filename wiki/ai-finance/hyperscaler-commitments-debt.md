@@ -14,3 +14,4 @@ related: national-strategy/ns_bigtech_capex_roi.html#T2 · #T4 · entity:GOOGL �
 | 2026-12-03 | 채널 t.me/insidertracking/70836 (c-20261203-t83, routing r-20261203-31) | B | 아마존 | 임차 DC 제3자 금융 | 블랙스톤 디지털 인프라 트러스트, 아마존 임차 DC 지배지분 인수 지원 약 7.2억$ CMBS 추진 |
 | 2026-12-03 | 순살 12/3 intake/files/soonsal/2026/1203.html (c-20261203-01) (The Information 인용, routing r-20261203-35) | B | 오픈AI | 현금 소진 | 2026 약 450억$(연초 계획 대비 약 +80%), 2027 400억$ 추가 예정 |
 | 2026-12-03 | 채널 t.me/Samsung_Global_AI_SW (c-20261203-t94) | B | 코어위브 | 메타 계약 담보 대출 | 43억$ 대출에 80억$+ 투자 수요, 조달 일정 앞당김 |
+| 2026-12-15 | 클라우드플레어 보도자료 cloudflare.com/press (c-20261215-t25, routing r-20261216-08) | A | 클라우드플레어 | AI 기업(비공개) 7년 계약 | 86억$+(CPU 인프라 79억$ + 클라우드 구매 약정 7.5억$+), ACV 12억$+, 추가 capex 약 23억$ 현금 51억$로 자체 충당 |

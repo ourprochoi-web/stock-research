@@ -18,3 +18,4 @@ related:
 | 2026-12-02 | grok.com/news/cursor-is-now-grok-build 요약 t.me/Samsung_Global_AI_SW/5185 (c-20261202-t19, routing r-20261202-22) | B | Grok Build 신규 기능에 로컬·클라우드 컴퓨터 사용(Computer Use) 포함. |
 | 2026-12-04 | 미니맥스 X 요약 t.me/Samsung_Global_AI_SW/5221 (c-20261204-t26, routing r-20261204-18) | C | 미니맥스 M4: 컴퓨터 사용 등 영역 성능 개선 주장(자체 테스트), 100만 토큰당 입력 0.8$·출력 3.1$. |
 | 2026-12-12 | 험프리스 서브스택 「Generative History」 전재 t.me/insidertracking/71657 (c-20261214-t19, routing r-20261214-09) | B | GPT-6.3 아스트라 컴퓨터 사용으로 마이크로필름 스캐너 조작 — 필름 장착·이동·밝기·초점·파일 정리까지 수행, 페이지당 3.7초, 필름 한 롤당 약 0.5달러(개인 실험 1건). |
+| 2026-12-15 | 채널 요약 t.me/Samsung_Global_AI_SW/5303 (c-20261215-t27, routing r-20261216-14) | B | 오픈AI Skydive: 음성·텍스트로 사용자 컴퓨터 실시간 조작 — OSWorld 2.1 작업당 약 11분 → 약 2분(회사 수치). |
