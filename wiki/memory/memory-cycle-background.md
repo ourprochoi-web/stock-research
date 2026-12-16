@@ -132,3 +132,6 @@ CONFLICT: <마이크론 CEO TomorrowX, 2026-11-18, 등급 B> 2027 물량 약 75%
 | 2026-12-13 | TV조선 https://news.tvchosun.com/site/data/html_dir/2026/12/13/2026121390005.html (同) | B | 12/11 삼성전자+SK하이닉스 시총 1,851.8조 원 = 코스피의 44.6%(5/6 이후 최저, 6/25 고점 57.1%). 12/11 외국인 순매도 SK하이닉스 9,466억·삼성전자 8,986억. CONFLICT: 삼성전자 외국인 순매도 — r-20261211-01 기록 9,261.5억(KRX 인용) ; TV조선 12/13 8,986억. |
 | 2026-12-14 | DRAMeXchange 첫 화면 dramexchange.com (Last Update Dec.14 2026 18:10 GMT+8) · intake/files/web/2026-12-14/kr_memory.md (routing r-20261214-02·13) | A | DDR5 16Gb(2Gx8) 4800/5600 현물: 일중 고 67.00$·저 37.50$·세션 평균 54.000$(−1.52%). 직전 12/11 세션 평균 54.833$. |
 | 2026-12-13 | FT 전재 t.me/insidertracking/71638 (c-20261214-t01, routing r-20261214-02) | B | AI 관련 수요 급증으로 컴퓨터 가격 상승폭이 사상 최고치(수치 미기재). |
+| 2026-12-15 | DRAMeXchange 첫 화면 (Last Update Dec.15 2026 18:10 GMT+8) · intake/files/web/2026-12-15/kr_memory.md (routing r-20261215-19) | A | DDR5 16Gb(2Gx8) 4800/5600 현물: 일중 고 66.00$·저 37.00$·세션 평균 53.200$(−1.48%). 12/14 54.000$. |
+| 2026-12-15 | youtu.be/KssFu3L4LSQ 압권 12/15 (ytw_2026-12-15 lead 17) | ASR | (주장) 권순우: D램 고정가 상승률 1%대로 둔화, 낸드 고정가 하락 전환. 스마트폰 메모리 비용 YoY +300%·부품 원가 중 메모리 65% 초과(IDC 인용). |
+| 2026-12-14 | 구글 TPU v10i 보도 t.me/insidertracking (c-20261214-t255, routing r-20261215-10) | B | TPU v10i 2029년 1분기 출시 전망 — TSMC N2P 칩렛 16개 + HBM4E 512GB 탑재, 칩 설계 브로드컴. |
