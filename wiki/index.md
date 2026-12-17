@@ -202,3 +202,4 @@
 | ai-models | [meta-muse-rollout](ai-models/meta-muse-rollout.md) | 메타 Muse 국가별 출시 일정·앱 순위·채택 지표(12/11 49개국) |
 | ai-models | [computer-use-agents](ai-models/computer-use-agents.md) | 컴퓨터 사용 에이전트 출시·권한·작업 단가 사례(GPT-6.3 스캐너 롤당 0.5$) (12/14) |
 | devices | [smartphone-shipments](devices/smartphone-shipments.md) | 스마트폰 출하 2026 −14%·2027 −12.6% 전망·메모리 원가 비중 65%+(12/15) |
+| ai-models | [enterprise-token-budgets](ai-models/enterprise-token-budgets.md) | 기업 내부 AI 토큰 예산·한도 이력(애플·테슬라·세일즈포스·메타 2027-01) (12/17) |

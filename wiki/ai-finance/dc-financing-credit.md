@@ -139,3 +139,6 @@ CONFLICT: <wsnext.com·gmt8press, 2026-10-16~17, 등급 B> SpaceX 5Y CDS 약 195
 | 2026-12-13 | 同 | B | 코어위브 조달 | 95억$+ 패키지 — 제인스트리트 30억$ 주식·사전 워런트(60$, 25% 할증)·지연인출 대출 43억$·고객 선급 15억$+; 주간 주가 약 −15% |
 | 2026-12-13 | 同 (블룸버그 인텔리전스 인용) | C | capex 전망 | 2027~30 네오클라우드 capex −5,150억$, MS −11%·아마존 −2% 하향 |
 | 2026-12-11 | RBA Insight 2026-14 https://www.rba.gov.au/publications/insights/financial-markets/2026/the-ai-investment-boom-what-are-financial-markets-signalling.html (同) | A | AI 관련 채권 발행 | 미국 AI 관련 기업 2026 약 4,000억$(2024 500억$) — 미국 순회사채 발행의 약 40%, 전체 순채권의 약 20%. 하이퍼스케일러 5사 2026 capex 8,000억$+ |
+| 2026-12-17 | FT 전재 t.me/insidertracking/71912 (routing r-20261217-73) | B | 테라울프 채권 | 50억$ 채권 금리 10.25% 추진 — 앤트로픽이 조달비용 보전용 추가 비용 지급 예정 |
+| 2026-12-17 | The Information 전재 t.me/insidertracking/71912 (routing r-20261217-82) | B | 엔비디아 칩 금융 | 아폴로·골드만삭스, 5,000억$ 규모 엔비디아 반도체 프로젝트 지원 새 금융 구조 마련 중 |
+| 2026-12-17 | 밀리언퍼센트 t.me/milperc/447 (원문 미대조, routing r-20261217-82) | C | 코어위브 차입 | 메타 계약 기반 43억$ 투자등급 조건 차입, 주문 100억$+ |

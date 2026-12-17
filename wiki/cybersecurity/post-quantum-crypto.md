@@ -46,3 +46,4 @@ related: cyber_ai_security#T1 · ai_sw_company_anthropic#T3 · entity:ANT (판�
 | 2026-12-10 | 여의도스토리 t.me/YeouidoStory2/120918·120919 (c-20261211-t29·t30) | B | 드림시큐리티 국가과학기술연구망 PQC 전환 시험 성공 · 한국정보인증 PQC 적용 OTP 2027년 내 출시 · 아톤 금융권 「퀀텀 세이프 API」 공급 추진 · 팔로알토 CEO 「PQC 전환은 Y2K급」. |
 | 2026-12-14 | 이데일리 02164806645678520 via t.me/YeouidoStory2 (c-20261214-t185) | B | 라닉스 PQC 통합 보안 칩 2027년 2분기 출시 추진. |
 | 2026-12-14 | 파이낸셜뉴스 202612141330512355 via t.me/YeouidoStory2 (c-20261214-t219) | B | 크립토랩 양자내성암호 특허 출원 국내 1위 — 삼성SDS보다 54% 많음. |
+| 2026-12-17 | 채널 전재 t.me/insidertracking/71912·71913 (routing r-20261217-83) | B | AWS: 전체 서비스 90%에서 공개 엔드포인트 PQC 지원, 미 연방정부 PQC 표준 도입 확인. |
