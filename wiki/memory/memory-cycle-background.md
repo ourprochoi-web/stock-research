@@ -135,3 +135,5 @@ CONFLICT: <마이크론 CEO TomorrowX, 2026-11-18, 등급 B> 2027 물량 약 75%
 | 2026-12-15 | DRAMeXchange 첫 화면 (Last Update Dec.15 2026 18:10 GMT+8) · intake/files/web/2026-12-15/kr_memory.md (routing r-20261215-19) | A | DDR5 16Gb(2Gx8) 4800/5600 현물: 일중 고 66.00$·저 37.00$·세션 평균 53.200$(−1.48%). 12/14 54.000$. |
 | 2026-12-15 | youtu.be/KssFu3L4LSQ 압권 12/15 (ytw_2026-12-15 lead 17) | ASR | (주장) 권순우: D램 고정가 상승률 1%대로 둔화, 낸드 고정가 하락 전환. 스마트폰 메모리 비용 YoY +300%·부품 원가 중 메모리 65% 초과(IDC 인용). |
 | 2026-12-14 | 구글 TPU v10i 보도 t.me/insidertracking (c-20261214-t255, routing r-20261215-10) | B | TPU v10i 2029년 1분기 출시 전망 — TSMC N2P 칩렛 16개 + HBM4E 512GB 탑재, 칩 설계 브로드컴. |
+| 2026-12-16 | TrendForce dram_spot (12-16 18:10 GMT+8) · intake/files/web/2026-12-16/lead_daily_measure.md (routing r-20261216-17) | A | DDR5 16Gb(2Gx8) 4800/5600 세션 평균 52.50$(−1.32%) · DDR4 16Gb 68.50$(−0.73%) · DDR4 8Gb 39.80$(−0.85%). |
+| 2026-12-17 | TrendForce dram_spot (12-17 18:10 GMT+8) · intake/files/web/2026-12-17/lead_daily_measure.md (routing r-20261218-18) | A | DDR5 16Gb 52.00$(−0.95%) · DDR4 16Gb 67.50$(−1.46%) · DDR4 8Gb 39.36$(−1.11%). 51주 4일 평균 52.925$ vs 50주 56.087$ · 49주 58.913$ — 3주째 하락. |
