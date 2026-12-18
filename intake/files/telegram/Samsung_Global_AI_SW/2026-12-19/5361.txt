@@ -1,0 +1,21 @@
+구글, Gemini Helium 공개
+
+: Gemini Hydrogen의 후속 모델인 Gemini Helium 공개. 대규모 워크로드, 병렬 서브에이전트, 복잡한 일상 업무에 특화된 모델로 지능, 속도, 비용 효율성 동시 개선
+
+: AAII v5.1에서 xhigh 추론 설정 기준 55점 기록(Hydrogen 50점). 기본 추론 설정에서도 Hydrogen의 최고 지능 점수와 동일한 성능을 달성하면서 출력 토큰 사용량은 40% 이상 감소
+
+: 내부 실시간 코딩 테스트에서 medium 설정 기준 추정 비용 20~30% 절감, xhigh 설정 기준 코딩 작업 속도 최대 2배 향상. 개발자의 코드 수정 취소 및 되돌리기 빈도 40% 감소, 동일 파일 반복 읽기 54% 감소
+
+: 주요 벤치마크에서도 성능 개선. HLE-Diamond 64.7%(기존 58.8%), Agents’ Last Exam 74.3%(67.3%), GraphWalks 86.8%(58.5%) 기록. 기업용 결과물 생성 능력을 평가하는 AA-Briefcase에서 전체 4위 달성
+
+: 다단계 비즈니스 워크플로우를 평가하는 Zapier AutomationBench v1.5에서 52.0%로 동급 최고 성능 달성. Agent Arena Index에서는 Hydrogen 대비 작업 완료 시간 중앙값 43%, 작업당 비용 중앙값 17% 감소
+
+: 특히 Gemini Neon과 같은 상위 모델이 복잡한 작업의 계획 및 조율을 담당하고, Helium이 리서치, 파일 검색, 코드 구현 등을 병렬로 수행하는 멀티에이전트 구조에 특화
+
+: 사이버보안, 생물학, 과학 분야에서도 Gemini Argon과 유사한 역량 확보. 생물학적 레드팀 공격 성공 빈도는 Hydrogen 대비 약 3분의 1 수준으로 감소했으며, 프롬프트 인젝션 공격 성공률도 3.7%에서 1.3%로 하락
+
+: 가격은 100만 토큰당 입력 1.50달러, 출력 7.50달러. 100만 토큰 컨텍스트 윈도우 지원 및 API 내 minimal 추론 설정 재도입
+
+: Gemini API, AI Studio, Antigravity, Gemini for Business, Gemini 앱 등에 순차 적용. 이번 주 출시한 신규 Gemini 에이전트의 기본 모델로도 Helium 채택
+
+https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium
