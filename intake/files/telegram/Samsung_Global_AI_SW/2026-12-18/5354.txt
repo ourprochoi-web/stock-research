@@ -1,0 +1,30 @@
+미스트랄, Mistral 5 Flash 및 Nano 공개
+
+: 엔비디아 및 Nemotron Coalition과 공동 개발한 고효율 오픈웨이트 모델 2종의 프리뷰 공개
+
+: 엔비디아 DSX AI Factory 플랫폼에서 공동 사전학습을 진행했으며, 미스트랄이 후속학습 담당
+
+: Mistral 5 Flash
+→ 전체 422B, 활성 24B 파라미터. AAII 40.4점 기록
+→ Kimi K3 Pro(47점), DeepSeek V4.1 Flash(41점)에 이어 오픈웨이트 모델 3위
+→ $0.21, $0.025, $0.60(인풋,캐시인풋,아웃풋)
+
+: Mistral 5 Nano
+→ 전체 95B, 활성 7B 파라미터로 평균 프론티어 모델의 약 1/10 크기
+→ 엔비디아 Hopper GPU 단일 칩에서 구동 가능하며, AAII 35.6점 기록
+→ $0.105, $0.0125, $0.30(인풋,캐시인풋,아웃풋)
+
+: 자체 실무 코딩 평가에서 작업 해결률이 Devstral 2(6%) → Mistral Large 4(60%) → Mistral 5 Flash(77%)로 개선. Nano는 Large 4를 능가하면서 15배 이상 빠른 실행 속도 구현. 11월 중 주간 코드 기여량도 5배 이상 증가
+
+: 사이버 방어, 금융 지식 노동, 반도체 설계, CAD 등 전문 영역에서도 경쟁력 확보. 특히 사이버 방어 역량과 악의적 요청 거부율을 동시에 높여 자체 인프라 기반 소버린 AI 수요 공략
+
+: Hugging Face, OpenRouter, 미스트랄 플랫폼을 통해 이용 가능. 수정된 MIT 기반 MEOW 5 라이선스를 적용해 일반적인 사용은 무료로 허용하되, 대규모 상업적 활용에는 제한 적용
+
+https://mistral.ai/news/mistral-5/ (https://mistral.ai/news/mistral-5/)
+  
+  Mistral
+  
+  Mistral 5. Nano and Flash
+  The most powerful AI platform for enterprises. Customize, fine-tune, and deploy AI assistants, autonomous agents, and multimodal AI with open models.
+ (https://mistral.ai/news/mistral-5)
+❤1👍1
