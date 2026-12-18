@@ -1,0 +1,15 @@
+메타, 실시간 음성 AI 모델 Muse Realtime Voice 공개
+
+: 메타는 AI 에이전트와 자연스러운 실시간 음성 대화를 지원하는 Speech-to-Speech 모델 Muse Realtime Voice 공개. 기존 Muse 음성 기능에 적용된 모델로 Meta Model API를 통해 개발자에게 개방
+
+: 핵심 특징은 비동기식 작업 위임(Asynchronous Delegation). 복잡한 추론 및 에이전트 작업을 Muse 텍스트 모델이나 외부 에이전트에 위임하고, 백그라운드에서 작업이 진행되는 동안에도 사용자와 음성 대화 지속 가능
+
+: Artificial Analysis의 Speech-to-Speech Index에서 87점 기록. Gemini Live Duplex 1(91점), Gemini Live 1(90점) 대비 낮지만 Gemini 4 Live(87점)와 동등하며, Grok Voice 3.0(86점), GPT-Live-1 Astra(84점) 상회
+
+: 입력 음성 시간당 비용은 1.41달러(음성 모델 1.20달러+Ember 1.0 토큰 0.21달러)로 Gemini 4 Live(4.15달러), GPT-Live-1 Astra(5.83달러) 대비 각각 66%, 76% 저렴
+
+: 70개 이상 언어로 학습했으며 한국어를 포함한 11개 언어에 대한 검증 완료. 200개 이상의 음성 프리셋과 성격, 말투, 작업 위임 범위, 응답 타이밍 등 맞춤형 설정 지원
+
+: 메타 자체 실시간 AI 추론 플랫폼을 기반으로 수백 밀리초 내 음성 응답 제공. 파트너사 LiveKit과 Pipecat을 통해서도 이용 가능
+
+https://research.meta.ai/blog/muse-realtime-voice
