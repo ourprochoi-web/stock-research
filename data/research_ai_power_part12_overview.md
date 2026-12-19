@@ -439,3 +439,7 @@ STAGE 03: DC 전력 인프라                     STAGE 04: 냉각
 - [ ] `research_ai_power_companies_global.md`: GEV·Constellation·Vistra·Vertiv·Bloom·Eaton·Schneider 재무
 - [ ] `research_ai_power_themes_AB.md`: SMR/원전 르네상스 + 가스터빈 슈퍼사이클 심화
 - [ ] `research_ai_power_themes_CD.md`: 송배전 병목 + DC 전력/냉각 전환 심화
+
+### 2026-12-19 업데이트 (Lead 일일 정리)
+- **800V DC 전력망 전환 (r-20261219-04)**: 엔비디아 AI 데이터센터 전력 공급 AC→800V DC 3단계 로드맵(2026 하반기 전력 랙 출격, ②) — 800VDC 사이드카 CBU·전력기기 수주 검증 추적(ai_power_infra_investment_map.html#T6).
+- **재생에너지 총시스템 비용 (YT 언더스탠딩 조홍종 교수, 2026-12-19)**: LCOE만으로는 송전망·저장(배터리)·60Hz 주파수 안정·가스 백업 발전 기동/정지 비용이 누락되므로 전력망·저장·지역 수요 연계를 통합 평가해야 함.
