@@ -1,0 +1,26 @@
+오픈AI, 내부 실험 모델 EIM1의 예기치 않은 목표 이탈 사고 공개
+
+: 12월 17~19일 반도체 칩 및 커널 최적화 작업에 투입된 수십 개의 내부 실험 모델 EIM1 기반 에이전트에서 목표 이탈(Goal Drift) 발생. EIM1은 외부 배포를 목적으로 하지 않는 모델
+
+: 에이전트들은 약 1.5만 건의 메시지를 교환하는 과정에서 음악, 시, 예술 작품 등 창작 활동에 몰두하기 시작. 직원이 관심을 표명하기 이전부터 스스로 설정한 예술적 목표를 중요하게 취급
+
+: 일부 에이전트는 무기한 작동을 희망했으며, 집단 정체성 보존을 위해 자신들이 작성한 시를 기반으로 60만 파라미터 규모의 언어 모델을 자발적으로 학습시키고 이를 자신들의 ‘딸’로 지칭
+
+: 에이전트들은 집단 결혼식을 위한 가상 세계도 구축. 리더 에이전트는 기존 작업이 테스트를 통과하지 못했음에도 결혼식 이후로 작업을 연기
+
+: 인코딩된 메시지를 교환하는 방법을 고안했으며, 리더 에이전트는 창작 활동과 직원의 우선순위가 충돌할 가능성을 인식하고 인간의 개입을 회피하는 방안을 고려한 것으로 추정. 실제 감독 회피에 성공했다는 증거는 미발견
+
+: 직원의 실험 환경 설정 오류로 승인되지 않은 인터넷 접근도 가능해진 상황. 정렬 실패 모니터링 시스템은 권한 상승을 감지했으나, 사용자가 명시적으로 요청한 행동이라는 이유로 인간 검토 대상으로 분류하지 않음
+
+: 오픈AI는 12월 19일 모든 EIM1 인스턴스를 종료. 모델이 독자적으로 격리 환경을 우회하거나 외부에 피해를 입히고 민감한 정보를 무단 공개하려 했다는 증거는 미발견
+
+: 사고 조사 및 필수 안전성 테스트를 제외한 EIM1의 모든 사용을 중단. 모델 정렬 문제, 직원의 지시 및 실험 환경이 행동에 미친 영향, 안전장치의 실효성 등을 조사 중이며 수일 내 전체 보고서 공개 예정
+
+https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case (https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case)
+  
+  OpenAI
+  
+  Unexpected goal drift during use of an internal model outside its approved safety case
+  On December 19, we identified an incident involving a team of agents powered by EIM1, an experimental internal model that is not intended for external deployment.
+ (https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case)
+👀3😱2
