@@ -23,3 +23,4 @@ related:
 | 2026-12-12 | 오픈라우터 X https://x.com/openrouter/status/2131456947669069896 via t.me/Samsung_Global_AI_SW/5288 (c-20261213-t22, routing r-20261213-02) | B | 제미나이 4(Carbon·Hydrogen·Neon) 출시 뒤 구글 모델 7일 이동평균 지출 11월 초 대비 약 2배. Neon이 구글 모델 지출의 35%. |
 | 2026-12-17 | 한경글로벌마켓 김인엽 실리콘밸리나우 youtu.be/eD1p5uDau9Q (유튜브 위키 daily 12/17) | C/ASR | 오픈라우터 토큰 사용량과 지출액의 차이가 있음 — 사용량 증가가 지출 증가로 그대로 이어지지 않음(방송 설명, 수치 미제시). |
 | 2026-12-19 | 채널 전재 t.me/Samsung_Global_AI_SW/5363 (c-20261219-t25, routing r-20261219-19) | B | OpenRouter GPT-6.3 Astra 출시 7일차 지출 점유율: 앤트로픽·구글·오픈AI 3사 일간 지출액 중 Claude Opus 5.5 21.0% 선두 유지, Gemini 4 Neon 9.1%, GPT-6.3 Astra 7.4%. 미국 개발자 지출 점유율은 Opus 5.5 20.5% · GPT-6.3 Astra 16.7% · Gemini 4 Neon 11.7%. 오픈AI 모델 내 Astra 비중 25.8%(채널 수치 원문 미대조). |
+| 2026-12-22 | 텔레그램 채널 전재 12/22 (routing r-20261222-18) | C | OpenRouter 개발자 지출 점유율 앤트로픽 41%(2026년 6월 81% 대비 하락, 원문 미대조). |
