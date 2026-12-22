@@ -50,3 +50,4 @@ related: cyber_ai_security#T1 · ai_sw_company_anthropic#T3 · entity:ANT (판�
 | 2026-12-17 | 채널 전재 t.me/insidertracking/71912·71913 (routing r-20261217-122) | B | AWS: 전체 서비스 90%에서 공개 엔드포인트 PQC 지원, 미 연방정부 PQC 표준 도입 확인. |
 | 2026-12-17 | 3protv 크립토 PLUS 박현영 뉴스1 기자 youtu.be/cK5awW_bAiY (유튜브 위키 daily 12/17) | C/ASR | 지캐시, 해시 기반 양자내성 서명(「본사이」) 도입. 업비트 「비트코인 아직은 안전해」 보고서. |
 | 2026-12-18 | 채널 브리핑 t.me/insidertracking/72013 (c-20261218-t169, routing r-20261218-85) | B | JP모건, 2027년 7월 1일까지 양자내성 암호 도입 계획. |
+| 2026-12-21 | 채널 글로벌 브리핑 t.me/insidertracking/72150 (c-20261221-t109) | B | 홍콩 금융관리국, 사이버 공격·개인정보 유출 대응으로 모든 은행에 보안 재점검 지시, 양자내성암호 전문가 그룹 구성 추진. |

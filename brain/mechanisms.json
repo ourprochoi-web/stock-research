@@ -206,6 +206,50 @@
   "semi_test_layer": {
    "label": "반도체 테스트·인터페이스·기판 층",
    "kind": "sector"
+  },
+  "ai_agent_diffusion": {
+   "label": "AI 생산성·코딩/소비자 에이전트 확산",
+   "kind": "sector"
+  },
+  "seat_saas_reflexivity": {
+   "label": "시트 기반 SaaS 리플렉시비티(고객 감원 → 라이선스 감소)",
+   "kind": "sector"
+  },
+  "friction_erosion": {
+   "label": "마찰 붕괴(중개·갱신 관성·카드 결제 수수료)",
+   "kind": "structure"
+  },
+  "opex_substitution": {
+   "label": "OpEx 대체(인건비 절감분의 AI 예산 재투입)",
+   "kind": "structure"
+  },
+  "us_whitecollar_demand": {
+   "label": "미국 화이트칼라 고용·재량 소비",
+   "kind": "macro"
+  },
+  "kr_tw_compute_hw": {
+   "label": "한국·대만 연산 하드웨어(메모리·기판·전력)",
+   "kind": "sector"
+  },
+  "india_it_exports": {
+   "label": "인도 IT 서비스 수출·경상수지",
+   "kind": "macro"
+  },
+  "pe_saas_lbo_stress": {
+   "label": "PE SaaS LBO 등급 강등·디폴트(사모신용)",
+   "kind": "sector"
+  },
+  "life_insurer_rbc": {
+   "label": "운용사 계열 생보사 자본규제(RBC) 강화",
+   "kind": "policy"
+  },
+  "prime_mortgage_stress": {
+   "label": "테크·금융 밀집 지역 프라임 모기지 초기 연체",
+   "kind": "macro"
+  },
+  "systemic_credit_stress": {
+   "label": "시스템 신용 경색(2단계)",
+   "kind": "macro"
   }
  },
  "edges": [
@@ -872,6 +916,229 @@
    ],
    "theses": [],
    "note": "이익이 <먼저 도착한> 층은 테스트·기판이다(09-18 원장 ①). AI 유니버스 66종목 중 도착률≥70%·가속·PER≤45 를 통과한 국내 7사 중 다섯이 이 층 — 티에스이(2Q OPM 27.8%·OP +255%) · 디아이(+222%) · 샘씨엔에스(OPM 30.4%·+171%) · 티엘비(+86%) · 해성디에스(+204%). 🔑 09-19 에 꼽은 병목 순서(①E-glass ②계통→BTM ③테스트/NOR)와 이익 도착 순서가 다르다 — ③이 먼저 왔다. 병목 순위 ≠ 이익 도착 순위 [추론]. ⚠ 해성디에스는 귀속 미측정(AI 기판 vs 자동차 리드프레임) · 샘씨엔에스·RF머트리얼즈는 값이 이미 붙었다(YTD +157%/+332%) ‖ 2026-09-20 재확인(독립 표본) — Citi 이세철 구간론(③ 6/17: 전공정 → 6개월 뒤 후공정 → 2027말 소재) 41종목을 같은 잣대로 채점: 전공정 6사 중앙 도착률 44%·OP YoY −25%·2Q OPM 14.8%·PER 51.4·6M +25.8% vs 후공정 13사 88%·+86%·20.3%·PER 26.9·6M +5.4%(가속 12/13). ⚠ 그는 <수주>를 말했고 「내년 입고」라고 명시했으므로 전공정 이익 미도착은 모순이 아니다 — 반증되는 것은 「후공정은 내년 하반기」 한 문장이다. 🔑 순서보다 가격이 함의다: 시장이 구간론대로 전공정을 선반영해 <이익 없이> 배수가 후공정의 1.9배다. 🔴 소재 층은 채점 불가 — WATCH 195·스냅샷 225 중 반도체 소재 0개(17/17 미등록) 🔴 09-22 정정 — <해성디에스를 이 층에서 뺀다>. 09-20 DART 반기보고서 원문(rcpNo 20260814003884 ①)이 기각했다: 리드프레임 76.2% vs Package Substrate 23.8%이고 연율 성장이 +23.3% vs +19.5%로 <믹스가 안 변했으며>, 「단일 영업부문」 공시라 부문 이익이 애초에 없다. +204%의 출처는 가동률(46.0→48.9→55.3%)과 귀금속·구리 판가 연동(매입의 87.9%)이다. 09-22 추가 확인: <장기공급계약 수주현황 0>(1~2개월 납품·수시 협의 · 계약부채는 매출의 0.16%) — 테스트·기판 층의 다른 이름들과 계약 구조가 다르다. <남는 넷은 티에스이·디아이·샘씨엔에스·티엘비>이고 이 엣지의 강도는 그대로 「강」으로 둔다(넷으로도 성립). || 🔑 09-22 값 실측(① naver 30종목 · 09-22 종가): <이익은 왔고 값도 따라왔다>. 2Q26 OP YoY — 대덕전자 +3600% · LG이노텍 +2056% · 심텍 +1044% · 티에스이 +255% · 와이씨 +243% · 디아이 +222% · 하나머티리얼즈 +206% · 해성디에스 +204% · 샘씨엔에스 +171% · 피에스케이 +144% · 솔브레인 +128% · 티엘비 +86%(층 중앙 후공정 +171% · 전공정 +25% · 소재 +128%). PER 중앙 — 전공정 <37.0> · 후공정/기판/소켓/테스트 <34.1> · 소재 <17.6>. 🔑 <09-18 의 「이익은 후공정, 값은 전공정」 어긋남이 4일 만에 거의 해소됐다>(51.4 vs 26.9 = 1.91배 → 37.0 vs 34.1 = 1.09배) — 09-22 장이 그 좁힘의 마지막 구간이었다. 🔴 남은 어긋남은 <반대 방향>이다 — 전공정 3Q 컨센 QoQ 중앙 +26%(원익IPS 184→709억 = +285%)로 이익이 3Q 에 오는데 값이 덜 올랐다. 🔴 그리고 <소켓·테스터·HBM장비는 3Q 컨센이 2Q 아래다> — 리노공업 −24%(09-22 +8.17%) · 티에스이 −4%(+4.27%) · 디아이 −4% · 한미반도체 −1%(PER 103.22) · 하나머티리얼즈 −6%. 이 층은 장비 발주의 함수라 메모리 <가격>이 아니라 <캐펙스 타이밍>에 걸린다. ⚠ <코어보다 싼 소부장은 0개다>(SKH 8.21 · 삼성 12.45 vs 소부장 최저 한양디지텍 14.11)"
+  },
+  {
+   "id": "m-44",
+   "from": "ai_agent_diffusion",
+   "to": "seat_saas_reflexivity",
+   "sign": "+",
+   "lag": "분기",
+   "strength": "중",
+   "grade": "④",
+   "evidence": [
+    "u-20261222-web-citrini-2028gic",
+    "r-20261222-79"
+   ],
+   "theses": [
+    "ai-sw/ai_sw_overview.html#T1"
+   ],
+   "note": "Citrini 공개 글(2026-02-22) 가상 시나리오 기반 일반화 가설 · 1단계. 코딩 에이전트로 자체 개발 협상력이 커지고 고객사가 감원하면 시트 과금 라이선스가 기계적으로 줄어든다",
+   "last_tested": "2026-12-22"
+  },
+  {
+   "id": "m-45",
+   "from": "ai_agent_diffusion",
+   "to": "friction_erosion",
+   "sign": "+",
+   "lag": "분기",
+   "strength": "중",
+   "grade": "④",
+   "evidence": [
+    "u-20261222-web-citrini-2028gic",
+    "r-20261222-79"
+   ],
+   "theses": [
+    "ai-sw/ai_sw_overview.html#T1"
+   ],
+   "note": "Citrini 공개 글(2026-02-22) 가상 시나리오 기반 일반화 가설 · 1단계. 소비자 에이전트가 습관·갱신 관성·정보 비대칭에 기댄 중개 수수료를 줄이고, 에이전트 간 거래가 카드 수수료를 피해 스테이블코인으로 우회",
+   "last_tested": "2026-12-22"
+  },
+  {
+   "id": "m-46",
+   "from": "ai_agent_diffusion",
+   "to": "opex_substitution",
+   "sign": "+",
+   "lag": "분기",
+   "strength": "중",
+   "grade": "④",
+   "evidence": [
+    "u-20261222-web-citrini-2028gic",
+    "r-20261222-79"
+   ],
+   "theses": [
+    "national-strategy/ns_bigtech_capex_roi.html#T1"
+   ],
+   "note": "Citrini 공개 글(2026-02-22) 가상 시나리오 기반 일반화 가설 · 1단계. 감원으로 줄인 인건비를 AI 예산에 재투입 — 총비용은 줄고 AI 지출은 늘어나는 구조",
+   "last_tested": "2026-12-22"
+  },
+  {
+   "id": "m-47",
+   "from": "opex_substitution",
+   "to": "us_whitecollar_demand",
+   "sign": "−",
+   "lag": "2~3개 분기",
+   "strength": "중",
+   "grade": "④",
+   "evidence": [
+    "u-20261222-web-citrini-2028gic",
+    "r-20261222-79"
+   ],
+   "theses": [],
+   "note": "Citrini 공개 글(2026-02-22) 가상 시나리오 기반 일반화 가설 · 1단계. 화이트칼라는 고용 비중보다 재량 소비 비중이 크고, 저축 버퍼 때문에 시차를 두고 소비에 반영",
+   "last_tested": "2026-12-22"
+  },
+  {
+   "id": "m-48",
+   "from": "opex_substitution",
+   "to": "ai_capex",
+   "sign": "+",
+   "lag": "분기",
+   "strength": "중",
+   "grade": "④",
+   "evidence": [
+    "u-20261222-web-citrini-2028gic",
+    "r-20261222-79"
+   ],
+   "theses": [
+    "national-strategy/ns_bigtech_capex_roi.html#T1"
+   ],
+   "note": "Citrini 공개 글(2026-02-22) 가상 시나리오 기반 일반화 가설 · 1단계. 미국 소비·SW가 둔화돼도 인건비 절감분의 재투입이 하이퍼스케일러 AI 설비투자를 떠받친다는 논리",
+   "last_tested": "2026-12-22"
+  },
+  {
+   "id": "m-49",
+   "from": "ai_capex",
+   "to": "kr_tw_compute_hw",
+   "sign": "+",
+   "lag": "분기",
+   "strength": "중",
+   "grade": "④",
+   "evidence": [
+    "u-20261222-web-citrini-2028gic",
+    "r-20261222-79"
+   ],
+   "theses": [
+    "hbm-packaging/hbm_pkg_theme_memory_cycle.html#T2"
+   ],
+   "note": "Citrini 공개 글(2026-02-22) 가상 시나리오 기반 일반화 가설 · 1단계. 설비투자 유지 시 한국·대만 연산 하드웨어(메모리·기판·전력)가 상대적으로 강한 구간일 수 있음. 기존 m-17(ai_capex→hbm_demand)의 지역 확장",
+   "last_tested": "2026-12-22"
+  },
+  {
+   "id": "m-50",
+   "from": "opex_substitution",
+   "to": "india_it_exports",
+   "sign": "−",
+   "lag": "분기~년",
+   "strength": "중",
+   "grade": "④",
+   "evidence": [
+    "u-20261222-web-citrini-2028gic",
+    "r-20261222-79"
+   ],
+   "theses": [],
+   "note": "Citrini 공개 글(2026-02-22) 가상 시나리오 기반 일반화 가설 · 국가 분기. 저비용 AI 코딩 에이전트가 IT 서비스 수출을 대체하면 경상수지 버팀목이 약해짐",
+   "last_tested": "2026-12-22"
+  },
+  {
+   "id": "m-51",
+   "from": "seat_saas_reflexivity",
+   "to": "pe_saas_lbo_stress",
+   "sign": "+",
+   "lag": "분기~년",
+   "strength": "중",
+   "grade": "④",
+   "evidence": [
+    "u-20261222-web-citrini-2028gic",
+    "r-20261222-79"
+   ],
+   "theses": [
+    "ai-sw/ai_sw_overview.html#T1"
+   ],
+   "note": "Citrini 공개 글(2026-02-22) 가상 시나리오 기반 일반화 가설 · 2단계 입구. 반복 매출 영속 가정으로 높은 배수에 집행된 PE SaaS LBO가 등급 강등·디폴트",
+   "last_tested": "2026-12-22"
+  },
+  {
+   "id": "m-52",
+   "from": "pe_saas_lbo_stress",
+   "to": "life_insurer_rbc",
+   "sign": "+",
+   "lag": "분기",
+   "strength": "중",
+   "grade": "④",
+   "evidence": [
+    "u-20261222-web-citrini-2028gic",
+    "r-20261222-79"
+   ],
+   "theses": [],
+   "note": "Citrini 공개 글(2026-02-22) 가상 시나리오 기반 일반화 가설 · 2단계. 사모신용 자금줄인 운용사 계열 생보사(연금 자금·역외 재보험)로 손실이 번져 보험 자본규제 강화",
+   "last_tested": "2026-12-22"
+  },
+  {
+   "id": "m-53",
+   "from": "us_whitecollar_demand",
+   "to": "prime_mortgage_stress",
+   "sign": "−",
+   "lag": "2~4개 분기",
+   "strength": "중",
+   "grade": "④",
+   "evidence": [
+    "u-20261222-web-citrini-2028gic",
+    "r-20261222-79"
+   ],
+   "theses": [],
+   "note": "Citrini 공개 글(2026-02-22) 가상 시나리오 기반 일반화 가설 · 2단계. 실행 당시 우량했던 프라임 차주의 사후 소득 훼손 — HELOC·401(k) 인출 뒤 테크 밀집 지역 주택가격·초기 연체",
+   "last_tested": "2026-12-22"
+  },
+  {
+   "id": "m-54",
+   "from": "life_insurer_rbc",
+   "to": "systemic_credit_stress",
+   "sign": "+",
+   "lag": "분기",
+   "strength": "중",
+   "grade": "④",
+   "evidence": [
+    "u-20261222-web-citrini-2028gic",
+    "r-20261222-79"
+   ],
+   "theses": [],
+   "note": "Citrini 공개 글(2026-02-22) 가상 시나리오 기반 일반화 가설 · 2단계. 생보사 자본규제·등급 전망 하향이 신용 공급 위축으로",
+   "last_tested": "2026-12-22"
+  },
+  {
+   "id": "m-55",
+   "from": "prime_mortgage_stress",
+   "to": "systemic_credit_stress",
+   "sign": "+",
+   "lag": "분기",
+   "strength": "중",
+   "grade": "④",
+   "evidence": [
+    "u-20261222-web-citrini-2028gic",
+    "r-20261222-79"
+   ],
+   "theses": [],
+   "note": "Citrini 공개 글(2026-02-22) 가상 시나리오 기반 일반화 가설 · 2단계. 프라임 모기지 균열이 금융 시스템 신용 경색으로",
+   "last_tested": "2026-12-22"
+  },
+  {
+   "id": "m-56",
+   "from": "systemic_credit_stress",
+   "to": "ai_multiple",
+   "sign": "−",
+   "lag": "주~분기",
+   "strength": "중",
+   "grade": "④",
+   "evidence": [
+    "u-20261222-web-citrini-2028gic",
+    "r-20261222-79"
+   ],
+   "theses": [
+    "national-strategy/ns_bigtech_capex_roi.html#T1",
+    "hbm-packaging/hbm_pkg_theme_memory_cycle.html#T2"
+   ],
+   "note": "Citrini 공개 글(2026-02-22) 가상 시나리오 기반 일반화 가설 · 2단계. 신용 경색은 AI 인프라 실적과 별개로 배수를 누를 수 있음 — 한국·대만 연산 하드웨어에도 전이 가능",
+   "last_tested": "2026-12-22"
   }
  ]
 }

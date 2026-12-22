@@ -203,3 +203,4 @@
 | ai-models | [computer-use-agents](ai-models/computer-use-agents.md) | 컴퓨터 사용 에이전트 출시·권한·작업 단가 사례(GPT-6.3 스캐너 롤당 0.5$) (12/14) |
 | devices | [smartphone-shipments](devices/smartphone-shipments.md) | 스마트폰 출하 2026 −14%·2027 −12.6% 전망·메모리 원가 비중 65%+(12/15) |
 | ai-models | [enterprise-token-budgets](ai-models/enterprise-token-budgets.md) | 기업 내부 AI 토큰 예산·한도 이력(애플·테슬라·세일즈포스·메타 2027-01) (12/17) |
+| macro | [ai-displacement-credit-canaries](macro/ai-displacement-credit-canaries.md) | AI 지능 대체 2단계 전이(OpEx 대체 → 사모신용·생보사·프라임 모기지)·신용 카나리아 5종·한국/대만 vs 인도 (12/22 신설) |
