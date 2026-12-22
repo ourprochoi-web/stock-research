@@ -1,0 +1,24 @@
+문샷 AI, 저비용 고속 추론 모델 Kimi K3.2 Flash 출시
+
+: 문샷 AI는 일상 업무에 특화된 첫 경량 모델 Kimi K3.2 Flash 출시. 100만 토큰 컨텍스트 윈도우와 이미지 및 동영상 입력을 지원하며, 코딩, 추론, 에이전트 작업에 최적화
+
+: API 가격은 100만 토큰당 입력 0.30달러, 출력 1.20달러, 캐시 입력 0.006달러(일반 입력 대비 98% 저렴)로 책정
+
+: 화웨이 Ascend 950DT 및 알리바바 산하 T-Head의 Zhenwu M890 등 중국산 AI 칩에서도 모델 성능 저하 없이 효율적으로 토큰을 생성할 수 있도록 최적화
+
+: K3.1 Pro가 작업 계획 및 조율을 담당하고 K3.2 Flash가 하위 에이전트로 병렬 작업을 수행하는 구조 강조. 10개 Flash 에이전트를 활용한 Blender 프로젝트에서 Pro 단독 사용 대비 작업 시간 49%(3.5시간→1.8시간), 토큰 사용량 65% 절감
+
+: 과학 및 투자 리서치, 문서 처리, 브라우저 자동화 등 대량 작업에 활용 가능. 18개 데이터 소스를 기반으로 글로벌 피지컬 AI 기업 2,126개를 약 150분 만에 조사한 사례 공개
+
+: 다만 고난도 작업에서는 K3.1 Pro 및 여타 프론티어 모델과 성능 격차가 존재하며, 과도한 추론과 작업 범위 이탈 등 한계도 인정
+
+: Kimi Work, Kimi Code, 웹 및 모바일 앱에서 제공 시작. 향후 수주 내 API 지원 및 모델 가중치 공개 예정
+
+https://www.kimi.ai/blog/kimi-k3-2-flash (https://www.kimi.ai/blog/kimi-k3-2-flash)
+  
+  www.kimi.ai
+  
+  Meet Kimi K3.2 Flash, Our First Flash Model for Everyday Work
+  Meet Kimi K3.2 Flash, a smaller model for everyday work with a 1M context window and native support for image and video inputs.
+ (https://kimi.ai/blog/kimi-k3-2-flash)
+👍1
