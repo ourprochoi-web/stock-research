@@ -451,6 +451,23 @@
         "consumer/consumer_company_hyundai.html",
         "consumer/consumer_company_kia.html"
       ]
+    },
+    {
+      "id": "n-ai-displacement",
+      "since": "2026-12-22",
+      "text": "Ghost GDP / OpEx 대체(1단계 하드웨어 강세) vs 화이트칼라 소비·시트 SaaS 둔화 — AI가 화이트칼라 인건비를 대체하면 명목 GDP·기업 마진은 늘어도 소비는 약해진다. 1단계에서는 절감 인건비가 AI 예산으로 재투입돼 미국 소비·SW가 둔화돼도 하이퍼스케일러 설비투자와 한국·대만 연산 하드웨어가 버틸 수 있고, 2단계에서는 PE SaaS LBO → 생보사 RBC → 프라임 모기지로 신용 경색이 번져 하드웨어 배수까지 누를 수 있다. Citrini 공개 글(2026-02-22) 가상 시나리오를 일반화한 관측 축(④) · r-20261222-79 · 지표: wiki/macro/ai-displacement-credit-canaries.md",
+      "evidence": [
+        "u-20261222-web-citrini-2028gic",
+        "r-20261222-79"
+      ],
+      "breaks_if": "1단계 쪽 반증: 대형 시트 SaaS 순신규 계약과 화이트칼라 고용이 함께 버티거나, 미국 소비 둔화와 함께 하이퍼스케일러 설비투자 가이던스가 꺾인다. 2단계 쪽 확인: 카나리아 ④(사모신용·생보사 RBC) 또는 ⑤(테크 밀집 지역 프라임 모기지 초기 연체) 점등.",
+      "status": "후보 — 12-22 신설(Kenneth A안 승인). 카나리아 5종 기준선 미측정. regime.one 불변.",
+      "last_tested": "2026-12-22",
+      "affects": [
+        "ai-sw/ai_sw_overview.html#T1",
+        "national-strategy/ns_bigtech_capex_roi.html#T1",
+        "hbm-packaging/hbm_pkg_theme_memory_cycle.html#T2"
+      ]
     }
   ],
   "rotation": {
@@ -557,7 +574,8 @@
     "코스피 외국인 순매수 전환 2주(약세장 종료 후보)",
     "인상 사이클이 1회로 안 끝나는 것이 확인(10/28 인상)되면 「얕은 인상 = 감당 가능」(JPM) 전제 파기",
     "10년물 5.5% 위 지속(마테이카 문턱) → 「이익 앵커가 배수를 지탱」 전제 파기 · 채권 대용주 최약",
-    "10/28 FOMC에서 2회 연속 인상 + 점도표 2027 상향(4.4 쪽) → 「얕은 인상」 전제 파기 · 반대로 10/28 동결 + 2027 인하 복귀 → 배수 압력 해소 쪽"
+    "10/28 FOMC에서 2회 연속 인상 + 점도표 2027 상향(4.4 쪽) → 「얕은 인상」 전제 파기 · 반대로 10/28 동결 + 2027 인하 복귀 → 배수 압력 해소 쪽",
+    "AI 지능 대체 2단계 전환 — 사모신용 PE SaaS LBO 등급 강등·디폴트와 운용사 계열 생보사 RBC 규제 강화(카나리아 ④), 또는 테크·금융 밀집 지역 프라임 모기지 초기 연체 확산(카나리아 ⑤)이 공개 데이터로 확인되면, AI 하드웨어를 포함한 리스크 축소·헤지 검토 구간으로 본다(1단계 OpEx 대체 구간의 '미국 소비 둔화 ≠ 하드웨어 둔화' 구분 종료). 지표 정의: wiki/macro/ai-displacement-credit-canaries.md · r-20261222-79"
   ],
   "history": [
     {
