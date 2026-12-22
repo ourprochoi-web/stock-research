@@ -1,0 +1,87 @@
+앤스로픽 R&D 업무 내 Claude 주도 비중 1년 만에 26%로 상승  : 앤스로픽 내부 모델 R&D 업무 가운데 AI가 실질적으로 업무를 주도하는 AL4 비중이 2026년 3월 1%에서 4월 3%, 5월 12%, 6월 14%, 7월 22%, 8월 26%로 빠르게 상승  : AL4는 Epoch AI의 자동화 척도에서 ‘AI leads’, 즉 인간이 목표와 방향을 설정하지만 실제 과업 수행은 AI가 주도하는 단계. 완전 자동화인 AL5와는 구분  : 특히…
+
+
+  
+    
+      
+  
+    
+  
+ (https://t.me/Samsung_Global_AI_SW/5397?single)
+  
+    
+  
+ (https://t.me/Samsung_Global_AI_SW/5398?single)
+  
+    
+  
+ (https://t.me/Samsung_Global_AI_SW/5399?single)
+  
+    
+  
+ (https://t.me/Samsung_Global_AI_SW/5400?single)
+  
+    
+  
+ (https://t.me/Samsung_Global_AI_SW/5401?single)
+  
+    
+  
+ (https://t.me/Samsung_Global_AI_SW/5402?single)
+  
+    
+  
+ (https://t.me/Samsung_Global_AI_SW/5403?single)
+  
+    
+  
+ (https://t.me/Samsung_Global_AI_SW/5404?single)
+    
+  
+앤트로픽, AI가 AI 연구개발에 미치는 영향: 주요 차트 8개
+
+1. 연구원당 AI 에이전트 지출액
+
+: 1월 대비 11월 연구원당 일평균 AI 에이전트 지출액(중앙값)은 197달러에서 2.3만 달러로 100배 이상 증가. 상위 10% 기준 25.2만 달러에 달함(API 정가 환산 기준)
+
+2. AI 연구개발 자동화 수준
+
+: 인간이 감독하고 AI가 대부분의 작업을 수행하는 AL4 비중은 2월 1% 미만에서 8월 26%, 11월 말 51%로 상승
+
+3. 업무 유형별 자동화 수준
+
+: 10월 기준 AL4 이상 비중은 분석 78%, 구축 74%, 커뮤니케이션 70%, 실행 64%, 설계 32%, 의사결정 14%. 연구 실행은 AI가, 방향 설정은 인간이 주도하는 구조
+
+4. 연구개발 활동량 증가
+
+: 11월 연구원당 코드 변경량은 2021~2024년 평균 대비 약 150배 증가. 핵심 학습팀 연구원당 학습 실행 횟수는 2025년 평균 대비 약 6배 증가
+
+5. 연구원당 완료 업무량 증가
+
+: 1월 대비 인당 완료 업무량은 4월 3배, 7월 5배, 10월 9배로 증가. AI 활용 확대가 실질적인 연구개발 업무 처리량 증가로 연결
+
+6. 업무 목표의 명확성에 따른 자동화 격차
+
+: 목표가 가장 명확한 업무의 AL4 이상 비중은 78%, 가장 모호한 업무는 14%. 인간 연구원의 역할은 목표 설정 및 복잡한 의사결정 중심으로 이동
+
+7. 모델 개발과 위험 완화의 자동화 격차
+
+: 10월 기준 AL4 이상 비중은 모델 개발 58%, 위험 완화 37%. 안전성 연구의 자동화 속도가 모델 개발 속도를 따라가지 못하는 상황
+
+8. 모델 개발 및 위험 완화 인력 투입 시간
+
+: 1~10월 인간 인력의 투입 시간은 모델 개발 +37%, 위험 완화 +191% 증가. 특히 보안 및 에이전트 모니터링 관련 업무는 약 4배 증가
+
+https://www.anthropic.com/research/ai-changing-ai-research (https://www.anthropic.com/research/ai-changing-ai-research)
+❤2👍2
+
+[telegram-intake 이미지 메모]
+- Samsung_Global_AI_SW 5397 album (9 images; first is a small thumbnail). Charts from Anthropic "AI changing AI research":
+- 1) Agent spend per researcher per day, API list prices: Feb start median $197, later Median $23K; p90 $839 to p90 $252K. Dashed line = lagged under own name.
+- 2) Anthropic R&D Automation Index, share of AI R&D work at each AL: AL4-or-above line ends 51% (Nov).
+- 3) Automation level by type of R&D task, share at AL4 or above, October: Analyze 78%, Build 74%, Communicate 70%, Run 64%, Design 32%, Decide 14%. More automated examples: Monitor runs 93%, Post status updates 90%, Analyze user feedback 86%, Summarize literature 85%, Write research code 81%, Recover from hardware failures 76%. Less automated: Operate production serving 34%, Announce team decisions 34%, Pick the next experiment 30%, Have the core idea 23%, Scale up or shelve a project 17%, Set team direction 5%.
+- 4) Lines of code per contributor: 146× the 2021–2024 baseline. Training runs per researcher: p90 28×, Median 8×, Mean 6× the 2025 baseline.
+- 5) Completed AI R&D work per person, multiple of January, from internal channels: median 3× April, 5× July, 9× October.
+- 6) How AI and humans divide crisp and fuzzy work. October share at AL4 or above by crispness: 78%, 72%, 63%, 45%, 14% from most crisp to most fuzzy. Staff-time share by crispness bucket, Sep–Oct: 25, 22, 20, 20, 13.
+- 7) Share of work at AL4 or above: Model development 58%, Risk mitigation 37% (October).
+- 8) Staff time by area: Model development +37% (Jan–Feb to Sep–Oct); Risk mitigation +191%. Legend includes core training, harnesses and research tools, training infrastructure, model safety research and evaluation, agent monitoring and containment, misuse safeguards, security, societal preparedness.
