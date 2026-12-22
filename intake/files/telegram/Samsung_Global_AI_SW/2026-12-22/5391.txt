@@ -1,0 +1,21 @@
+오픈AI, 사이버보안 특화 모델 GPT-6.2 Cyber 출시 및 Daybreak 접근 확대
+
+: 취약점 발견, 익스플로잇 개발, 보안 패치 및 자체 패치의 우회 가능성 검증에 특화된 GPT-6.2 Cyber 출시. 최소한의 인간 개입으로 사이버보안 연구 전반을 자율적으로 수행 가능
+
+: 일부 Daybreak Red 고객에게 GPT-6.2 Cyber 제공(아마존 Bedrock 포함). 전체 Red 고객에게 응답 거부를 줄인 GPT-6.3 Astra 제공. Daybreak Blue 고객 대상 GPT-6 Astra 및 GPT-6.1 Sol 접근 권한도 확대
+
+: ExploitBench Plus에서 GPT-6.2 Cyber의 임의 코드 실행 성공률은 82.7%로 GPT-6.3 Astra(71.2%), Gemini Titanium(63.5%), Claude Mythos 5.2(36.5%) 상회. Gemini Titanium 대비 출력 토큰 사용량도 약 82% 감소
+
+: GPT-6.2 Cyber와 GPT-6.3 Astra 모두 ExploitGym에서 75% 이상, Binary ExploitBench에서 90% 이상의 성공률 기록. DeepBinary에서는 각각 추정 버그바운티 가치 100만 달러 이상의 윈도우 커널 취약점 발견
+
+: 공격적 보안 작업에 대한 모델별 접근 권한 차등화. RemoteExploitBench에서 GPT-6.2 Cyber는 100%의 성공률을 기록한 반면, 공격적 작업에 대한 제한을 유지한 GPT-6.3 Astra는 0% 기록
+
+: 특히 소스 코드 없이 컴파일된 바이너리 및 펌웨어를 직접 분석하고 패치하는 역량 강조(Scan What You Ship). 자체 에뮬레이터 구축 및 실제 물리적 기기에서의 패치 검증도 가능
+
+: 영국 AI 보안연구소가 당초 2027년 말까지 해결되지 않을 것으로 예상했던 Zero Energy 평가에서 안전장치를 해제한 GPT-6.2 Astra와 GPT-6 Astra 모두 100% 성공률 기록
+
+: 계정 탈취, 공격 목적의 모델 악용, 안전장치가 없는 외부 모델로의 역량 복제 방지를 위한 통제 강화. 현대 암호화 및 양자내성암호 관련 안전장치도 추가하고, 정당한 암호학 연구를 지원하기 위한 Daybreak for Cryptography 파일럿 추진
+
+: 2027년 Daybreak Blue의 고객 및 최신 모델 접근 확대 계획. 바이너리 스캔을 시작으로 오픈AI 연구진과 기업이 직접 협력하는 비공개 프리뷰 프로그램 도입. 소프트웨어 기업, 기기 제조업체, 핵심 인프라 운영업체 대상 디자인 파트너 모집
+
+https://openai.com/index/introducing-gpt-6-2-cyber

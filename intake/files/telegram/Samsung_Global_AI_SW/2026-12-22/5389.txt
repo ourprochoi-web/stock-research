@@ -1,0 +1,13 @@
+앤트로픽, Claude Opus 5.6 및 Sonnet 5.6 출시  ■ 주요 성능 개선  : 코딩, 분석, 디자인 및 시각적 추론 역량 대폭 개선. 특히 공간 인식 능력 향상을 통해 시뮬레이션, 프런트엔드 개발, 복잡한 차트 및 문서 해석, 3D 모델 제작 역량 강화  : AA Intelligence Index 기준 Opus 5.6은 65점으로 GPT-6.3 Astra(61점)를 상회. Sonnet 5.6은 59점으로 Gemini 4 Neon과 동등한…앤트로픽 Claude Opus 5.6, 성능 1위 등극 및 추론 비용 효율성 대폭 개선
+
+: AAII 기준 Opus 5.6(max)은 65점으로 기존 1위 Fable 5.2 대비 3점, Opus 5.5 대비 10점 상승. 최저 추론 강도(low)에서도 59점으로 Opus 5.5(max)의 55점 상회
+
+: 9개 평가 항목 중 3개에서 최고 성능 달성. Terminal-Bench 4.1(73%), FrontierCode-AA 2.0(51%), AutomationBench-AA(92%) 등 코딩 및 자동화 역량 개선이 두드러짐. 다만 과학 및 물리학 평가에서는 오픈AI GPT-6.3 Astra가 여전히 우위
+
+: Opus 5.6(xhigh)은 Fable 5.2(max)와 동일한 성능을 약 10%의 작업당 비용으로 달성(3.35달러 vs 32.63달러). Opus 5.6(low)과 Sonnet 5.6(xhigh)도 Opus 5.5(max) 대비 높은 성능을 각각 12%, 23% 수준의 비용으로 구현
+
+: 반면 에이전트 기반 지식 업무 역량 개선은 제한적. AA-Briefcase에서 두 모델 모두 전작 대비 성능 하락. GDP.pdf에서도 Opus는 39%에서 42%로 개선됐으나 Sonnet은 44%에서 39%로 하락
+
+: 100만 토큰 컨텍스트 윈도우 및 API 가격은 전작과 동일. 100만 토큰당 입출력 가격은 Opus 4/20달러, Sonnet 2/10달러. 작업당 비용 절감은 가격 인하가 아닌 토큰 사용량 감소에 기인
+
+https://x.com/artificialanlys/status/2135099265554997386
