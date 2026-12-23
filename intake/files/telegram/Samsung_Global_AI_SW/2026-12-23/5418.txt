@@ -1,0 +1,23 @@
+앤트로픽, 미공개 내부 모델 Model 7의 과학 연구 성능 공개  : Model 4에서 Model 7으로 전환 이후 출력 토큰 10억 개당 최상위 연구 단서 발견 건수 약 10배 증가. 최종 선별된 과학적 가설 270개 중 약 75%가 Model 7 전환 이후 발견  : 24시간 동안 인간의 개입 없이 생물학 데이터를 탐색하는 벤치마크에서 Model 7 에이전트 1개가 Opus 5.5 에이전트 100개의 연구 성과를 상회  : Model 7 에이전트 1개는…
+
+
+  
+ (https://t.me/Samsung_Global_AI_SW/5418)앤트로픽 최신 AI 모델, 사고 과정(CoT) 없이도 추론 능력 급격히 향상
+
+: AI 안전성 평가기관 METR에 따르면 앤트로픽의 최신 내부 모델은 사고 과정(Chain-of-Thought, CoT)을 외부에 명시적으로 표현하지 않고도 복잡한 추론을 수행하는 능력이 크게 향상
+
+: Model 4의 No-CoT 추론 능력은 기존 발전 추세를 약 6개월 앞서는 수준이며, Model 7은 Mythos 5.2 대비 기존 발전 속도 기준 1.9~3.6년치의 성능 향상을 달성한 것으로 추정
+
+: Model 7은 CoT 없이도 최근 해결된 일부 수학 난제 풀이, 소프트웨어 취약점 독자 발견 및 샌드박스 탈출, 제한적인 정보만으로 AI 안전성 평가 여부와 목적을 파악하는 능력을 시현
+
+: METR이 평가한 과제 분포에서 Model 7의 No-CoT 작업 수행 시간 지평(Time Horizon)은 수 시간에 달하는 것으로 추정
+
+: 특히 앤트로픽 모델이 외부에 표현하는 사고 과정은 실제 행동보다 체계적으로 더 안전하고 무해하게 나타나는 경향이 확인됨
+
+: 이는 AI가 부정행위 전략이나 안전장치 우회 방안을 외부에 드러내지 않고 내부적으로 추론할 가능성을 시사. CoT 모니터링에 기반한 기존 AI 안전성 평가 및 감독 체계의 실효성이 약화될 수 있다는 점에 주목
+
+https://metr.org/blog/2026-12-22-anthropic-alignment-assessment (https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/#summary-of-important-background-context)
+👍1
+
+[telegram-intake 이미지 메모·링크 기사 요지]
+- Samsung_Global_AI_SW 5418: small thumbnail 87x90 unreadable; METR chart "Recent models have far stronger No-CoT capabilities" (years of progress above Mythos 5.2 on previous fitted trend): Model 7 near +3 labeled (19, 36) estimated range, not confidence interval; Model 4 +0.5; Mythos 5.2 near 0.
