@@ -1,0 +1,22 @@
+오픈AI, ChatGPT 및 Codex에 고품질 오디오 생성 기능 도입
+
+: 텍스트 기반 신규 오디오 생성 모델을 통해 효과음, 배경음, 연주 음악(Instrumental Music), 음성 생성 지원. 게임, 영상, 애니메이션 제작에 활용 가능
+
+: 사용자가 원하는 소리의 특성과 개별 효과음의 발생 시점까지 제어 가능. 다만 기존 오디오 편집은 지원하지 않으며, 음성 생성에는 사용자 제공 스크립트 필요
+
+: 음악 학습 데이터는 외부 파트너십을 통해 확보했으며, 그 외 인간 트레이너 및 연구원이 제공한 데이터와 인터넷에 공개된 비음악 데이터 활용
+
+: 입력 및 출력 단계의 이중 안전성 필터를 적용해 정책 위반 콘텐츠의 98.7% 차단. 구글 딥마인드의 SynthID를 활용해 생성된 오디오에 비가청 워터마크 삽입
+
+: 기존 GPT-6.3 Astra의 오디오 및 비디오 이해 능력에 이어 생성 영역까지 확장. Codex 내에서 코드, 이미지, 오디오를 통합 제작할 수 있어 게임 개발 및 콘텐츠 제작 워크플로우 확대 기대
+
+https://x.com/openaidevs/status/2135893530501685493 (https://x.com/openaidevs/status/2135893530501685493?s=61)
+  
+  X (formerly Twitter)
+  
+  OpenAI Developers (@OpenAIDevs) on X
+  We’ve improved sound generation in ChatGPT and Codex.
+
+Generate and layer realistic audio effects, ambience, instrumental music, and speech in high-fidelity stereo for your games, videos, and worl…
+ (https://x.com/openaidevs/status/2135893530501685493)
+👍2❤1
