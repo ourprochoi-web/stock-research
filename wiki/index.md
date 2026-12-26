@@ -5,7 +5,7 @@
 | battery | [large-cylindrical-46-series](battery/large-cylindrical-46-series.md) | 46계열 원통형 양산·공급사(BMW Gen6·EVE·CATL) |
 | companies | [tesla-early-history](companies/tesla-early-history.md) | 2003 창업~2010 상장 |
 | memory | [cxmt-progress](memory/cxmt-progress.md) | CXMT 4F² 등 진척 추적 · 6세대 ES 검증·연말 서버 RDIMM 샘플 계획(11/11 덧붙임) |
-| ai-capex | [dc-capex-estimates](ai-capex/dc-capex-estimates.md) | AI DC 투자·출하 추정치 이력 · 2028 미국 96GW 중 37.5GW 중단 가능(JPM AM, 11/11 덧붙임) · 세미애널리시스 2027~30 하향·구글 TPU(11/17) |
+| ai-capex | [dc-capex-estimates](ai-capex/dc-capex-estimates.md) | AI DC 투자·출하 추정치 이력 · 2028 미국 96GW 중 37.5GW 중단 가능(JPM AM, 11/11) · MS 전력부족 57GW·자체가스 189GW·JPM 전력·냉각 수입(12/26 채널 요약) |
 | memory | [memory-cycle-background](memory/memory-cycle-background.md) | 가격·밸류에이션 배경 · TrendForce DRAM 현물(10/26) |
 | companies | [samsung-shareholder-return](companies/samsung-shareholder-return.md) | 삼성전자 2026 환원 90~110조·30조 배당·자사주 15조·1월 배분·금산법 |
 | companies | [semco-supply-contracts](companies/semco-supply-contracts.md) | 삼성전기 LTA 공시 이력(MLCC·패키지기판)·2027 누계 |
@@ -170,7 +170,7 @@
 | ai-capex | [orbital-data-centers](ai-capex/orbital-data-centers.md) | 우주(궤도) 데이터센터 허가·계획 이력(스페이스X FCC 100만 기 승인 11/25·블루오리진 신청) |
 | macro | [us-bank-failures](macro/us-bank-failures.md) | 미국 은행 파산·자본 사건 이력(유나이티드 피델리티 11/27 · 씨티 RWA 오류) |
 | companies | [samsung-taylor-fab](companies/samsung-taylor-fab.md) | 삼성 테일러 1·2공장 일정(2공장 2030 양산·2022 서류 2034)·美 35% 세액공제 착공 시한·S.5809 |
-| power | [gas-turbine-orders](power/gas-turbine-orders.md) | 대형 가스터빈 수주·공급 이력(두산 380MW 미 DC 수출 2025-10 2기·2026 12기) |
+| power | [gas-turbine-orders](power/gas-turbine-orders.md) | 대형 가스터빈 수주·공급 이력(두산 380MW 미 DC 수출 2025-10 2기·2026 12기) · 미 DC 자체 가스발전 계획 4→189GW(MS 채널 요약 12/26) |
 | cybersecurity | [post-quantum-crypto](cybersecurity/post-quantum-crypto.md) | 양자내성 암호 표준(ML-KEM·ML-DSA)과 AI 암호 연구 이력(앤트로픽 격자 논문 4편 12/1·오픈AI 연구 중단 전언) |
 | industry | [china-ai-chip-substitution](industry/china-ai-chip-substitution.md) | 중국 빅테크 엔비디아 예산 국산 전환(텐센트 최대 50%)·RTX Pro 5500 중국 주문·SMIC 제약 |
 | ai-capex | [hyperscaler-custom-silicon](ai-capex/hyperscaler-custom-silicon.md) | 하이퍼스케일러 자체칩·TPU 외부 유통(Trainium3SR SRAM 결합·Trainium4·크럭스 375MW) |
