@@ -4,20 +4,20 @@
 | battery | [lfp-patent-history](battery/lfp-patent-history.md) | LFP 특허 소송사, 한국 NCM·중국 LFP 분기 |
 | battery | [large-cylindrical-46-series](battery/large-cylindrical-46-series.md) | 46계열 원통형 양산·공급사(BMW Gen6·EVE·CATL) |
 | companies | [tesla-early-history](companies/tesla-early-history.md) | 2003 창업~2010 상장 |
-| memory | [cxmt-progress](memory/cxmt-progress.md) | CXMT 4F² 등 진척 추적 · 6세대 ES 검증·연말 서버 RDIMM 샘플 계획(11/11 덧붙임) |
-| ai-capex | [dc-capex-estimates](ai-capex/dc-capex-estimates.md) | AI DC 투자·출하 추정치 이력 · 2028 미국 96GW 중 37.5GW 중단 가능(JPM AM, 11/11 덧붙임) · 세미애널리시스 2027~30 하향·구글 TPU(11/17) |
-| memory | [memory-cycle-background](memory/memory-cycle-background.md) | 가격·밸류에이션 배경 · TrendForce DRAM 현물(10/26) |
+| memory | [cxmt-progress](memory/cxmt-progress.md) | CXMT 4F² 등 진척 추적 · 6세대 ES 검증·연말 서버 RDIMM 샘플 계획(11/11 덧붙임) · 12/29 추가 |
+| ai-capex | [dc-capex-estimates](ai-capex/dc-capex-estimates.md) | AI DC 투자·출하 추정치 이력 · 2028 미국 96GW 중 37.5GW 중단 가능(JPM AM, 11/11) · MS 전력부족 57GW·자체가스 189GW·JPM 전력·냉각 수입(12/26 채널 요약) |
+| memory | [memory-cycle-background](memory/memory-cycle-background.md) | 가격·밸류에이션 배경 · TrendForce DRAM 현물(10/26) · 12/29 추가 |
 | companies | [samsung-shareholder-return](companies/samsung-shareholder-return.md) | 삼성전자 2026 환원 90~110조·30조 배당·자사주 15조·1월 배분·금산법 |
 | companies | [semco-supply-contracts](companies/semco-supply-contracts.md) | 삼성전기 LTA 공시 이력(MLCC·패키지기판)·2027 누계 |
 | companies | [dts-air-cooled-thermal](companies/dts-air-cooled-thermal.md) | 디티에스 공랭식 열교환기 IPO 이력·AI 냉각 신사업 |
 | companies | [futurechem-fc705](companies/futurechem-fc705.md) | 퓨쳐켐 FC705 미국 2a상 Topline 공시(ORR 38.89%)·국내 3상 |
 | companies | [dnd-pharmatech-nly01](companies/dnd-pharmatech-nly01.md) | 디앤디파마텍 NLY01 신경교종 전임상(UCSF 프리프린트)·적응증 확장 |
-| memory | [hbm-structure](memory/hbm-structure.md) | HBM 수요 산식·패키징 · 루빈 HBM4 19.2TB/s 사양(10/26) |
+| memory | [hbm-structure](memory/hbm-structure.md) | HBM 수요 산식·패키징 · 루빈 HBM4 19.2TB/s 사양(10/26) · 12/29 추가 |
 | ai-finance | [dc-financing-credit](ai-finance/dc-financing-credit.md) | CDS·채권·차입 지표 · 메타 350억$ 주식 조달(10/26) |
 | ai-finance | [spot-compute](ai-finance/spot-compute.md) | 현물 GPU 임대 단가·kWh·담보 조달 이력. 서한 5는 ③, 9/30 13F는 보고 보유 |
 | ai-finance | [nvidia-compute-financing](ai-finance/nvidia-compute-financing.md) | 엔비디아 금융 플랫폼 5,000억+·잔존가치 지원·오픈AI 보증 · 11/15 WSJ 지원 축소·UBS 500억$+ · WSJ 5,000억$ 집행 0·브로드컴 보증 75~85%(11/19) |
-| optics | [optics-interconnect-basics](optics/optics-interconnect-basics.md) | 800G/1.6T·CPO |
-| power | [transformer-grid](power/transformer-grid.md) | 변압기·송전 · ISO-NE 대형부하 FERC안·BAAJA·SKT–효성 MOU(11/16) · BAAJA 수정안 69대27·FERC 5권역 제출·효성 난퉁 250대(11/19) |
+| optics | [optics-interconnect-basics](optics/optics-interconnect-basics.md) | 800G/1.6T·CPO · 12/29 추가 |
+| power | [transformer-grid](power/transformer-grid.md) | 변압기·송전 · ISO-NE 대형부하 FERC안·BAAJA·SKT–효성 MOU(11/16) · BAAJA 수정안 69대27·FERC 5권역 제출·효성 난퉁 250대(11/19) · 12/29 추가 |
 | etf | [covered-call-mechanics](etf/covered-call-mechanics.md) | 커버드콜 콜 매도 구조·부분 vs 100%OTM·상승 제한 |
 | policy | [singapore-hdb-housing](policy/singapore-hdb-housing.md) | HDB 연혁·2차 시장·99년 임차권·인정가 대출 |
 | industry | [korea-dental-economics](industry/korea-dental-economics.md) | 치과 건보 수가·비급여 임플란트 구조(협찬·이해상충) |
@@ -28,9 +28,9 @@
 | policy | [korea-duplicate-listing-rules](policy/korea-duplicate-listing-rules.md) | 중복상장 원칙금지·이사회 5대 의무·해외 상장 포함·부칙 |
 | policy | [korea-ipo-allocation-rules](policy/korea-ipo-allocation-rules.md) | 기관 배정 40% 확약·환매청구권 90%·2026 시초가 수익률(방송 전언) |
 | macro | [kospi-drawdown-history](macro/kospi-drawdown-history.md) | 코스피 연속 급락 사례·정규장 vs NXT 수급·신용 집중도 관리 · 11/17 4,968(5,000 하회) |
-| power | [dc-moratoria](power/dc-moratoria.md) | 데이터센터 모라토리엄·지역 규제(텍사스 발언·SF 45일) |
+| power | [dc-moratoria](power/dc-moratoria.md) | 데이터센터 모라토리엄·지역 규제(텍사스 발언·SF 45일) · 12/29 추가 |
 | macro | [us-fiscal-debt](macro/us-fiscal-debt.md) | 미국 부채 40조·이자 지출·재정적자·BTC–실질금리 상관 |
-| energy | [hormuz-iran-war-timeline](energy/hormuz-iran-war-timeline.md) | 이란 전쟁·호르무즈 사건 연표(10/17부터) |
+| energy | [hormuz-iran-war-timeline](energy/hormuz-iran-war-timeline.md) | 이란 전쟁·호르무즈 사건 연표(10/17부터) · 12/29 추가 |
 | ai-models | [benchmark-scores](ai-models/benchmark-scores.md) | 모델 벤치마크 점수 이력(회사 발표 C·독립 B) |
 | ai-models | [microsoft-mai-dxo](ai-models/microsoft-mai-dxo.md) | 마이크로소프트 MAI-DxO 의료 AI 진단 성능(SDBench·회사 발표) |
 | policy | [korea-waste-management](policy/korea-waste-management.md) | 하루 5만 톤·수도권매립지·직매립 금지·소각열·캔 재활용 |
@@ -47,7 +47,7 @@
 | macro | [china-activity-data](macro/china-activity-data.md) | 중국 분기 GDP·월간 활동지표·위안 고시 이력 |
 | geopolitics | [inter-korean-border-tensions](geopolitics/inter-korean-border-tensions.md) | 남북 접경 긴장·북측 담화·확성기·경고사격 연표 |
 | macro | [korea-margin-credit](macro/korea-margin-credit.md) | 신용잔고·예탁금·반대매매 이력(7월·10월) |
-| crypto | [btc-flows](crypto/btc-flows.md) | 고래·거래소 보유량·ETF 흐름 |
+| crypto | [btc-flows](crypto/btc-flows.md) | 고래·거래소 보유량·ETF 흐름 · 12/29 추가 |
 | industry | [newspaper-digital-transition](industry/newspaper-digital-transition.md) | 신문 디지털 전환·NYT 모델·김동환 신문사 시도 |
 | industry | [microneedle-glp1-patch](industry/microneedle-glp1-patch.md) | 마이크로니들 패치형 GLP-1 개발 동향(대웅·라파스·릴리 특허) |
 | industry | [korea-outbound-travel-2026](industry/korea-outbound-travel-2026.md) | 한국인 해외여행: 동남아 −·일본 중국 +, 모두투어·하나투어 3Q, 유류할증료 27단계, 중국 무비자 2026-12-31 |
@@ -82,13 +82,13 @@
 | macro | [us-midterms-fed-personnel](macro/us-midterms-fed-personnel.md) | 노무라: 민주 하원 90%·양원 60%, 상원=연준 인사 승인권(파월 이사 2028-01) |
 | memory | [korea-dram-export-unit-value](memory/korea-dram-export-unit-value.md) | HSK 8542321010 D램 수출 단위가치 월별(2025-10~2026-09)·잠정/확정 기준선·고정가 |
 | ai-finance | [ai-bubble-valuation](ai-finance/ai-bubble-valuation.md) | AI 버블 vs 닷컴 — 선행 PER·CAPE·집중도·벤더 파이낸싱 비교 이력 |
-| ai-finance | [anthropic-ipo-timeline](ai-finance/anthropic-ipo-timeline.md) | 앤스로픽 IPO 일정·기대 밸류 이력 · 6배 수요·74$ 중간값 약 1.33조$(11/16) · 블룸버그 약 7배·거스너 50억$·직원 10b5-1(11/17) · 11/18 공모가 83$·9.8억 주 확정(11/19) |
+| ai-finance | [anthropic-ipo-timeline](ai-finance/anthropic-ipo-timeline.md) | 앤스로픽 IPO 일정·기대 밸류 이력 · 6배 수요·74$ 중간값 약 1.33조$(11/16) · 블룸버그 약 7배·거스너 50억$·직원 10b5-1(11/17) · 11/18 공모가 83$·9.8억 주 확정(11/19) · 12/29 추가 |
 | companies | [tmo-earnings](companies/tmo-earnings.md) | 써모피셔 분기 실적 이력(카드 없음·watch-only 배경) |
 | macro | [europe-china-competition](macro/europe-china-competition.md) | 유럽–중국 산업 경쟁·의존(배터리·EV·태양광·럭셔리) 이력 |
 | macro | [el-nino-2026](macro/el-nino-2026.md) | NOAA 역대 최강 엘니뇨 확률 83%(10~12월)·다음 판정 11/12, 대만 태풍 휴장·커피 |
 | policy | [ai-super-pacs](policy/ai-super-pacs.md) | 미국 AI 정치자금·슈퍼팩(오픈AI vs 앤스로픽 진영)·중간선거 시나리오 |
 | etf | [single-stock-leveraged-etp](etf/single-stock-leveraged-etp.md) | 국내 단일종목 레버리지 ETP 개인 손실(실현 2.32조·합계 6.31조)·규제 경과 |
-| memory | [dram-fab-roadmap](memory/dram-fab-roadmap.md) | 메모리 팹·노드 로드맵(마이크론 ID1·ID2·히로시마·1δ·3D D램) |
+| memory | [dram-fab-roadmap](memory/dram-fab-roadmap.md) | 메모리 팹·노드 로드맵(마이크론 ID1·ID2·히로시마·1δ·3D D램) · 12/29 추가 |
 | optics | [optical-fiber-supply](optics/optical-fiber-supply.md) | TrendForce 광섬유 1.8억 fiber-km 부족·BIF 가격·2028까지 |
 | companies | [bloom-energy-quarterly](companies/bloom-energy-quarterly.md) | 블룸에너지 3Q26 실적·10-Q 관련자 매출·집중도 |
 | power | [korea-lmp-pricing](power/korea-lmp-pricing.md) | 한국 LMP 모의운영(가격 분리 31.4%·수도권 +10.6원) |
@@ -132,11 +132,11 @@
 | robotics | [humanoid-funding-listings](robotics/humanoid-funding-listings.md) | 휴머노이드 조달·상장(애질리티 AGLT 11/5) |
 | power | [uranium-supply](power/uranium-supply.md) | 우라늄 공급·계약가(카메코 2026 생산 가이던스 축소) |
 | macro | [korea-monthly-exports](macro/korea-monthly-exports.md) | 산업부 월간 수출입 동향(10월 1,152.8억$·반도체 564.4억$) |
-| macro | [korea-foreign-flows-memory](macro/korea-foreign-flows-memory.md) | 외국인 삼성전자·SK하이닉스 정규장 일별 순매매(조기 하향 (d) 원자료) · 11/10–11/13 · D램 현물 주간 45·46주 · 11/16–11/17 2일 연속 순매도((d) 점등) · 11/19 삼성전자 외국인 4일 연속 순매도 · 11/20 5일 연속·D램 현물 47주 반등((b) 소등) |
+| macro | [korea-foreign-flows-memory](macro/korea-foreign-flows-memory.md) | 외국인 삼성전자·SK하이닉스 정규장 일별 순매매(조기 하향 (d) 원자료) · 11/10–11/13 · D램 현물 주간 45·46주 · 11/16–11/17 2일 연속 순매도((d) 점등) · 11/19 삼성전자 외국인 4일 연속 순매도 · 11/20 5일 연속·D램 현물 47주 반등((b) 소등) · 12/29 추가 |
 | ai-finance | [hyperscaler-commitments-debt](ai-finance/hyperscaler-commitments-debt.md) | 하이퍼스케일러 capex 밖 약정·리스·백스톱·장기부채(알파벳 9,244억$·아마존 LTD 1,731억$) |
 | policy | [us-fcc-robot-covered-list](policy/us-fcc-robot-covered-list.md) | FCC 해외 생산 로봇 커버드 리스트·연구용 수입 한도 4,000→40 안 |
 | industry | [kr-electronics-exports-trass](industry/kr-electronics-exports-trass.md) | 전기전자 부품 월간 수출(TRASS 잠정) — 10월 PCB +54.3%·MLCC +38.5%·카메라모듈 −6.7% |
-| policy | [us-hbm-export-controls](policy/us-hbm-export-controls.md) | 미 HBM 대중 수출통제 구조·번들 우회(11/3 The Information) · 11/15 의회 법안 가속·노무라 영향 추정 · BIS 원격 접근 IFR(11/17) · FT TSMC·삼성 일부 중국 출하 중단(11/19) |
+| policy | [us-hbm-export-controls](policy/us-hbm-export-controls.md) | 미 HBM 대중 수출통제 구조·번들 우회(11/3 The Information) · 11/15 의회 법안 가속·노무라 영향 추정 · BIS 원격 접근 IFR(11/17) · FT TSMC·삼성 일부 중국 출하 중단(11/19) · 12/29 추가 |
 | companies | [qualcomm-quarterly](companies/qualcomm-quarterly.md) | 퀄컴 분기 세그먼트·가이던스(FQ4 FY26 핸드셋 −26%·FQ1 핸드셋 감소 가이던스) |
 | consumer | [fashion-inventory-signal](consumer/fashion-inventory-signal.md) | 패션 재고·제조원가 역산·벤처 확장 신호(언더스탠딩 11/06) |
 | companies | [rocket-lab-quarterly](companies/rocket-lab-quarterly.md) | 로켓랩 분기 실적(3Q26 매출 2.68억$·백로그 35.7억$) |
@@ -159,7 +159,7 @@
 | companies | [coherent-capital-return](companies/coherent-capital-return.md) | 코히어런트 자사주 20억$ 승인(11/18)·자본 배분 |
 | memory | [sellside-memory-targets](memory/sellside-memory-targets.md) | 메모리 2사 증권사 목표가 변경 이력(11/20 키움·하나·MS 하향·유안타 상향·BNK 105만 · 11/24 BNP 마이크론 775$) |
 | cybersecurity | [security-ma-2026](cybersecurity/security-ma-2026.md) | 사이버보안 인수합병 이력(PANW–Applied Compute 45억$·CRWD–ZS 협상 보도 11/20) |
-| cybersecurity | [government-network-breaches](cybersecurity/government-network-breaches.md) | 정부·국방 네트워크 침해 이력(CIA·ODNI OSINT 11/24 · 미 공군 Cloud One 11/27) |
+| cybersecurity | [government-network-breaches](cybersecurity/government-network-breaches.md) | 정부·국방 네트워크 침해 이력(CIA·ODNI OSINT 11/24 · 미 공군 Cloud One 11/27) · 12/29 추가 |
 | ai-models | [ai-math-discovery](ai-models/ai-math-discovery.md) | AI 수학·과학 발견 주장 이력(앤트로픽·Claude 리만 가설 증명 주장 11/20, 공식 인정 전) |
 | ai-finance | [ipo-lockup-schedules](ai-finance/ipo-lockup-schedules.md) | 스페이스X·앤트로픽 424B4 보호예수 해제 일정·수량(12/8 7.976억 · 12/15 3.03억) |
 | policy | [korea-market-stabilization](policy/korea-market-stabilization.md) | 증안펀드 이력(2008·2020 10.76조)·자사주 1일 매수 한도 완화(2026-11-24~2027-02-23) |
@@ -170,9 +170,9 @@
 | ai-capex | [orbital-data-centers](ai-capex/orbital-data-centers.md) | 우주(궤도) 데이터센터 허가·계획 이력(스페이스X FCC 100만 기 승인 11/25·블루오리진 신청) |
 | macro | [us-bank-failures](macro/us-bank-failures.md) | 미국 은행 파산·자본 사건 이력(유나이티드 피델리티 11/27 · 씨티 RWA 오류) |
 | companies | [samsung-taylor-fab](companies/samsung-taylor-fab.md) | 삼성 테일러 1·2공장 일정(2공장 2030 양산·2022 서류 2034)·美 35% 세액공제 착공 시한·S.5809 |
-| power | [gas-turbine-orders](power/gas-turbine-orders.md) | 대형 가스터빈 수주·공급 이력(두산 380MW 미 DC 수출 2025-10 2기·2026 12기) |
-| cybersecurity | [post-quantum-crypto](cybersecurity/post-quantum-crypto.md) | 양자내성 암호 표준(ML-KEM·ML-DSA)과 AI 암호 연구 이력(앤트로픽 격자 논문 4편 12/1·오픈AI 연구 중단 전언) |
-| industry | [china-ai-chip-substitution](industry/china-ai-chip-substitution.md) | 중국 빅테크 엔비디아 예산 국산 전환(텐센트 최대 50%)·RTX Pro 5500 중국 주문·SMIC 제약 |
+| power | [gas-turbine-orders](power/gas-turbine-orders.md) | 대형 가스터빈 수주·공급 이력(두산 380MW 미 DC 수출 2025-10 2기·2026 12기) · 미 DC 자체 가스발전 계획 4→189GW(MS 채널 요약 12/26) |
+| cybersecurity | [post-quantum-crypto](cybersecurity/post-quantum-crypto.md) | 양자내성 암호 표준(ML-KEM·ML-DSA)과 AI 암호 연구 이력(앤트로픽 격자 논문 4편 12/1·오픈AI 연구 중단 전언) · 12/29 추가 |
+| industry | [china-ai-chip-substitution](industry/china-ai-chip-substitution.md) | 중국 빅테크 엔비디아 예산 국산 전환(텐센트 최대 50%)·RTX Pro 5500 중국 주문·SMIC 제약 · 12/29 추가 |
 | ai-capex | [hyperscaler-custom-silicon](ai-capex/hyperscaler-custom-silicon.md) | 하이퍼스케일러 자체칩·TPU 외부 유통(Trainium3SR SRAM 결합·Trainium4·크럭스 375MW) |
 | policy | [us-senate-banking-nvidia-hearing-2026-12](policy/us-senate-banking-nvidia-hearing-2026-12.md) | 젠슨 황 상원 은행위 청문회(12/3 ET) — 밀수 시인·no-sell 테터 결정 진술·해거티 지배구조 「F」·러트닉 12/17 소환권·후속 일정(10-Q·정보위·NDAA 3법 상충) |
 | power | [china-electricity-buildout](power/china-electricity-buildout.md) | 중국 석탄발전 1,243GW·화석 비중 중 60% vs 미 56~57%·전기국가 1부(12/5 신규) |
@@ -204,3 +204,5 @@
 | devices | [smartphone-shipments](devices/smartphone-shipments.md) | 스마트폰 출하 2026 −14%·2027 −12.6% 전망·메모리 원가 비중 65%+(12/15) |
 | ai-models | [enterprise-token-budgets](ai-models/enterprise-token-budgets.md) | 기업 내부 AI 토큰 예산·한도 이력(애플·테슬라·세일즈포스·메타 2027-01) (12/17) |
 | macro | [ai-displacement-credit-canaries](macro/ai-displacement-credit-canaries.md) | AI 지능 대체 2단계 전이(OpEx 대체 → 사모신용·생보사·프라임 모기지)·신용 카나리아 5종·한국/대만 vs 인도 (12/22 신설) |
+| geopolitics | [us-cuba-tensions](geopolitics/us-cuba-tensions.md) | 미국·쿠바 군사 긴장·카리브해 배치 보도 이력(12/24부터, 12/27 신설, 12/28 미군 쿠바 정밀 타격) · 12/29 추가 |
+| crypto | [bitcoin-quantum-transition](crypto/bitcoin-quantum-transition.md) | 비트코인 양자컴퓨터 위험·초기 코인 보호 논쟁·금융위 양자내성 전환 계획(12/29 신설) |
