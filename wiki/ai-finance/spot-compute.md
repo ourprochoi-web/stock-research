@@ -22,3 +22,4 @@ related: entity:NBIS · entity:SHAZ · entity:CRWV · entity:IREN · ai-infra/ai
 | 2026-12-15 | 피카츄 t.me/pikachu_aje/8604 (c-20261215-t34, routing r-20261216-12) | B | 코어위브 조달금리 | 43억$ DDTL 완료(메타 계약 담보 SPV) 7.4% — 가중평균 부채비용 IPO(2025-03) 12.2% → 3Q26 말 7.9% → 7.4%(회사 주장) |
 | 2026-12-18 | Ornn 인용 채널 전재 t.me/Samsung_Global_AI_SW/5359 (c-20261218-t176, routing r-20261218-81) | C | H100 임대가 2026년 1월 이후 약 +50%, 3년 B200 임대 4.01→4.82$(+20.2%). 같은 기간 오픈AI·앤트로픽 100만 토큰당 평균가 약 −65%. |
 | 2026-12-30 | https://t.me/insidertracking/72712 (routing r-20261230-05) | B | AWS, 2027년 1/7부터 엔비디아 B200 GPU 임대료를 10% 올린 시간당 15.63달러 적용 예정. 5회 연속 인상이며 2025년 5월 대비 약 두 배(채널 전달). |
+| 2026-12-31 | https://x.com/PSInvestor/status/2138364772274131011 (routing r-20261231-35) | C | (주장) X 전언: IREN의 마이크로소프트용 Horizon 2~4(IT 부하 150MW)는 2027년 1~2월 인도 예정. |

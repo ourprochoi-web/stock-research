@@ -13,6 +13,7 @@ related: memory 테제 · hbm-packaging
 - 주장(C/ASR): 이형수 2026-10-21 — HBM 시장 성장률 올해 +40~50%, 2027 HBM ASP 인상폭 보수 50~60%·공격 120%+. MS Maia 300 100만 개 배치 시 HBM4 약 800만 스택(2026-10-13 · C).
 - 2026-12-29 (B, https://t.me/aethersemiconductor/27982 (routing r-20261229-39)): SK하이닉스, 12/23 청주 P&T3에서 2027년 1차 HBM 투자 장비 설치 공사 착수, 준공 예정 2027-06-30. HBM4E는 12단(48GB) 샘플 공급 뒤 고객 수요가 몰린 8단(32GB)을 먼저 양산.
 - 2026-12-30 (C, https://x.com/Semiconsight/status/2137899687315132768 (routing r-20261230-13)): (주장) UBS 추정을 인용한 X 전언: 2027년 엔비디아 루빈 약 880만 개, 구글 TPU 약 880만~1,000만 개, 두 회사가 2027년 HBM 수요의 약 75%.
+- 2026-12-31 (C/ASR, https://youtu.be/pYvdMqaO6Lg (routing r-20261231-72)): (주장) 이건규가 전한 마이크론 언급: HBM3·HBM4·HBM5의 웨이퍼 소모량은 기존 D램의 3배·4배·5배. 중국과의 기술 격차는 데이터센터 D램 1~2년, HBM 3년 이상으로 평가.
 
 ## 수요 산식 이력
 | 날짜 | 출처 | 등급 | 내용 |
@@ -48,3 +49,4 @@ related: memory 테제 · hbm-packaging
 | 2026-12-30 | https://t.me/insidertracking/72711 (routing r-20261230-03) | B | 카운터포인트: AI 서버용 ASIC의 HBM 비트 수요가 2028년 2024년의 약 35배. 2027년 HBM 출하량 점유율 전망 삼성전자 40%·SK하이닉스 37%. 2028년 ASIC HBM 수요 구성 HBM3E 56.3%·HBM4 22.1%·HBM4E 15.6%. |
 | 2026-12-30 | https://t.me/aethersemiconductor/28011 (routing r-20261230-57) | B | 한국경제(대만 경제일보 재인용): SK하이닉스, 2027년 GPU 위에 메모리를 쌓는 3D 적층 D램 시제품 sHBM 계획. TSMC 이종 집적 패키징 의존 가능성은 업계 전망이며 신규 수주 확정 아님. |
 | 2026-12-30 | https://x.com/Semiconsight/status/2137899687315132768 (routing r-20261230-13) | C | (주장) UBS 추정을 인용한 X 전언: 2027년 엔비디아 루빈 약 880만 개, 구글 TPU 약 880만~1,000만 개, 두 회사가 2027년 HBM 수요의 약 75%. |
+| 2026-12-31 | https://youtu.be/pYvdMqaO6Lg (routing r-20261231-72) | C/ASR | (주장) 이건규가 전한 마이크론 언급: HBM3·HBM4·HBM5의 웨이퍼 소모량은 기존 D램의 3배·4배·5배. 중국과의 기술 격차는 데이터센터 D램 1~2년, HBM 3년 이상으로 평가. |
