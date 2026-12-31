@@ -15,3 +15,4 @@ related: national-strategy/ns_bigtech_capex_roi.html#T2 · #T4 · entity:GOOGL �
 | 2026-12-03 | 순살 12/3 intake/files/soonsal/2026/1203.html (c-20261203-01) (The Information 인용, routing r-20261203-35) | B | 오픈AI | 현금 소진 | 2026 약 450억$(연초 계획 대비 약 +80%), 2027 400억$ 추가 예정 |
 | 2026-12-03 | 채널 t.me/Samsung_Global_AI_SW (c-20261203-t94) | B | 코어위브 | 메타 계약 담보 대출 | 43억$ 대출에 80억$+ 투자 수요, 조달 일정 앞당김 |
 | 2026-12-15 | 클라우드플레어 보도자료 cloudflare.com/press (c-20261215-t25, routing r-20261216-08) | A | 클라우드플레어 | AI 기업(비공개) 7년 계약 | 86억$+(CPU 인프라 79억$ + 클라우드 구매 약정 7.5억$+), ACV 12억$+, 추가 capex 약 23억$ 현금 51억$로 자체 충당 |
+| 2026-12-30 | https://t.me/Samsung_Global_AI_SW/5460 (routing r-20261230-26) | B | SEC의 앤트로픽 IPO 심사: 컴퓨팅 계약·클라우드 사업자 관계 관련 최소 35건의 질의와 공시 확대 요구. 앤트로픽이 공개한 총 계약상 약정 9,000억 달러, 3Q26 말 이후 12개월 지급 의무 710억 달러(채널 전달, 원문 미대조). |
