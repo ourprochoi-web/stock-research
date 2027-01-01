@@ -1,4 +1,6 @@
-앤트로픽, 클로드 데스크톱의 비공개 PC 정보 수집 논란  : 중국 개발자가 클로드 데스크톱 앱을 역설계하는 과정에서 사용자 PC의 하드웨어, 네트워크 및 보안 환경을 조사하는 암호화된 모듈(Umber Finch)을 발견  : 해당 모듈은 앤트로픽 서버에서 복호화 키를 전달받아 활성화되는 구조로, 사용자가 직접 비활성화할 수 있는 별도 설정은 부재  : 윈도우 환경에서 진행된 오프라인 테스트 결과, 153건의 시스템 정보 조회 및 136개 항목으로 구성된…앤트로픽, 개인정보 수집 논란에 기기 정보 수집 테스트 중단
+앤트로픽, 클로드 데스크톱의 비공개 PC 정보 수집 논란  : 중국 개발자가 클로드 데스크톱 앱을 역설계하는 과정에서 사용자 PC의 하드웨어, 네트워크 및 보안 환경을 조사하는 암호화된 모듈(Umber Finch)을 발견  : 해당 모듈은 앤트로픽 서버에서 복호화 키를 전달받아 활성화되는 구조로, 사용자가 직접 비활성화할 수 있는 별도 설정은 부재  : 윈도우 환경에서 진행된 오프라인 테스트 결과, 153건의 시스템 정보 조회 및 136개 항목으로 구성된…
+
+앤트로픽, 개인정보 수집 논란에 기기 정보 수집 테스트 중단
 
 : 앤트로픽은 계정 부정 사용 방지를 목적으로 진행했던 클로드 데스크톱의 기기 정보 수집 테스트를 전면 중단하고, 관련 코드 제거 및 수집 데이터 삭제를 진행한다고 공식 발표
 
@@ -12,4 +14,15 @@
 
 : iOS 및 안드로이드 앱에서도 유사한 테스트가 진행됐으며, 현재 데이터 수집 중단 및 삭제 진행 중. 향후 앱 업데이트를 통해 관련 코드 제거 예정
 
-https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude
+https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude (https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude)
+  
+  Claude
+  
+  Removing a fraud prevention test from Claude | Claude Help Center
+  
+ (https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude)
+🤨5🔥2👍1
+
+https://t.me/Samsung_Global_AI_SW/5454
+
+[첨부·보강 메모 — 수집기 기록] 이전 게시물 5452에 대한 답글입니다. 앤트로픽이 계정 부정 사용 방지를 목적으로 한 클로드 데스크톱의 기기 정보 수집 테스트를 전면 중단하고 관련 코드 제거와 수집 데이터 삭제를 진행한다고 발표했다고 전했습니다. 테스트는 12월 15~27일 Free·Pro·Max·Ultra 계정의 10% 미만을 대상으로 했고 Team·Enterprise·API·터미널 기반 클로드 코드 사용자는 제외됐습니다. 기기 식별자, 하드웨어 사양, 디스크 암호화·백신 상태, VPN/프록시 사용 여부 등을 수집했으며, 채팅·문서·입력 정보는 수집하지 않았고 원격 제어도 할 수 없었다고 했습니다. 코드 범위가 필요보다 넓었다는 점을 인정했고 iOS·안드로이드의 유사 테스트도 중단했다고 적었습니다.
