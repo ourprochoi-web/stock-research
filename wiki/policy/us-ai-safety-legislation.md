@@ -21,3 +21,4 @@ related:
 | 2026-12-16 | truthsocial.com/@realDonaldTrump/117798663181191821 via t.me/Samsung_Global_AI_SW/5335 (routing r-20261217-77) | B | 「백악관 초지능 협약」(9월, 자발적·법적 구속력 없음)에 아마존·마이크로소프트 추가 서명 허용 — 앤트로픽·구글·메타·엔비디아·오픈AI·스페이스XSI 6개사 → 8개사. 프런티어 AI 책임 원칙 공동 서약. |
 | 2026-12-17 | 삼성 글로벌 AI/SW 뉴스 t.me/Samsung_Global_AI_SW/5333 (routing r-20261217-75·77) | B | 미 정부·MS·구글·엔비디아·오픈AI 「Superintelligence Workforce Hub」 출범(노동시장 영향 모니터링). 오픈AI GPT-6.2 출시가 11월 러트닉 상무장관 우려(안전장치·사이버보안)로 1주 연기. |
 | 2026-12-30 | https://t.me/Samsung_Global_AI_SW/5461 (routing r-20261230-27) | B | 2027년 2월 9일 미 하원 에너지통상위원회 AI 청문회에 앤트로픽·오픈AI·알파벳·스페이스X·메타 CEO 참석 예정. 법적 집행력이 있는 AI 안전장치가 주요 의제. |
+| 2027-01-01 | https://t.me/insidertracking/72892 (routing r-20270101-57) | C | ② 백악관 주도 AI 협약이 주요 AI 연구소에 모델 개발·배포 과정의 독립 외부 감사를 요구한다는 채널 글. 감사 범위는 모델 평가·안전성 테스트·데이터 거버넌스 등이며 참여 기관과 시행 일정은 미공개. |
