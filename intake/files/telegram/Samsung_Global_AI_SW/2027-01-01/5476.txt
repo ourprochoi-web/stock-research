@@ -1,0 +1,43 @@
+앤트로픽, 개인정보 침해 논란 공식 사과 및 재발 방지 대책 발표
+: 앤트로픽 엔지니어링 총괄 라훌 파틸(Rahul Patil)은 최근 부정 이용 방지 시스템과 관련해 발생한 두 건의 개인정보 침해 사고에 대해 공식 사과
+
+: 사용자들이 회사의 공식 발표보다 외부 보도를 통해 사고를 먼저 접했고, 회사의 커뮤니케이션도 늦었다는 점을 인정
+
+■ 개인정보 침해 사고 2건
+
+1. Claude Desktop의 기기 정보 수집 테스트(Umber Finch)
+: 12월 15~27일 Free, Pro, Max, Ultra 계정 중 Claude Desktop 이용자의 10% 미만을 대상으로 부정 이용 방지 테스트 진행
+
+: 기기 식별자, 하드웨어 사양, 보안 설정, VPN 및 프록시 사용 여부, 원격 접속 여부 등을 수집. 테스트 목적에 필요한 범위보다 광범위한 데이터에 접근할 수 있는 코드가 포함됐음을 인정
+
+: 실제 대화 내용, 문서, 사용자 입력 내용은 수집하지 않았으며 Team, Enterprise 및 API 계정은 테스트 대상에서 제외. 현재 테스트 중단 및 수집 데이터 삭제 진행 중
+
+2. 외부 부정 이용 방지 업체 Sift에 개인정보 전송
+: 대화, 프로젝트, 아티팩트 제목과 일부 모바일 위치 정보가 외부 업체 Sift에 의도치 않게 전송된 사실 확인
+
+: Claude 웹 및 데스크톱의 경우 2024년 6월부터 2026년 12월까지 모든 요금제가 영향권에 포함. 일부 페이지 URL에는 사용자 프롬프트도 포함됐을 가능성 존재
+
+: 전체 대화 내용과 API 요청 및 응답은 공유되지 않았으며, Sift와 협력해 관련 데이터 삭제 진행 중. 추가적인 정보 전송 여부도 조사 중
+
+■ 향후 재발 방지 대책
+
+: 개인정보 보호 원칙 공개, 외부 협력업체 및 자체 데이터 수집 관행 전수 감사, 불필요한 데이터 수집 제거
+
+: 데이터 수집 과정의 투명성 강화 및 재발 방지를 위한 인력과 인프라 투자 확대
+
+공식 사과문: https://x.com/AnthropicAI/status/2138823724597948788
+
+기기 정보 수집 공지: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude
+
+Sift 데이터 전송 공지: https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider
+[reply to] https://t.me/Samsung_Global_AI_SW/5454: 앤트로픽, 개인정보 수집 논란에 기기 정보 수집 테스트 중단  : 앤트로픽은 계정 부정 사용 방지를 목적으로 진행했던 클로드 데스크톱의 기기 정보 수집 테스트를 전면 중단하고, 관련 코드 제거 및 수집 데이터 삭제를 진행한다고 공식 발표  : 해당 테스트는 12월 15~27일 클로드 데스크톱을 사용하는 Free, Pro, Max, Ultra 계정 중 10% 미만을 대상으로 진행. Team, Enterprise, API 및 터미널 기반 클로드 코드 사용자는…
+[link_preview] https://x.com/AnthropicAI/status/2138823724597948788
+[link_preview_text] X (formerly Twitter) Anthropic (@AnthropicAI) on X Hi, I am Rahul Patil and I lead engineering here at Anthropic. I’ve been going deep with the team on all the questions around user privacy and our anti-fraud systems the past few days. It’s been a…
+
+https://t.me/Samsung_Global_AI_SW/5476
+
+[첨부·보강 메모 — 수집기 기록] 요지: 앤트로픽 엔지니어링 총괄 라훌 파틸(Rahul Patil)이 부정 이용 방지 시스템과 관련된 개인정보 침해 사고 두 건에 대해 공식 사과하고 재발 방지 대책을 발표했다고 전했습니다. 사용자들이 회사의 공식 발표보다 외부 보도로 먼저 사고를 접했고 회사의 소통도 늦었다는 점을 인정했습니다.
+1. Claude Desktop 기기 정보 수집 테스트(Umber Finch): 12월 15~27일 Free, Pro, Max, Ultra 계정 중 Claude Desktop 이용자의 10% 미만을 대상으로 진행됐습니다. 기기 식별자, 하드웨어 사양, 보안 설정, VPN·프록시 사용 여부, 원격 접속 여부 등을 수집했습니다. 회사는 테스트 목적보다 넓은 데이터에 접근할 수 있는 코드가 있었음을 인정했습니다. 앤트로픽에 따르면 실제 대화 내용, 문서, 사용자 입력은 수집하지 않았고 Team, Enterprise, API 계정은 제외됐습니다. 테스트는 중단됐고 수집 데이터를 삭제 중입니다.
+2. 외부 부정 이용 방지 업체 Sift로의 전송: 대화·프로젝트·아티팩트의 제목과 일부 모바일 위치 정보가 의도치 않게 전송됐습니다. Claude 웹과 데스크톱은 2024년 6월부터 2026년 12월까지 모든 요금제가 영향 범위에 포함되며, 일부 페이지 URL에 사용자 프롬프트가 들어 있었을 가능성도 있습니다. 앤트로픽은 전체 대화 내용과 API 요청·응답은 공유되지 않았다고 밝혔습니다. Sift와 함께 데이터를 삭제하고 추가 전송 여부를 조사 중입니다.
+- 재발 방지 대책: 개인정보 보호 원칙 공개, 외부 협력업체와 자체 데이터 수집 관행의 전수 감사, 불필요한 데이터 수집 제거, 수집 과정의 투명성 강화, 관련 인력과 인프라 투자 확대입니다.
+- 이 글은 Samsung_Global_AI_SW/5454에 대한 답글입니다. 이전 글은 앤트로픽이 Claude Desktop 기기 정보 수집 테스트를 중단하고 관련 코드와 수집 데이터를 삭제한다는 내용이었으며, Team, Enterprise, API, 터미널 기반 Claude Code 사용자를 언급하는 부분에서 미리보기 발췌가 끝납니다.
