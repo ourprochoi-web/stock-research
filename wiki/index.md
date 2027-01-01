@@ -204,3 +204,9 @@
 | devices | [smartphone-shipments](devices/smartphone-shipments.md) | 스마트폰 출하 2026 −14%·2027 −12.6% 전망·메모리 원가 비중 65%+(12/15) |
 | ai-models | [enterprise-token-budgets](ai-models/enterprise-token-budgets.md) | 기업 내부 AI 토큰 예산·한도 이력(애플·테슬라·세일즈포스·메타 2027-01) (12/17) |
 | macro | [ai-displacement-credit-canaries](macro/ai-displacement-credit-canaries.md) | AI 지능 대체 2단계 전이(OpEx 대체 → 사모신용·생보사·프라임 모기지)·신용 카나리아 5종·한국/대만 vs 인도 (12/22 신설) |
+| battery | [us-ev-battery-joint-ventures](battery/us-ev-battery-joint-ventures.md) | 미국 내 한국 배터리 기업과 완성차 업체의 합작법인 구조(12/31 신설) |
+| crypto | [bitcoin-quantum-transition](crypto/bitcoin-quantum-transition.md) | 비트코인 양자컴퓨터 위험·초기 코인 보호 논쟁·금융위 양자내성 전환 계획(12/29 신설) · 12/31 추가 |
+| cybersecurity | [ai-company-model-data-incidents](cybersecurity/ai-company-model-data-incidents.md) | AI 모델 코드 유출·AI 에이전트 보안 사고와 신원 보안(12/30 신설) · 12/31 추가 |
+| geopolitics | [us-cuba-tensions](geopolitics/us-cuba-tensions.md) | 미국·쿠바 군사 긴장·카리브해 배치 보도 이력(12/24부터, 12/27 신설, 12/28 미군 쿠바 정밀 타격) · 12/29 추가 · 12/30 추가 · 12/31 추가 |
+| policy | [us-biosimilar-regulation](policy/us-biosimilar-regulation.md) | 미국 바이오시밀러 허가·상호교환성 규제(12/30 신설) |
+| space | [orbital-launch-history](space/orbital-launch-history.md) | 스페이스X와 로켓랩의 연간 발사 횟수 이력(12/31 신설) |
