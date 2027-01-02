@@ -11,3 +11,4 @@ related: space/space_update_2026#T1 · entity:SPCX
 | 2026-12-02 | 채널 요약 t.me/Samsung_Global_AI_SW/5195 (routing r-20261202-22) | B | 엔비디아×스페이스X, 우주 궤도 DC용 AI 컴퓨팅 플랫폼 「kyber Galaxy」 공개. |
 | 2026-12-02 | X @jinseongeo83473 x.com/jinseongeo83473/status/2127898033677365375 (TechCrunch 추산 인용) | C | (주장) 스페이스X 우주 DC 반도체 비용 연 190억$ — 연 1GW·위성 약 4,500기 가정. |
 | 2026-12-11 | 디지털투데이 722093 via t.me/YeouidoStory2/121000 (c-20261212-t45) | B | 미 FCC 「우주 데이터센터는 스페이스X만 하지 않을 것」 — 추가 사업자 승인 예고(헤드라인). |
+| 2027-01-02 | https://t.me/pikachu_aje/8684 (c-20270102-t17, routing r-20270102-13) | B/C | (로이터 전재) 구글은 태양광으로 움직이는 위성에서 AI 칩을 구동하는 연구를 진행 중이며 발사 비용을 감안한 경제성은 아직 불확실. |
